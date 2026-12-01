@@ -11,29 +11,17 @@
   --line: rgba(255,255,255,.08);
   --amber: #f59e0b;
   --red: #ef4444;
-  --font-display: "Archivo",sans-serif;
-  --font-body: "Inter",sans-serif;
-  --font-mono: "JetBrains Mono",monospace;
   --text: #fff;
   --contrast-ink: #000;
-  --text-2: rgba(255,255,255,.72);
-  --text-3: rgba(255,255,255,.55);
   --text-dim: rgba(255,255,255,.4);
   --line-strong: rgba(255,255,255,.14);
   --line-accent: rgba(34,211,238,.22);
-  --r-sm: 8px;
-  --r-md: 12px;
-  --r-lg: 16px;
-  --r-xl: 24px;
-  --r-pill: 999px;
   --fs-micro: 10px;
   --fs-label: 11px;
   --fs-small: 12px;
   --fs-body: 13px;
   --fs-body-lg: 14px;
   --fs-h3: 16px;
-  --fs-h2: 20px;
-  --fs-stat: 24px;
   --s-1: 4px;
   --s-2: 8px;
   --s-3: 12px;
@@ -276,7 +264,6 @@ main {
   font-weight: 900;
   font-size: clamp(1.25rem,2.2vw,1.7rem);
   letter-spacing: -.02em;
-  text-transform: uppercase;
 }
 .card-head h3 i {
   font-style: normal;
@@ -403,7 +390,6 @@ main {
   font-size: var(--fs-h3);
   text-align: right;
   color: var(--cyan);
-  font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 @keyframes flashNew {
@@ -725,7 +711,6 @@ main {
 .dr-sub {
   font-size: var(--fs-label);
   letter-spacing: .18em;
-  text-transform: uppercase;
   color: rgba(255,255,255,.45);
   margin: 18px 0 10px;
   font-weight: 700;
@@ -738,7 +723,6 @@ main {
 .dr-h {
   font-size: var(--fs-label);
   letter-spacing: .22em;
-  text-transform: uppercase;
   color: var(--text-3);
   margin: 22px -26px 12px;
   padding: 9px 26px;
@@ -904,7 +888,6 @@ footer {
   font-size: var(--fs-small);
   font-weight: 800;
   letter-spacing: .08em;
-  text-transform: uppercase;
   color: var(--text-3);
   transition: all .18s;
   white-space: nowrap;
@@ -989,7 +972,6 @@ footer {
   font-size: var(--fs-label);
   font-weight: 700;
   letter-spacing: .12em;
-  text-transform: uppercase;
   color: var(--violet);
 }
 .dr-actions {
@@ -1006,7 +988,6 @@ footer {
   font-size: var(--fs-small);
   font-weight: 800;
   letter-spacing: .08em;
-  text-transform: uppercase;
   transition: all .2s;
 }
 .dr-share:hover {
@@ -1034,7 +1015,6 @@ footer {
   font-family: var(--font-mono);
   font-size: var(--fs-label);
   letter-spacing: .2em;
-  text-transform: uppercase;
   color: var(--cyan);
 }
 .spot-v {
@@ -1078,7 +1058,6 @@ footer {
   font-family: var(--font-mono);
   font-size: var(--fs-label);
   letter-spacing: .22em;
-  text-transform: uppercase;
   color: var(--cyan);
   margin-bottom: 6px;
 }
@@ -1086,7 +1065,6 @@ footer {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: 28px;
-  letter-spacing: -.02em;
 }
 .ob-step {
   display: flex;
@@ -1627,26 +1605,6 @@ body::after {
   border-radius: var(--r-md);
 }
 
-#track-reveal {
-  --acc: var(--cyan);
-}
-#timing {
-  --acc: var(--cyan);
-}
-#challenges {
-  --acc: var(--orange);
-}
-
-#challenges .ch-paddock {
-  --acc: var(--emerald);
-}
-#archive {
-  --acc: var(--violet);
-}
-#hall-of-fame {
-  --acc: var(--yellow);
-}
-
 
 
 
@@ -1798,9 +1756,6 @@ h1.hero-title {
   min-width: 0;
 }
 .rd-top {
-  display: flex;
-  align-items: center;
-  gap: 10px;
   font-size: var(--fs-label);
   letter-spacing: .16em;
   color: var(--ice-text);
@@ -1809,9 +1764,7 @@ h1.hero-title {
   width: 11px;
   height: 11px;
   border: 2px solid var(--ice-text);
-  border-radius: 50%;
   position: relative;
-  flex: none;
 }
 .rd-ico::after {
   content: "";
@@ -1820,18 +1773,12 @@ h1.hero-title {
   background: var(--ice-text);
   border-radius: 50%;
 }
-.rd-tag b {
-  font-weight: 700;
-}
 .rd-date {
 /* Consolidated 917 -> 1893 */
 
   font-family: var(--font-mono);
   font-size: var(--fs-small);
   margin-top: 10px;
-
-
-  margin-left: auto;
   color: var(--text-3);
   letter-spacing: .12em;
   white-space: nowrap;
@@ -1894,7 +1841,6 @@ h1.hero-title {
 }
 .fl-name {
   font-family: var(--font-display);
-  font-weight: 900;
   font-size: clamp(1.6rem,2.6vw,2.2rem);
   letter-spacing: -.02em;
   margin-top: 8px;
@@ -1903,11 +1849,8 @@ h1.hero-title {
 .fl-time small {
   font-size: .32em;
   color: var(--text-3);
-  margin-left: 4px;
 }
 .fl-meta {
-  display: flex;
-  justify-content: space-between;
   gap: var(--s-4);
   border-top: 1px solid rgba(255,255,255,.09);
   margin-top: 14px;
@@ -1947,9 +1890,6 @@ h1.hero-title {
   letter-spacing: -.05em;
   line-height: 1;
   margin-top: 10px;
-}
-.ph-title span {
-  color: var(--cyan);
 }
 .ph-meta {
   font-size: var(--fs-label);
@@ -2012,8 +1952,6 @@ h1.hero-title {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: clamp(1.45rem,2.6vw,2.2rem);
-  letter-spacing: -.02em;
-  text-transform: uppercase;
   text-wrap: balance;
 }
 .rc-copy {
@@ -2035,7 +1973,6 @@ h1.hero-title {
 .rc-cd b {
   color: var(--cyan);
   font-size: var(--fs-h3);
-  font-variant-numeric: tabular-nums;
 }
 .rc-btn {
   display: inline-flex;
@@ -2102,7 +2039,6 @@ h1.hero-title {
   font-weight: 900;
   font-size: clamp(1.35rem,2.2vw,1.85rem);
   letter-spacing: -.03em;
-  text-transform: uppercase;
   margin: 8px 0 20px;
 }
 .pc-h span {
@@ -2172,12 +2108,10 @@ h1.hero-title {
   color: var(--text-3);
 }
 .itile b {
-  display: block;
   font-family: var(--font-display);
   font-weight: 900;
   font-size: 30px;
   letter-spacing: -.02em;
-  margin-top: 6px;
 }
 .intel-ghost {
   position: absolute;
@@ -2716,7 +2650,6 @@ h1.hero-title {
   font-size: var(--fs-body);
   color: var(--cyan);
   text-align: right;
-  font-variant-numeric: tabular-nums;
 }
 .arc-row .pt {
   font-family: var(--font-mono);
@@ -2789,7 +2722,6 @@ h1.hero-title {
   font-size: var(--fs-micro);
   letter-spacing: .2em;
   color: var(--text-3);
-  margin-top: 4px;
 }
 .hof-col .v2 {
   font-family: var(--font-display);
@@ -3049,9 +2981,6 @@ h1.hero-title,.hero-title {
   display: flex;
   align-items: center;
   margin: 0 auto;
-
-
-  width: 100%;
   max-width: none;
   padding-inline: clamp(22px,4.4vw,84px);
   border-bottom: 1px solid rgba(255,255,255,.12);
@@ -3082,7 +3011,6 @@ h1.hero-title,.hero-title {
   padding-bottom: clamp(35px,5vh,75px);
 }
 .hero-main {
-  position: relative;
   min-width: 0;
   transform: none ;
   translate: none ;
@@ -3129,11 +3057,6 @@ h1.hero-title,.hero-title {
 }
 .hero-title .sq {
 /* Consolidated 1796 -> 3218 */
-
-  display: inline-block;
-  width: .15em;
-  height: .15em;
-  margin-left: .07em;
 
 
   background: var(--yellow);
@@ -3227,13 +3150,11 @@ h1.hero-title,.hero-title {
 
   font-family: var(--font-display);
   font-weight: 900;
-  line-height: 1;
   letter-spacing: -.03em;
   color: var(--cyan);
 
 
   font-size: clamp(3.1rem,5.3vw,5.6rem) ;
-  font-variant-numeric: tabular-nums;
 }
 .hero-bar {
   position: relative;
@@ -3252,10 +3173,7 @@ main>section {
 }
 .page-head {
 /* Consolidated 1974 -> 3291 */
-
-  display: flex;
   align-items: flex-end;
-  justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
   padding: 34px 0 24px;
@@ -3370,9 +3288,6 @@ main>section {
 
   font-size: var(--fs-body-lg);
   font-weight: 700;
-
-
-  font-variant-numeric: tabular-nums;
   color: var(--orange);
 }
 /* Opened hot battle: η μάχη άνοιξε — faded card με ιστορικό was_gap. */
@@ -3386,7 +3301,6 @@ main>section {
 .riv-opened-tag {
   font-family: var(--font-mono);
   font-size: var(--fs-micro);
-  letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--orange);
   background: rgba(251,146,60,.12);
@@ -4175,19 +4089,15 @@ main>section:not(:first-child) {
 }
 .drh-radio-item {
   --radio-color: var(--cyan);
-  position: relative;
   padding: 12px 0 13px 35px;
   border-bottom: 1px solid color-mix(in srgb,var(--radio-color) 24%,transparent);
   animation: drhRadioIn .5s ease both;
 }
 .drh-radio-item::before {
-  content: "";
-  position: absolute;
   left: 2px;
   top: 17px;
   width: 9px;
   height: 9px;
-  border-radius: 50%;
   background: var(--radio-color);
   box-shadow: 0 0 0 6px color-mix(in srgb,var(--radio-color) 12%,transparent),0 0 16px var(--radio-color);
   animation: drhPulse 2.5s infinite;
@@ -4767,8 +4677,6 @@ html,body {
 
   isolation: auto;
   z-index: 1 ;
-  isolation: isolate;
-  position: relative;
   background: transparent;
 }
 #hero .hero-bg {
@@ -4792,11 +4700,8 @@ html,body {
   pointer-events: none;
 }
 #hero::after {
-  content: "";
-  position: absolute;
   inset: 0;
   z-index: -1;
-  pointer-events: none;
   background: linear-gradient(to bottom,transparent 0%,transparent 55%,rgba(0,0,0,.12) 72%,var(--contrast-ink) 100%);
 }
 .drh-road-transition {
@@ -5492,7 +5397,6 @@ html,body {
 
 
   min-height: 100px;
-  backdrop-filter: blur(9px);
   max-width: 650px ;
   padding: 16px 18px ;
   border-left: 2px solid var(--ice-text) ;
@@ -6023,7 +5927,6 @@ html,body {
 }
 
 /* V109 HERO STACK: static image background + vignette (hero video removed). */
-#hero { isolation: isolate; }
 #hero > img.hero-bg { z-index: 0 !important; }
 #hero > .hero-vignette { z-index: 2 !important; }
 #hero > :not(.hero-bg):not(.hero-vignette):not(script) { position: relative; z-index: 3; }
@@ -6031,9 +5934,6 @@ html,body {
 
 /* DRH V109 — Step 5: Paddock contrast + unified Race Director cards.
    Scoped overrides; no layout, data, or JS changes. */
-#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 i {
-  color: var(--bg) !important;
-}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k {
   color: var(--text) !important;
 }
@@ -6201,9 +6101,7 @@ html,body {
 #duels-resolved .duel .who {
   display: grid;
   grid-template-columns: 44px minmax(0, 1fr);
-  grid-template-rows: auto auto;
   column-gap: 10px;
-  align-items: center;
   justify-content: center;
   text-align: left;
 }
@@ -6216,9 +6114,9 @@ html,body {
   font-size: var(--fs-body);
 }
 #duels-active .duel .who > .n,
-#duels-resolved .duel .who > .n { grid-column: 2; grid-row: 1; align-self: end; }
+#duels-resolved .duel .who > .n { grid-column: 2; grid-row: 1; }
 #duels-active .duel .who > .s,
-#duels-resolved .duel .who > .s { grid-column: 2; grid-row: 2; align-self: start; overflow-wrap: anywhere; }
+#duels-resolved .duel .who > .s { grid-column: 2; grid-row: 2; overflow-wrap: anywhere; }
 @media (max-width: 480px) {
   #duels-active .duel .who,
   #duels-resolved .duel .who { grid-template-columns: 38px minmax(0,1fr); column-gap: 7px; }
@@ -6497,7 +6395,6 @@ html,body {
   border: 1px solid var(--line);
   border-radius: var(--r-md);
   font: 700 var(--fs-body) var(--font-body);
-  color: var(--text-2);
   background: transparent;
   transition: transform .2s,box-shadow .2s,border-color .2s;
 }
@@ -6507,7 +6404,7 @@ html,body {
    DRH V109 FINAL — approved branding, hero alignment, smart nav
    ================================================================ */
 /* 1. Only the hero status bar's values become DRH cyan. */
-#hero .hero-bar > span > b { color: #22D3EE; }
+#hero .hero-bar > span > b { color: var(--cyan); }
 #hero .hero-bar #tk-sync[data-status="connected"],
 #hero .hero-bar #tk-sync.connected { color: var(--emerald); }
 /* Existing feed logic uses text CONNECTED; CSS :has() is not needed.
@@ -6610,7 +6507,6 @@ body > .top-nav .nav-links { margin-left: auto; }
 }
 
 /* DRH Broadcast Experience — scoped enhancement; no global component overrides */
-#hero { isolation:isolate; }
 .drh-broadcast-hud {position:absolute;inset:0;z-index:2;pointer-events:none;color:rgba(185,242,255,.75);font:600 10px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.13em;overflow:hidden}
 .drh-broadcast-hud__top{position:absolute;top:92px;left:clamp(20px,4vw,72px);right:clamp(20px,4vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px;text-shadow:0 0 12px rgba(0,225,255,.65)}
 .drh-broadcast-mark{display:flex;align-items:center;gap:10px}.drh-broadcast-mark i,.drh-broadcast-timing__lead i{width:7px;height:7px;background:var(--cyan,#22d3ee);border-radius:50%;box-shadow:0 0 10px var(--cyan,#22d3ee);animation:drh-broadcast-beacon 2.8s ease-in-out infinite}
@@ -6621,7 +6517,7 @@ body > .top-nav .nav-links { margin-left: auto; }
 .drh-broadcast-timing{position:relative;overflow:hidden;box-shadow:inset 0 1px 0 rgba(34,211,238,.28),0 -10px 36px rgba(34,211,238,.08)}
 .drh-broadcast-timing:after{content:"";position:absolute;top:0;left:-25%;width:24%;height:1px;background:linear-gradient(90deg,transparent,#8df6ff,transparent);box-shadow:0 0 13px #22d3ee;animation:drh-broadcast-sweep 9s linear infinite;pointer-events:none}
 .drh-broadcast-timing__lead{display:inline-flex;align-items:center;gap:8px;font-size:9px;letter-spacing:.12em;color:var(--cyan,#22d3ee);white-space:nowrap}
-.drh-broadcast-signal{display:flex;align-items:center;gap:9px;margin:12px 0 0;color:rgba(195,218,228,.72);font:700 10px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em}
+.drh-broadcast-signal{display:flex;gap:9px;margin:12px 0 0;color:rgba(195,218,228,.72);font:700 10px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em}
 .drh-broadcast-signal__dot{width:7px;height:7px;border-radius:50%;background:#697d87;flex:none}.drh-broadcast-signal.is-active{color:#bdf7ff}.drh-broadcast-signal.is-active .drh-broadcast-signal__dot{background:var(--cyan,#22d3ee);box-shadow:0 0 0 4px rgba(34,211,238,.12),0 0 14px rgba(34,211,238,.85);animation:drh-broadcast-beacon 2.8s ease-in-out infinite}
 .drh-duel-spotlight{display:flex;align-items:center;justify-content:center;gap:clamp(14px,4vw,55px);padding:10px 14px 16px;color:rgba(240,204,149,.62);font:700 10px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.16em;text-align:center}
 .drh-duel-spotlight b{position:relative;color:#ffc784;font-size:clamp(23px,3vw,36px);font-weight:900;letter-spacing:.04em;text-shadow:0 0 20px rgba(255,158,55,.35)}
@@ -6791,7 +6687,6 @@ body > .top-nav .nav-links { margin-left: auto; }
 #timing .sh-left h2,
 #challenges .ch-paddock .sh-left h2,
 #hall-of-fame .sh-left h2 {
-  font-style: italic !important;
   font-weight: 900;
 }
 
@@ -6827,11 +6722,9 @@ h1.hero-title,
 .hero-title {
   font-family: var(--f-d, "Archivo", sans-serif) !important;
   font-style: italic !important;
-  font-weight: 900 !important;
   font-size: clamp(60px, 13vw, 186px) !important;
   line-height: .8 !important;
   letter-spacing: -.035em !important;
-  text-transform: uppercase;
   transform: none !important;
   clip-path: none !important;
   background: linear-gradient(120deg,
@@ -6863,7 +6756,6 @@ h1.hero-title,
 
 /* Η κίτρινη τελεία μένει solid */
 .hero-title .sq {
-  background: var(--yellow) !important;
   -webkit-text-fill-color: var(--yellow) !important;
   color: var(--yellow) !important;
   display: inline-block;
@@ -6991,7 +6883,6 @@ h1.hero-title,
    LEVEL 3 (bonus) — Αρίθμηση ενοτήτων
    Χρησιμοποιεί το υπάρχον .sec-no όπου υπάρχει· προσθέτει όπου λείπει.
    ──────────────────────────────────────────────────────────────────────────── */
-.section-head .sh-left { position: relative; }
 
 /* ────────────────────────────────────────────────────────────────────────────
    ΑΣΦΑΛΕΙΑ — prefers-reduced-motion
@@ -7151,14 +7042,10 @@ h1.hero-title,
    ──────────────────────────────────────────────────────────────────────────── */
 :root {
   /* Palette */
-  --cyan:#22d3ee; --fuchsia:#e879f9; --violet:#a78bfa; --yellow:#facc15;
-  --emerald:#34d399; --red:#ef4444; --orange:#fb923c; --amber:#f59e0b;
 
-  /* Surfaces */
-  --bg:#0a0a0f; --s1:#141419; --s2:#1a1a22; --s3:#22222c;
+  /* Surfaces */ --s1:#141419; --s2:#1a1a22; --s3:#22222c;
 
   /* Text */
-  --text:#fff;
   --text-2:rgba(255,255,255,.7);
   --text-3:rgba(255,255,255,.48);
   --dim:rgba(255,255,255,.32);
@@ -7168,9 +7055,6 @@ h1.hero-title,
   --rule-2:rgba(255,255,255,.16);
 
   /* Fonts */
-  --f-d:"Archivo",system-ui,sans-serif;
-  --f-b:"Inter",system-ui,sans-serif;
-  --f-m:"JetBrains Mono",ui-monospace,monospace;
 
   /* Geometry */
   --skew:-12deg;
@@ -7477,9 +7361,7 @@ h1.hero-title,
 }
 
 .rc-btn {
-  background: var(--cyan) !important;
   color: #04121a !important;
-  border-radius: 0 !important;
 }
 .rc-btn:hover { filter: none; background: #4fe3f8 !important; }
 
@@ -7518,20 +7400,6 @@ h1.hero-title,
    00 · TOKENS — η παλέτα του Cyber Deck
    ──────────────────────────────────────────────────────────────────────────── */
 :root{
-  --cd-bg:#08080c;
-  --cd-panel:#101017;
-  --cd-panel-2:#15151e;
-  --cd-well:#0b0b11;
-  --cd-line:rgba(255,255,255,.10);
-  --cd-line-soft:rgba(255,255,255,.06);
-  --cd-line-hard:rgba(255,255,255,.22);
-  --cd-ink:#ffffff;
-  --cd-ink-2:rgba(255,255,255,.70);
-  --cd-ink-3:rgba(255,255,255,.46);
-  --cd-ink-4:rgba(255,255,255,.30);
-
-  --cyan:#22d3ee; --fuchsia:#e879f9; --violet:#a78bfa; --yellow:#facc15;
-  --emerald:#34d399; --red:#ef4444; --orange:#fb923c; --amber:#f59e0b;
 
   /* γεωμετρία: σκληρή, όχι μαλακή */
   --cd-r:2px;
@@ -7557,7 +7425,7 @@ body{
   color:var(--cd-ink);
 }
 
-::selection{ background:rgba(34,211,238,.26); color:#fff; }
+::selection{ background:rgba(34,211,238,.26); color:var(--text); }
 
 /* ────────────────────────────────────────────────────────────────────────────
    02 · SECTION ACCENTS — κάθε ενότητα έχει το δικό της χρώμα
@@ -7577,7 +7445,6 @@ body{
 .top-nav{
   background:rgba(8,8,12,.82) !important;
   backdrop-filter:blur(14px) saturate(1.1);
-  border-bottom:1px solid var(--cd-line) !important;
   padding-block:10px !important;
 }
 .top-nav::after{
@@ -7709,22 +7576,17 @@ h1.hero-title .sq,
   border-left:2px solid var(--cyan);
   padding-left:14px;
 }
-.hero-sub em{ font-style:normal !important; }
 .hero-sub b{ color:var(--cd-ink) !important; font-weight:700; }
 
 /* CTA — slant block, dark ink */
 .hero-cta{
-  border-radius:0 !important;
   background:var(--cyan) !important;
   color:#05060a !important;
-  font-family:var(--f-m) !important;
   font-size:9px !important;
   font-weight:700 !important;
   letter-spacing:.20em !important;
   text-transform:uppercase;
   padding:13px 26px !important;
-  border:0 !important;
-  box-shadow:none !important;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);
   transition:background .18s, transform .18s;
 }
@@ -7772,10 +7634,8 @@ h1.hero-title .sq,
 .fastlap{
   background:var(--cd-well) !important;
   border:1px solid var(--cd-line) !important;
-  border-top:2px solid var(--yellow) !important;
   border-radius:0 !important;
   padding:16px 20px !important;
-  box-shadow:none !important;
   clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cd-cut-sm)),calc(100% - var(--cd-cut-sm)) 100%,0 100%);
 }
 .fl-kick{
@@ -7804,7 +7664,6 @@ h1.hero-title .sq,
 /* ── hero telemetry bar ───────────────────────────────────────────────────── */
 .hero-bar{
   background:rgba(8,8,12,.92) !important;
-  border-top:1px solid var(--cd-line) !important;
   backdrop-filter:blur(8px);
 }
 .hero-bar > span{
@@ -7824,7 +7683,6 @@ h1.hero-title .sq,
   letter-spacing:.06em;
 }
 .drh-broadcast-timing__lead{
-  color:var(--cyan) !important;
   font-weight:700 !important;
 }
 .drh-broadcast-timing__lead i{ background:var(--red) !important; }
@@ -7958,7 +7816,6 @@ h1.hero-title .sq,
 #timing #live-card{ clip-path:none; }
 
 .card-head{
-  border-bottom:1px solid var(--cd-line) !important;
   padding-bottom:12px !important;
   margin-bottom:16px !important;
   align-items:flex-start !important;
@@ -7970,15 +7827,12 @@ h1.hero-title .sq,
   letter-spacing:-.02em !important;
   text-transform:uppercase;
 }
-.card-head h3 i{ font-style:normal !important; color:var(--acc,var(--cyan)) !important; }
+.card-head h3 i{ color:var(--acc,var(--cyan)) !important; }
 
 .tag{
-  border-radius:0 !important;
-  font-family:var(--f-m) !important;
   font-size:7.5px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
-  padding:5px 9px !important;
   border:1px solid var(--cd-line) !important;
   background:rgba(255,255,255,.04) !important;
   color:var(--cd-ink-3) !important;
@@ -8009,7 +7863,6 @@ h1.hero-title .sq,
 .pod{
   background:var(--cd-well);
   border:1px solid var(--cd-line);
-  border-bottom:0;
   padding:14px 10px 0;
   max-width:none !important;
 }
@@ -8065,8 +7918,7 @@ h1.hero-title .sq,
 .pod.p1 .ptime{ color:var(--yellow); }
 .pod.p1 .block{
   height:64px !important;
-  background:var(--yellow) !important;
-  color:#0a0a0f !important;
+  color:var(--bg) !important;
   font-size:15px !important;
   align-items:flex-start !important;
   justify-content:flex-start !important;
@@ -8098,7 +7950,6 @@ h1.hero-title .sq,
 .intel-grid{ gap:1px !important; background:var(--cd-line-soft); border:1px solid var(--cd-line); }
 .itile{
   background:var(--cd-well) !important;
-  border:0 !important;
   border-radius:0 !important;
   padding:14px !important;
 }
@@ -8173,7 +8024,7 @@ h1.hero-title .sq,
 .lb-row.r1 .rk{
   background:var(--yellow) !important;
   border-color:var(--yellow) !important;
-  color:#0a0a0f !important;
+  color:var(--bg) !important;
   box-shadow:none !important;
 }
 .lb-row.r2 .rk{ border-color:rgba(203,213,225,.4) !important; color:var(--cd-ink-2) !important; }
@@ -8249,7 +8100,6 @@ h1.hero-title .sq,
   font-size:8px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
-  color:var(--cyan) !important;
 }
 
 /* tabs */
@@ -8262,17 +8112,13 @@ h1.hero-title .sq,
 }
 .lt-tab{
   border-radius:0 !important;
-  font-family:var(--f-m) !important;
   font-size:8px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
-  color:var(--cd-ink-3) !important;
   padding:7px 12px !important;
   background:none !important;
-  border:0 !important;
 }
 .lt-tab.on{
-  background:var(--cyan) !important;
   color:#05060a !important;
   font-weight:700 !important;
 }
@@ -8290,7 +8136,6 @@ h1.hero-title .sq,
 .drh-radio-item{
   border-radius:0 !important;
   background:none !important;
-  border:0 !important;
   border-top:1px solid var(--cd-line-soft) !important;
   padding-top:10px !important;
   margin-top:10px !important;
@@ -8311,7 +8156,6 @@ h1.hero-title .sq,
   font-family:var(--f-b) !important;
   font-size:12px !important;
   line-height:1.55 !important;
-  color:var(--cd-ink-2) !important;
   margin-top:6px !important;
 }
 .drh-radio-waiting{ opacity:.55; }
@@ -8415,11 +8259,10 @@ h1.hero-title .sq,
   font-size:8px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
-  color:var(--cd-ink-3) !important;
 }
 .margin-card{
   background:var(--yellow) !important;
-  color:#0a0a0f !important;
+  color:var(--bg) !important;
   border:0 !important;
   border-radius:0 !important;
   clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);
@@ -8438,15 +8281,13 @@ h1.hero-title .sq,
   font-size:clamp(52px,7vw,86px) !important;
   line-height:.9;
   font-variant-numeric:tabular-nums;
-  color:#0a0a0f !important;
+  color:var(--bg) !important;
 }
 
 /* ────────────────────────────────────────────────────────────────────────────
    12 · RIBBON
    ──────────────────────────────────────────────────────────────────────────── */
 .ribbon{
-  border-top:1px solid var(--cd-line) !important;
-  border-bottom:1px solid var(--cd-line) !important;
   background:rgba(255,255,255,.015);
 }
 .ribbon-line{
@@ -8471,7 +8312,6 @@ h1.hero-title .sq,
 .spot-grid{ gap:1px !important; background:var(--cd-line-soft); }
 .spot-item{
   background:var(--cd-well) !important;
-  border:0 !important;
   border-radius:0 !important;
   padding:14px !important;
 }
@@ -8523,14 +8363,11 @@ h1.hero-title .sq,
   font-family:var(--f-m) !important;
   font-size:8px !important;
   letter-spacing:.2em;
-  color:var(--cd-ink-4) !important;
 }
 .riv-gap{
-  font-family:var(--f-m) !important;
   font-weight:700 !important;
   font-size:14px !important;
   font-variant-numeric:tabular-nums;
-  color:var(--orange) !important;
 }
 .riv-opened-tag{
   font-family:var(--f-m) !important;
@@ -8553,12 +8390,9 @@ h1.hero-title .sq,
   color:var(--cd-ink-4) !important;
 }
 .arc-week{
-  border-radius:0 !important;
   border:1px solid var(--cd-line) !important;
   background:var(--cd-well) !important;
   color:var(--cd-ink) !important;
-  font-family:var(--f-m) !important;
-  font-size:11px !important;
   padding:8px 12px !important;
 }
 .arc-week:focus{ border-color:var(--violet) !important; }
@@ -8571,7 +8405,6 @@ h1.hero-title .sq,
   color:var(--cd-ink-4) !important;
 }
 .arc-track{
-  font-family:var(--f-d) !important;
   font-weight:900 !important;
   font-size:clamp(18px,2.4vw,30px) !important;
   letter-spacing:-.02em !important;
@@ -8645,10 +8478,8 @@ h1.hero-title .sq,
   font-size:7.5px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
-  color:var(--yellow) !important;
 }
 .hof-name{
-  font-family:var(--f-d) !important;
   font-weight:900 !important;
   font-size:clamp(26px,3.4vw,46px) !important;
   letter-spacing:-.03em !important;
@@ -8658,7 +8489,6 @@ h1.hero-title .sq,
 .hof-sub{
   font-family:var(--f-b) !important;
   font-size:11.5px !important;
-  color:var(--cd-ink-3) !important;
   margin-top:4px;
 }
 .hof-cols{ border-top:1px solid var(--cd-line); margin-top:16px; padding-top:14px; }
@@ -8692,7 +8522,6 @@ h1.hero-title .sq,
   font-size:7.5px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
-  color:var(--cd-ink-4) !important;
   border-top:1px solid var(--cd-line);
   padding-top:10px;
 }
@@ -8716,8 +8545,6 @@ h1.hero-title .sq,
   color:var(--cyan) !important;
 }
 .rc-title{
-  font-family:var(--f-d) !important;
-  font-weight:900 !important;
   text-transform:uppercase;
   letter-spacing:-.02em;
 }
@@ -8725,7 +8552,6 @@ h1.hero-title .sq,
   font-family:var(--f-b) !important;
   font-size:12.5px !important;
   line-height:1.6 !important;
-  color:var(--cd-ink-3) !important;
 }
 .rc-cd{
   border:1px solid var(--cd-line);
@@ -8749,7 +8575,6 @@ h1.hero-title .sq,
 }
 .rc-btn{
   border-radius:0 !important;
-  background:var(--cyan) !important;
   color:#05060a !important;
   font-family:var(--f-m) !important;
   font-size:8px !important;
@@ -8757,12 +8582,10 @@ h1.hero-title .sq,
   letter-spacing:.18em !important;
   text-transform:uppercase;
   padding:11px 16px !important;
-  border:0 !important;
   clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);
 }
 .rc-btn.off{
   background:none !important;
-  color:var(--cd-ink-3) !important;
   border:1px solid var(--cd-line) !important;
   clip-path:none;
 }
@@ -8787,7 +8610,7 @@ h1.hero-title .sq,
 /* ────────────────────────────────────────────────────────────────────────────
    17 · DRAWER / OVERLAY / MODAL / TOAST
    ──────────────────────────────────────────────────────────────────────────── */
-#overlay{ background:rgba(4,4,8,.80) !important; backdrop-filter:blur(8px) !important; }
+#overlay{ background:rgba(4,4,8,.80) !important; }
 #drawer{
   background:var(--cd-panel) !important;
   border-left:1px solid var(--cd-line-hard) !important;
@@ -8832,14 +8655,12 @@ h1.hero-title .sq,
 }
 .dr-share{
   border-radius:0 !important;
-  background:var(--cyan) !important;
   color:#05060a !important;
   font-family:var(--f-m) !important;
   font-size:8px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
   font-weight:700 !important;
-  border:0 !important;
   clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);
 }
 .dr-h{
@@ -8898,7 +8719,7 @@ h1.hero-title .sq,
   font-family:var(--f-m) !important;
   font-weight:700 !important;
   background:var(--yellow) !important;
-  color:#0a0a0f !important;
+  color:var(--bg) !important;
   border-radius:0 !important;
   width:22px; height:22px;
   display:grid; place-items:center;
@@ -8948,7 +8769,6 @@ h1.hero-title .sq,
    18 · FOOTER
    ──────────────────────────────────────────────────────────────────────────── */
 footer{
-  border-top:1px solid var(--cd-line) !important;
   background:var(--cd-well) !important;
   margin-top:48px;
 }
@@ -9037,8 +8857,6 @@ footer .drh-footer-logo{ filter:grayscale(.25) brightness(1.6); opacity:.8; }
 /* ── 22 · SECTION HEAD → framed panel με ghost numeral ───────────────────── */
 .section-head{
   display:block !important;
-  position:relative;
-  overflow:hidden;
   border:1px solid var(--cd-line) !important;
   border-top:2px solid var(--acc,var(--cyan)) !important;
   border-bottom:0 !important;
@@ -9050,18 +8868,13 @@ footer .drh-footer-logo{ filter:grayscale(.25) brightness(1.6); opacity:.8; }
   clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);
 }
 .section-head::after{
-  position:absolute;
   right:16px;
   bottom:-18px;
   font-family:var(--f-d);
-  font-weight:900;
   font-size:96px;
   line-height:1;
   letter-spacing:-.06em;
-  color:transparent;
   -webkit-text-stroke:1px rgba(255,255,255,.08);
-  pointer-events:none;
-  z-index:0;
 }
 #track-reveal  .section-head::after{ content:"01"; }
 #timing        .section-head::after{ content:"02"; }
@@ -9069,8 +8882,6 @@ footer .drh-footer-logo{ filter:grayscale(.25) brightness(1.6); opacity:.8; }
 #challenges .ch-paddock       .section-head::after{ content:"05"; }
 #archive       .section-head::after{ content:"06"; }
 #hall-of-fame  .section-head::after{ content:"07"; }
-
-.section-head .sh-left{ position:relative; z-index:1; }
 .section-head h2,
 .sh-left h2{
   font-size:clamp(26px,4vw,50px) !important;
@@ -9092,7 +8903,6 @@ footer .drh-footer-logo{ filter:grayscale(.25) brightness(1.6); opacity:.8; }
 /* ── 23 · PAGE HEAD → control deck band ─────────────────────────────────── */
 .page-head{
   border:1px solid var(--cd-line) !important;
-  border-left:3px solid var(--cyan) !important;
   background:var(--cd-panel-2) !important;
   padding:22px 24px !important;
   clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);
@@ -9142,11 +8952,9 @@ h1.hero-title,
 }
 /* hero bottom γίνεται ενιαίο panel */
 .hero-bottom{
-  border-top:1px solid var(--cd-line) !important;
   padding-top:18px !important;
 }
 .hero-bar{
-  border-top:1px solid var(--cd-line) !important;
   border-bottom:1px solid var(--cd-line) !important;
 }
 
@@ -9166,7 +8974,6 @@ h1.hero-title,
 /* ── 26 · INVERTED OFFICIAL PANEL — Challenges σε κίτρινο ───────────────── */
 #challenges .ch-card{
   background:var(--yellow) !important;
-  border:0 !important;
   border-radius:0 !important;
   color:#08080c !important;
   clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%);
@@ -9201,16 +9008,12 @@ h1.hero-title,
   letter-spacing:.18em;
 }
 #challenges .ch-top::after{
-  position:absolute;
   right:20px; bottom:-26px;
   font-family:var(--f-d);
-  font-weight:900;
   font-size:110px;
   line-height:1;
   letter-spacing:-.06em;
-  color:transparent;
   -webkit-text-stroke:1px rgba(8,8,12,.18);
-  pointer-events:none;
 }
 #challenges .drh-broadcast-signal{
   border:1px solid rgba(8,8,12,.3) !important;
@@ -9246,15 +9049,11 @@ h1.hero-title,
 }
 #championship .tf-card::after{
   content:"VS";
-  position:absolute;
   right:18px; bottom:-22px;
   font-family:var(--f-d);
-  font-weight:900;
   font-size:110px;
   line-height:1;
-  color:transparent;
   -webkit-text-stroke:1px rgba(232,121,249,.16);
-  pointer-events:none;
 }
 #championship .tf-h{
   font-size:clamp(22px,3.2vw,42px) !important;
@@ -9324,7 +9123,7 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
   display:flex;justify-content:space-between;align-items:center;gap:24px;
 }
 .page-head .ph-kick{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--cd-dim,#8b93a7)}
-.page-head .ph-title{font-size:clamp(30px,4.2vw,52px)!important;margin-top:6px;color:#fff}
+.page-head .ph-title{font-size:clamp(30px,4.2vw,52px)!important;margin-top:6px;color:var(--text)}
 .page-head .ph-title span{color:var(--cyan)}
 .page-head .ph-meta{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--cd-dim,#8b93a7);white-space:nowrap;padding-bottom:4px}
 /* --- Τύπος Β: section heads --- */
@@ -9336,7 +9135,7 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
 .section-head .sh-left{position:relative;z-index:1}
 .section-head .kick{
   display:inline-flex;align-items:center;gap:9px;
-  background:var(--acc);color:#0a0a0f!important;
+  background:var(--acc);color:var(--bg)!important;
   font-family:var(--f-m,monospace);font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   padding:6px 16px 6px 12px;
   clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
@@ -9344,7 +9143,7 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
 .section-head .kick .sec-no{font-weight:700;opacity:.75}
 .section-head h2{
   font-family:var(--f-d,"Archivo",sans-serif)!important;font-weight:900!important;font-style:normal!important;
-  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;line-height:1;margin-top:14px;color:#fff;
+  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;line-height:1;margin-top:14px;color:var(--text);
 }
 .section-head h2 span{color:var(--acc)}
 .section-head p{color:var(--cd-dim,#8b93a7);font-size:13px;margin-top:8px;max-width:60ch}
@@ -9368,14 +9167,14 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
 }
 .eml-band .eml-kick{
   display:inline-flex;align-items:center;gap:9px;
-  background:var(--cyan);color:#0a0a0f;
+  background:var(--cyan);color:var(--bg);
   font-family:var(--f-m,monospace);font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   padding:6px 16px 6px 12px;
   clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
 }
 .eml-band .eml-title{
   font-family:var(--f-d,"Archivo",sans-serif)!important;font-weight:900!important;font-style:normal!important;
-  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;margin-top:14px;color:#fff;
+  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;margin-top:14px;color:var(--text);
 }
 .eml-band .eml-title span{color:var(--cyan)}
 .eml-band .eml-right{
@@ -9390,14 +9189,14 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
 /* championship/challenges heads (μέσα σε card) στο ίδιο σύστημα */
 .tf-card>.kick,.ch-card .ch-top .sh-left .kick{
   display:inline-flex;align-items:center;gap:9px;
-  background:var(--acc);color:#0a0a0f!important;
+  background:var(--acc);color:var(--bg)!important;
   font-family:var(--f-m,monospace);font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   padding:6px 16px 6px 12px;
   clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
 }
 .tf-card>h2,.ch-card .ch-top h2{
   font-family:var(--f-d,"Archivo",sans-serif)!important;font-weight:900!important;font-style:normal!important;
-  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;margin-top:14px;color:#fff;
+  font-size:clamp(24px,3vw,38px)!important;letter-spacing:-.02em;margin-top:14px;color:var(--text);
 }
 .tf-card>h2 span,.ch-card .ch-top h2 span{color:var(--acc)}
 .ch-card .ch-top{padding:18px 22px 4px}
@@ -9423,15 +9222,13 @@ h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor
 .section-head{margin-top:44px!important}
 .eml-band{margin-top:44px!important}
 /* 5. OFFICIAL CHALLENGES — ίδιο σύστημα head */
-#challenges .ch-top{position:relative;overflow:hidden;border:1px solid var(--orange);background:#0a0a0f;padding:18px 22px 16px!important;margin:0}
+#challenges .ch-top{position:relative;overflow:hidden;border:1px solid var(--orange);background:#0a0a0f;margin:0}
 #challenges .ch-top::after{content:"03";position:absolute;right:14px;bottom:-24px;pointer-events:none;font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:150px;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(251,146,60,.28)}
-#challenges .ch-top .sh-left{position:relative;z-index:1}
 #challenges .ch-card>.tag{margin:14px 18px 0}
-#challenges .duel .who .n .nm{color:#fff}
+#challenges .duel .who .n .nm{color:var(--text)}
 /* 6. Η ΣΕΖΟΝ ΣΕ ΑΡΙΘΜΟΥΣ — 4 κουτάκια σε μια σειρά */
 .intel-grid{grid-template-columns:repeat(4,1fr)!important}
-.intel-grid .itile{border-right:1px solid var(--cd-line,rgba(255,255,255,.1))!important;border-bottom:0!important;min-height:110px}
-.intel-grid .itile:last-child{border-right:0!important}
+.intel-grid .itile{border-right:1px solid var(--cd-line,rgba(255,255,255,.1))!important;min-height:110px}
 .intel-grid .itile:nth-child(2){background:transparent!important;color:inherit!important}
 .intel-grid .itile .it-v{font-size:clamp(22px,2.4vw,30px)}
 @media(max-width:900px){.intel-grid{grid-template-columns:1fr 1fr!important}}
@@ -9483,13 +9280,13 @@ h1,h2,h3,.kick,.eml-kick,.tf-card>h2,.ch-card .ch-top h2,.arc-track,.hof-name,
    ============================================================ */
 #challenges .ch-top .kick,#championship .tf-card>.kick{
   display:inline-flex!important;align-items:center!important;gap:9px!important;
-  background:var(--acc)!important;color:#0a0a0f!important;
+  background:var(--acc)!important;color:var(--bg)!important;
   font-family:var(--f-m,monospace)!important;font-size:9px!important;font-weight:700!important;
   letter-spacing:.18em!important;text-transform:uppercase!important;
   padding:6px 18px 6px 14px!important;
   clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)!important;
 }
-#challenges .ch-top .kick .sec-no,#championship .tf-card>.kick .sec-no{color:#0a0a0f!important;opacity:.75}
+#challenges .ch-top .kick .sec-no,#championship .tf-card>.kick .sec-no{color:var(--bg)!important;opacity:.75}
 /* championship tf-card → section head σύστημα: frame + ghost */
 #championship .tf-card{position:relative;overflow:hidden;border:1px solid var(--fuchsia);background:var(--cd-panel,#141419)}
 #championship .tf-card::after{content:"04";position:absolute;right:14px;bottom:-24px;pointer-events:none;font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:150px;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(232,121,249,.28)}
@@ -9515,11 +9312,7 @@ body{font-size:15px}
 .tag{font-size:10px!important}
 .ph-kick,.ph-meta{font-size:10px!important}
 .d-top,.d-foot,.spec{font-size:9px!important}
-.lb-head{font-size:9px!important}
-.drh-radio-head{font-size:9px!important}
-.drh-radio-text{font-size:13px!important}
 .hero-bar{font-size:9px!important}
-.hero-bar b{font-size:12px!important}
 .fl-kick,.fl-meta,.rc-kick,.rc-meta{font-size:9px!important}
 .spot-k,.riv-vs,.riv-days{font-size:9px!important}
 .dr-h{font-size:10px!important}
@@ -9527,7 +9320,7 @@ body{font-size:15px}
 .arc-kick,.arc-stats{font-size:9px!important}
 .mc-kick,.mc-sub{font-size:9px!important}
 .hero-sub{font-size:17px!important}
-.hero-cta{font-size:11px!important;padding:14px 22px!important}
+.hero-cta{padding:14px 22px!important}
 /* 2. RD μηνύματα: σαν κάρτες (κομμένη γωνία) + πιο ορατά */
 .drh-radio-item{
   clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)!important;
@@ -9536,11 +9329,11 @@ body{font-size:15px}
 .drh-radio-waiting{background:#1a1a22!important;opacity:1!important}
 /* 3+4. CHALLENGES: κανονικό section όπως τα άλλα, όχι κίτρινο */
 #challenges .ch-card,.ch-card{background:var(--cd-panel,#141419)!important;border:1px solid var(--orange)!important}
-#challenges .ch-card .tag{background:var(--orange)!important;color:#0a0a0f!important;border-color:var(--orange)!important}
-#challenges .ch-top{background:var(--cd-panel,#141419)!important;border:1px solid var(--orange)!important}
-#challenges .ch-top h2{color:#fff!important}
+#challenges .ch-card .tag{background:var(--orange)!important;color:var(--bg)!important;border-color:var(--orange)!important}
+#challenges .ch-top{border:1px solid var(--orange)!important}
+#challenges .ch-top h2{color:var(--text)!important}
 #challenges .duel,#challenges .duel-no-flight{background:var(--cd-panel2,#1a1a22)!important;border-color:rgba(255,255,255,.1)!important}
-#challenges .ch-top .kick{background:var(--orange)!important;color:#0a0a0f!important}
+#challenges .ch-top .kick{background:var(--orange)!important}
 #challenges .ch-meta{color:var(--dimmer,rgba(255,255,255,.4))!important}
 /* 6. Podium 1/3 · Grid 2/3 */
 .timing-grid{grid-template-columns:1fr 2fr!important}
@@ -9550,27 +9343,27 @@ body{font-size:15px}
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)!important;
 }
 /* 8. THE BREAKTHROUGH solid emerald όπως το margin */
-#challenges .ch-paddock .drh-breakthrough-panel{background:var(--emerald,#34d399)!important;color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel{background:var(--emerald,#34d399)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .card-head{border-color:rgba(10,10,15,.2)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .card-head h3{color:#0a0a0f!important}
-#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 i{color:#0a0a0f!important}
-#challenges .ch-paddock .drh-breakthrough-panel .tag{background:transparent!important;border-color:rgba(10,10,15,.45)!important;color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .card-head h3{color:var(--bg)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 i{color:var(--bg)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .tag{background:transparent!important;border-color:rgba(10,10,15,.45)!important;color:var(--bg)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item{border-color:rgba(10,10,15,.2)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-k{color:rgba(10,10,15,.6)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .spot-v{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .spot-v{color:var(--bg)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-s{color:rgba(10,10,15,.75)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item::after{background:rgba(10,10,15,.2)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item::before{background:#0a0a0f!important}
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item{background:#0a0a0f!important;color:#fff!important;border-color:rgba(10,10,15,.5)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item{background:#0a0a0f!important;color:var(--text)!important;border-color:rgba(10,10,15,.5)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-text{color:rgba(255,255,255,.75)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .rd-note{background:rgba(10,10,15,.12)!important;border-color:rgba(10,10,15,.35)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .rd-note .rdn-tag{color:#0a0a0f!important;border-color:rgba(10,10,15,.45)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .rd-note .rdn-tag{color:var(--bg)!important;border-color:rgba(10,10,15,.45)!important}
 /* 9. THE MARGIN → χρώμα section (fuchsia) */
-#championship .margin-card{background:var(--fuchsia,#e879f9)!important;color:#0a0a0f!important}
+#championship .margin-card{background:var(--fuchsia,#e879f9)!important}
 #championship .margin-card::before{display:none!important}
 #championship .margin-card .mc-kick{color:rgba(10,10,15,.65)!important}
-#championship .margin-card .mc-t{color:#0a0a0f!important;border-color:rgba(10,10,15,.2)!important}
-#championship .margin-card .mc-n{color:#0a0a0f!important}
+#championship .margin-card .mc-t{color:var(--bg)!important;border-color:rgba(10,10,15,.2)!important}
+#championship .margin-card .mc-n{color:var(--bg)!important}
 #championship .margin-card .mc-sub{color:rgba(10,10,15,.65)!important}
 
 
@@ -9578,7 +9371,6 @@ body{font-size:15px}
    ROUND 4 — 6 διορθώσεις (2026-11-20)
    ============================================================ */
 /* 2. eml-band φεύγει (ο grid head έχει ήδη το 02) */
-.eml-band{display:none!important}
 /* 1. αριθμός chip: πλήρης δύναμη, χωρίς bg */
 .kick .sec-no,.eml-kick .sec-no{opacity:1!important;background:none!important;box-shadow:none!important;color:inherit!important;padding:0!important}
 /* 4. όλα τα buttons mono-skew δεξιά */
@@ -9588,10 +9380,9 @@ body{font-size:15px}
 }
 /* 5. BREAKTHROUGH titles σκούρα πάνω στο solid emerald (inline styles νικιούνται) */
 #challenges .ch-paddock .drh-breakthrough-panel .card-head h3,
-#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 i{color:#0a0a0f!important}
-#challenges .ch-paddock .drh-breakthrough-panel .card-head .tag{background:transparent!important;color:#0a0a0f!important;border-color:rgba(10,10,15,.45)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 i{color:var(--bg)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .card-head .tag{background:transparent!important;color:var(--bg)!important;border-color:rgba(10,10,15,.45)!important}
 /* 6. CHALLENGES: ένα frame — το ch-card γίνεται διαφανές container */
-#challenges .ch-card{background:transparent!important;border:0!important;clip-path:none!important}
 #challenges .ch-card::after{content:none!important}
 #challenges .ch-top{background:var(--cd-panel,#141419)!important}
 
@@ -9609,15 +9400,15 @@ body{font-size:15px}
 #challenges .ch-top .sh-left{display:block!important}
 #challenges .ch-top .kick{
   display:inline-flex!important;align-items:center!important;gap:9px!important;
-  background:var(--orange,#fb923c)!important;color:#0a0a0f!important;
-  font-family:var(--f-m,monospace)!important;font-size:10px!important;font-weight:700!important;
+  background:var(--orange,#fb923c)!important;
+  font-family:var(--f-m,monospace)!important;font-weight:700!important;
   letter-spacing:.18em!important;text-transform:uppercase!important;
   padding:6px 18px 6px 14px!important;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)!important;
   margin:0!important;
 }
 #challenges .ch-top .kick .sec-no{opacity:1!important;color:inherit!important;background:none!important}
-#challenges .ch-top .kick *{color:#0a0a0f!important}
+#challenges .ch-top .kick *{color:var(--bg)!important}
 #challenges .ch-top .sh-left .kick::before,#challenges .ch-top .kick::after{content:none!important}
 
 
@@ -9625,24 +9416,23 @@ body{font-size:15px}
    ROUND 6 (2026-11-20)
    ============================================================ */
 /* ghost championship: κάτω-δεξιά, πίσω από το περιεχόμενο */
-#championship .tf-card::after{top:auto!important;bottom:-24px!important;right:14px!important;z-index:0!important}
+#championship .tf-card::after{z-index:0!important}
 #championship .tf-card>*{position:relative;z-index:1}
 /* chips χωρίς περιμετρικό border */
 #challenges .ch-top .kick,#championship .tf-card>.kick{border:0!important}
 
 
 /* ROUND 7 — championship ghost: πάνω-δεξιά, ορατό */
-#championship .tf-card::after{top:-18px!important;bottom:auto!important;right:14px!important}
+#championship .tf-card::after{top:-18px!important}
 
 
 /* ROUND 8 (2026-11-20) */
 /* 1. BREAKTHROUGH title ολόιδιο χρώμα */
 #challenges .ch-paddock .drh-breakthrough-panel h3,#challenges .ch-paddock .drh-breakthrough-panel h3 i,
 #challenges .ch-paddock .drh-breakthrough-panel h3 *,#challenges .ch-paddock .drh-breakthrough-panel .card-head h3,
-#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 *{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .card-head h3 *{color:var(--bg)!important}
 /* 3. leaderboard νούμερα χωρίς τετράγωνο */
 .rk{background:none!important;border:0!important;color:var(--t2,rgba(255,255,255,.72))!important;padding:0!important}
-.lb-row.r1 .rk{color:var(--yellow,#facc15)!important}
 /* radio box κάτω από head: spacing */
 #challenges .drh-inline-radio{padding:0 18px 6px!important}
 
@@ -9658,9 +9448,9 @@ body{font-size:15px}
 .kick,.eml-kick,.tf-card>.kick,#challenges .ch-top .kick,
 .lt-tab.on,.pill.on,.arc-week,.hero-cta,.drh-official-pair .tag,#challenges .ch-card .tag,
 .live-pill.on,.rc-btn:hover{
-  color:#0a0a0f!important;
+  color:var(--bg)!important;
 }
-.kick *,.eml-kick *,.tf-card>.kick *{color:#0a0a0f!important}
+.kick *,.eml-kick *,.tf-card>.kick *{color:var(--bg)!important}
 /* 3. hero title γιγάντιος */
 h1.hero-title{font-size:clamp(52px,11vw,150px)!important;line-height:.92!important;letter-spacing:0!important}
 /* 4. κάθετες γραμμές / corners έξω — μόνο κείμενο */
@@ -9675,17 +9465,17 @@ h1.hero-title{font-size:clamp(52px,11vw,150px)!important;line-height:.92!importa
 .section-head .kick,.eml-band .eml-kick,.tf-card>.kick,#challenges .ch-top .kick{
   all:unset;
   display:inline-flex;align-items:center;gap:9px;
-  background:var(--acc,#22d3ee);color:#0a0a0f;
+  background:var(--acc,#22d3ee);color:var(--bg);
   font-family:var(--f-m,monospace);font-size:10px;font-weight:700;
   letter-spacing:.18em;text-transform:uppercase;
   padding:6px 18px 6px 14px;line-height:1.4;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);
 }
 .section-head .kick .sec-no,.tf-card>.kick .sec-no,#challenges .ch-top .kick .sec-no{
-  all:unset;font-weight:700;color:#0a0a0f;font-family:inherit;font-size:inherit;letter-spacing:inherit;
+  all:unset;font-weight:700;color:var(--bg);font-family:inherit;font-size:inherit;letter-spacing:inherit;
 }
 /* hero: super bold */
-h1.hero-title{font-weight:900!important;font-synthesis-weight:auto!important}
+h1.hero-title{font-synthesis-weight:auto!important}
 
 
 /* ROUND 11 (2026-11-20) */
@@ -9698,7 +9488,6 @@ h1.hero-title{-webkit-text-stroke:.7px currentColor;font-weight:900!important;le
 
 
 /* ROUND 12 — championship tf-card χωρίς περίγραμμα */
-#championship .tf-card{border:0!important}
 
 
 /* ROUND 13 — όλα τα hairlines έξω */
@@ -9711,13 +9500,13 @@ h1.hero-title{-webkit-text-stroke:.7px currentColor;font-weight:900!important;le
 
 /* ROUND 14 (2026-11-21) */
 /* championship chip: ίδιο μέγεθος/πλάτος με τα υπόλοιπα */
-#championship .tf-card>.kick{font-size:10px!important;padding:6px 18px 6px 14px!important;line-height:1.4!important}
+#championship .tf-card>.kick{padding:6px 18px 6px 14px!important}
 /* hero: κάθετη γραμμή έξω */
 #hero-radio,#podium-rd{border-left:0!important}
 
 
 /* ROUND 15 — ghost championship δεξιά (left:auto νικά το παλιό left) */
-#championship .tf-card::after{left:auto!important;right:14px!important;top:-14px!important;bottom:auto!important}
+#championship .tf-card::after{top:-14px!important;bottom:auto!important}
 
 
 /* ROUND 16 — spotlight overlay έξω, ghost πάντα ορατό */
@@ -9735,7 +9524,7 @@ h1.hero-title{-webkit-text-stroke:.7px currentColor;font-weight:900!important;le
 
 
 /* ROUND 19 — ghost 02 πίσω στο grid head (ο eml έχει αφαιρεθεί) */
-#timing .section-head::after{content:"02"!important;display:block!important;content:"02"!important}
+#timing .section-head::after{display:block!important;content:"02"!important}
 
 
 /* ROUND 20 — ghost 02: display:block */
@@ -9794,7 +9583,7 @@ body::after{content:none!important;background:none!important}
    ROUND 29 (2026-11-21)
    ============================================================ */
 /* 1. RD μηνύματα: ένα μόνο πλαίσιο (chamfer, όχι border) */
-.drh-radio-item,.drh-radio-waiting{border:0!important;outline:0!important}
+.drh-radio-item,.drh-radio-waiting{outline:0!important}
 /* 2. leaderboard νούμερα: κανένα τετραγωνάκι */
 #timing .lb-row .rk,.lb-row .rk{
   background:none!important;border:0!important;outline:0!important;box-shadow:none!important;
@@ -9803,7 +9592,6 @@ body::after{content:none!important;background:none!important}
 }
 .lb-row.r1 .rk{color:var(--yellow,#facc15)!important}
 /* 3. BREAKTHROUGH: ολόκληρη μία χρωμα — όχι σκούρα εσωτερικά κουτιά */
-#challenges .ch-paddock .drh-breakthrough-panel .spot-item{background:transparent!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item::after{background:rgba(10,10,15,.25)!important}
 
 
@@ -9829,7 +9617,6 @@ body::after{content:none!important;background:none!important}
 /* ============================================================
    BRAND V2 (2026-11-21) — single blue + premium rhythm
    ============================================================ */
-:root{--blue:#0F6FFF}
 section{--acc:var(--blue)!important}
 #track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,#archive,#hall-of-fame{--acc:var(--blue)!important}
 /* hero */
@@ -9839,10 +9626,9 @@ section{--acc:var(--blue)!important}
 /* buttons/tabs/pills */
 .lt-tab.on,.pill.on,.live-pill.on,.arc-week{background:var(--blue)!important;border-color:var(--blue)!important}
 /* signature solid cards */
-#championship .margin-card{background:var(--blue)!important;color:#0a0a0f!important}
-#challenges .ch-paddock .drh-breakthrough-panel{background:var(--blue)!important;color:#0a0a0f!important}
+#championship .margin-card{color:var(--bg)!important}
+#challenges .ch-paddock .drh-breakthrough-panel{color:var(--bg)!important}
 /* duels tags */
-#challenges .ch-card .tag,#challenges .drh-official-pair .tag{background:var(--blue)!important;border-color:var(--blue)!important;color:#0a0a0f!important}
 /* hall of fame → blue (κίτρινο μόνο σε νίκες) */
 .hof-kick,.hof-foot b,.hof-col .v2{color:var(--blue)!important}
 #hall-of-fame .hof-id .pav{color:var(--blue)!important;border-color:rgba(15,111,255,.5)!important}
@@ -9870,7 +9656,7 @@ section{--acc:var(--blue)!important}
   padding:20px 12px;border-right:1px solid rgba(255,255,255,.06);
 }
 .season-strip .ss-item:last-child{border-right:0}
-.season-strip b{font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:clamp(22px,2.6vw,34px);color:#fff;font-variant-numeric:tabular-nums}
+.season-strip b{font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:clamp(22px,2.6vw,34px);color:var(--text);font-variant-numeric:tabular-nums}
 .season-strip .ss-item:last-child b{color:var(--yellow,#facc15)}
 .season-strip span{font-family:var(--f-m,monospace);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--dimmer,rgba(255,255,255,.4))}
 /* statement bands */
@@ -9882,13 +9668,13 @@ section{--acc:var(--blue)!important}
 .band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,14,.82),rgba(8,8,14,.5) 55%,rgba(8,8,14,.86))}
 .band-in{position:relative;z-index:1;padding:56px 48px;width:100%}
 .band-kick{font-family:var(--f-m,monospace);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
-.band-title{font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:clamp(28px,4.6vw,56px);letter-spacing:-.02em;line-height:1;margin-top:12px;color:#fff;text-transform:uppercase}
+.band-title{font-family:var(--f-d,"Archivo",sans-serif);font-weight:900;font-size:clamp(28px,4.6vw,56px);letter-spacing:-.02em;line-height:1;margin-top:12px;color:var(--text);text-transform:uppercase}
 .band-title em{font-style:normal;color:var(--blue)}
 .band-sub{margin-top:12px;font-size:14px;color:rgba(255,255,255,.65);max-width:52ch}
 .band-cta{
   display:inline-flex;align-items:center;gap:10px;margin-top:22px;
   font-family:var(--f-m,monospace);font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase;
-  background:var(--blue);color:#0a0a0f;padding:13px 22px;cursor:pointer;border:0;
+  background:var(--blue);color:var(--bg);padding:13px 22px;cursor:pointer;border:0;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);
 }
 @media(max-width:760px){
@@ -9908,7 +9694,7 @@ section{--acc:var(--blue)!important}
 /* τελεία hero → μπλε */
 .hero-title .sq{background:var(--blue)!important}
 /* podium P1 → μπλε bold */
-.pod.p1 .ppos{color:var(--blue)!important;text-shadow:none!important}
+.pod.p1 .ppos{color:var(--blue)!important}
 .pod.p1 .block,.pod.p2 .block,.pod.p3 .block{background:var(--blue)!important}
 .pod.p2 .ppos,.pod.p3 .ppos{color:var(--t2)!important}
 /* leaderboard leader → μπλε bold */
@@ -9929,13 +9715,13 @@ section{--acc:var(--blue)!important}
 .hof-col .v2 small,.hof-col .v small{color:var(--dimmer)!important}
 /* κάθε κίτρινο/emerald/fuchsia/orange/violet που απέμεινε εκτός RD */
 .itile .it-v,.spot-s,.riv-gap,.riv-tag,.mc-n{color:var(--blue)!important}
-.challenges .tag,.duel .mid .score b{color:#0a0a0f!important}
+.challenges .tag,.duel .mid .score b{color:var(--bg)!important}
 /* RD εξαίρεση — τα αφήνουμε όπως είναι (--radio-color) */
 
 
 /* ROUND 35 — τελευταία λέξη: residuals → μπλε */
-#challenges .ch-top .kick{background:var(--blue)!important;border-color:var(--blue)!important;color:#0a0a0f!important}
-#challenges .ch-card .tag,#challenges .drh-official-pair .tag{background:var(--blue)!important;border-color:var(--blue)!important;color:#0a0a0f!important}
+#challenges .ch-top .kick{background:var(--blue)!important;border-color:var(--blue)!important;color:var(--bg)!important}
+#challenges .ch-card .tag,#challenges .drh-official-pair .tag{background:var(--blue)!important;border-color:var(--blue)!important;color:var(--bg)!important}
 #challenges .duel .mid .score b{color:var(--blue)!important}
 #championship .tf-vs2 b{color:var(--blue)!important}
 #championship .vsd b{color:var(--blue)!important}
@@ -9944,7 +9730,7 @@ section{--acc:var(--blue)!important}
 
 /* ROUND 36 — VS box → blue fill */
 #championship .tf-vs2{background:var(--blue)!important;border-top-color:var(--blue)!important}
-#championship .tf-vs2 b{color:#0a0a0f!important}
+#championship .tf-vs2 b{color:var(--bg)!important}
 #championship .tf-vs2 span{color:rgba(10,10,15,.6)!important}
 
 
@@ -9952,7 +9738,6 @@ section{--acc:var(--blue)!important}
    ROUND 37 (2026-11-21) — STAR hairline system + cyan revert
    ============================================================ */
 /* χρώμα πίσω σε cyan */
-:root{--blue:#22D3EE}
 /* κανένα κουτί: όλες οι κάρτες flat/transparent */
 .card,.duel,.drh-official-active,.drh-official-resolved,
 .reveal-card,.tf-card,.ch-card,.hof-card,.live-card,.podium-card,.intel-card,
@@ -10020,13 +9805,10 @@ section{--acc:var(--blue)!important}
 .hof-col{border-right:0!important}
 /* 3. podium όπως ήταν χρωματιστό */
 .pod.p1 .ppos{color:var(--yellow,#facc15)!important;text-shadow:none!important}
-.pod.p1 .block{background:var(--yellow)!important}
 .pod.p2 .ppos{color:var(--t2)!important}
-.pod.p2 .block{background:rgba(255,255,255,.45)!important}
 .pod.p3 .ppos{color:var(--amber,#f59e0b)!important}
-.pod.p3 .block{background:var(--amber)!important}
 /* 4. RD μηνύματα: box μόνο χρώμα + βούλα pulse */
-.drh-radio-item{background:var(--cd-panel,#141419)!important;border:0!important;clip-path:none!important;position:relative}
+.drh-radio-item{border:0!important;clip-path:none!important;position:relative}
 .drh-radio-item::before{
   content:"";position:absolute;left:14px;top:15px;width:6px;height:6px;border-radius:50%;
   background:var(--radio-color,var(--blue));animation:drhPulse 1.6s infinite;
@@ -10055,9 +9837,8 @@ section{--acc:var(--blue)!important}
 
 
 /* ROUND 40 — το εξωτερικό κουτί των RD containers φεύγει */
-.drh-inline-radio,.drh-inline-timing,.drh-inline-duels,.drh-inline-paddock,.drh-inline-breakthrough,.drh-inline-reveal{
-  background:transparent!important;border:0!important;clip-path:none!important;
-  padding-left:0!important;padding-right:0!important;box-shadow:none!important;
+.drh-inline-radio,.drh-inline-timing,.drh-inline-duels,.drh-inline-paddock,.drh-inline-breakthrough,.drh-inline-reveal{clip-path:none!important;
+  padding-left:0!important;padding-right:0!important;
 }
 .drh-inline-radio .drh-radio-item,.drh-inline-timing .drh-radio-item,.drh-inline-duels .drh-radio-item,
 .drh-inline-paddock .drh-radio-item,.drh-inline-breakthrough .drh-radio-item,.drh-inline-reveal .drh-radio-item{
@@ -10066,28 +9847,26 @@ section{--acc:var(--blue)!important}
 
 
 /* ROUND 41 — RD boxes: cyan fill, μαύρα γράμματα */
-.drh-radio-item{background:var(--blue)!important;color:#0a0a0f!important;border-left:3px solid #0a0a0f!important}
+.drh-radio-item{background:var(--blue)!important;color:var(--bg)!important;border-left:3px solid #0a0a0f!important}
 .drh-radio-item::before{background:#0a0a0f!important}
 .drh-radio-head{color:rgba(10,10,15,.55)!important}
-.drh-radio-head b{color:#0a0a0f!important;border-color:rgba(10,10,15,.4)!important}
+.drh-radio-head b{color:var(--bg)!important;border-color:rgba(10,10,15,.4)!important}
 .drh-radio-text{color:rgba(10,10,15,.85)!important}
 
 
 /* ROUND 42 — RD μέσα σε solid cyan cards: διαφανές, μαύρα γράμματα */
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item,
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting{
-  background:transparent!important;border:0!important;border-left:3px solid #0a0a0f!important;
-  color:#0a0a0f!important;
+#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting{border-left:3px solid #0a0a0f!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item::before,
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting::before{background:#0a0a0f!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-head{color:rgba(10,10,15,.55)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-head b{color:#0a0a0f!important;border-color:rgba(10,10,15,.4)!important}
+#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-head b{color:var(--bg)!important;border-color:rgba(10,10,15,.4)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-text{color:rgba(10,10,15,.85)!important}
 
 
 /* ROUND 43 — RD παντού όπως πριν (σκούρο box + category colors), εκτός BREAKTHROUGH */
-.drh-radio-item{background:var(--cd-panel,#141419)!important;color:#fff!important;border-left:3px solid var(--radio-color,#a78bfa)!important}
+.drh-radio-item{background:var(--cd-panel,#141419)!important;color:var(--text)!important;border-left:3px solid var(--radio-color,#a78bfa)!important}
 .drh-radio-item::before{background:var(--radio-color,#a78bfa)!important}
 .drh-radio-head{color:var(--dimmer,rgba(255,255,255,.4))!important}
 .drh-radio-head b{color:var(--radio-color,#a78bfa)!important;border-color:color-mix(in srgb,var(--radio-color,#a78bfa) 45%,transparent)!important}
@@ -10098,10 +9877,10 @@ section{--acc:var(--blue)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item,
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting,
 #challenges .ch-paddock .drh-breakthrough-panel .rd-note,
-#challenges .ch-paddock .drh-breakthrough-panel .rd-block{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .rd-block{color:var(--bg)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item *,
 #challenges .ch-paddock .drh-breakthrough-panel .rd-note *{
-  color:#0a0a0f!important;border-color:rgba(10,10,15,.35)!important;
+  color:var(--bg)!important;border-color:rgba(10,10,15,.35)!important;
   -webkit-text-fill-color:currentColor!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-text,
@@ -10113,13 +9892,12 @@ section{--acc:var(--blue)!important}
 /* ROUND 45 — BREAKTHROUGH: ΟΛΑ μαύρα (ίδια specificity, τελευταίο) */
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k{color:rgba(10,10,15,.6)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head,
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head *{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head *{color:var(--bg)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head time{color:rgba(10,10,15,.55)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-text{color:rgba(10,10,15,.85)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting,
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting *{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting *{color:var(--bg)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .drh-breakthrough-radio .drh-radio-text,
-#challenges .ch-paddock .drh-breakthrough-panel .drh-breakthrough-radio .drh-radio-head{color:#0a0a0f!important}
+#challenges .ch-paddock .drh-breakthrough-panel .drh-breakthrough-radio .drh-radio-head{color:var(--bg)!important}
 
 
 /* ROUND 46 — tag category color πίσω μέσα στο BREAKTHROUGH */
@@ -10134,17 +9912,14 @@ section{--acc:var(--blue)!important}
 /* ROUND 47 — tag text category color (όχι μόνο b — span/time) */
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head,
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head *{
-  color:var(--radio-color,#0a0a0f)!important;
   border-color:color-mix(in srgb,var(--radio-color,#0a0a0f) 50%,transparent)!important;
 }
-#challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-head time{color:rgba(10,10,15,.5)!important}
 
 
 /* ROUND 48 — RD σε BREAKTHROUGH: λευκό box, μαύρα γράμματα + κάθετη γραμμή έξω */
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item,
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting{
-  background:#ffffff!important;color:#0a0a0f!important;
-  border:0!important;border-left:3px solid var(--radio-color,#0a0a0f)!important;
+  background:#ffffff!important;color:var(--bg)!important;border-left:3px solid var(--radio-color,#0a0a0f)!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item::before,
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-waiting::before{background:var(--radio-color,#0a0a0f)!important}
@@ -10166,19 +9941,12 @@ section{--acc:var(--blue)!important}
    Visual only. No DOM, script, data or interaction contract changes.
    ========================================================================== */
 :root{
-  --cd-bg:#0A0A0F;
-  --cd-panel:#141419;
-  --cd-panel-2:#1A1A22;
   --cd-well:#0A0A0F;
-  --cd-line:rgba(255,255,255,.10);
-  --cd-line-soft:rgba(255,255,255,.065);
   --cd-line-hard:rgba(255,255,255,.22);
   --cd-ink:#FFFFFF;
   --cd-ink-2:rgba(255,255,255,.72);
   --cd-ink-3:rgba(255,255,255,.55);
   --cd-ink-4:rgba(255,255,255,.40);
-  --blue:#22D3EE;
-  --cyan:#22D3EE;
   --cd-cut:22px;
 }
 html,body{background:#0A0A0F!important}
@@ -10192,7 +9960,6 @@ main{padding-left:48px!important;padding-right:48px!important;padding-bottom:96p
 main > section[id],main > section.band{margin-top:112px!important;margin-bottom:0!important}
 #track-reveal{margin-top:80px!important}
 section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,#archive,#hall-of-fame{--acc:var(--cyan)!important}
-.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
 
 /* Shared editorial rhythm */
 .page-head{
@@ -10257,9 +10024,8 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
   font-family:var(--f-m)!important;font-size:10px!important;line-height:1.5!important;
   letter-spacing:.13em!important;text-transform:uppercase!important;color:var(--cd-ink-3)!important;
 }
-.pc-h,.card-head h3{
-  font-family:var(--f-d)!important;font-size:24px!important;font-weight:900!important;
-  line-height:1.05!important;letter-spacing:-.025em!important;text-transform:uppercase!important;
+.pc-h,.card-head h3{font-size:24px!important;
+  line-height:1.05!important;letter-spacing:-.025em!important;
 }
 .pc-h span,.card-head h3 i{font-style:normal!important;color:var(--cyan)!important}
 
@@ -10291,7 +10057,7 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
   backdrop-filter:blur(16px)!important;
 }
 .top-nav::after{display:none!important}
-.top-nav .drh-header-badge img{width:40px!important;height:40px!important;filter:none!important}
+.top-nav .drh-header-badge img{filter:none!important}
 .hud-tele{font-size:9px!important;letter-spacing:.10em!important;gap:12px!important}
 .hud-tele b{font-size:10px!important}
 .nav-links{gap:4px!important}
@@ -10311,11 +10077,10 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
 .hero-main::before{
   margin-bottom:24px!important;font-size:10px!important;letter-spacing:.14em!important;color:var(--cyan)!important;
 }
-h1.hero-title,.hero-title{
-  font-family:var(--f-d)!important;font-size:104px!important;font-weight:900!important;
+h1.hero-title,.hero-title{font-size:104px!important;
   line-height:.84!important;letter-spacing:-.055em!important;text-shadow:none!important;
 }
-.hero-sub{border-left:0!important;padding-left:0!important;margin-top:28px!important;font-size:16px!important;line-height:1.65!important}
+.hero-sub{border-left:0!important;padding-left:0!important;margin-top:28px!important;line-height:1.65!important}
 .hero-cta,.band-cta{
   min-height:48px!important;margin-top:24px!important;padding:14px 24px!important;
   font-size:11px!important;letter-spacing:.12em!important;
@@ -10323,29 +10088,27 @@ h1.hero-title,.hero-title{
   box-shadow:none!important;
 }
 .hero-bottom{border-top:1px solid var(--cd-line)!important;padding-top:24px!important}
-.fastlap{
-  background:transparent!important;border:0!important;border-top:2px solid var(--yellow)!important;
-  clip-path:none!important;box-shadow:none!important;padding:20px 0 0!important;
+.fastlap{border-top:2px solid var(--yellow)!important;
+  clip-path:none!important;padding:20px 0 0!important;
 }
-.fl-name{font-family:var(--f-d)!important;font-size:26px!important;letter-spacing:-.02em!important}
+.fl-name{font-size:26px!important;letter-spacing:-.02em!important}
 .fl-time{color:var(--yellow)!important}
 .hero-bar{border-top:1px solid var(--cd-line)!important;border-bottom:0!important;background:rgba(10,10,15,.72)!important}
-.hero-bar b{font-size:12px!important;color:#FFFFFF!important}
+.hero-bar b{color:#FFFFFF!important}
 .drh-broadcast-timing__lead{color:var(--cyan)!important}
 
 /* Track registry: document opener + protected video surface. */
-#track-reveal .reveal-card{
-  display:grid!important;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;
-  align-items:center!important;gap:72px!important;padding:0!important;
+#track-reveal .reveal-card{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;
+  align-items:center!important;gap:72px!important;
 }
 .rc-ghost{display:none!important}
 .rc-brand{margin-bottom:48px!important}
-.rc-brand img{width:88px!important;height:auto!important}
+.rc-brand img{width:88px!important}
 .rc-pre{font-size:9px!important;line-height:1.6!important;color:var(--cd-ink-3)!important}
 .rc-kick{color:var(--cyan)!important;margin-bottom:16px!important}
 .rc-title{
-  margin:0!important;font-family:var(--f-d)!important;font-size:56px!important;font-weight:900!important;
-  line-height:.95!important;letter-spacing:-.045em!important;text-transform:uppercase!important;color:#FFFFFF!important;
+  margin:0!important;font-size:56px!important;
+  line-height:.95!important;letter-spacing:-.045em!important;color:#FFFFFF!important;
 }
 .rc-copy{margin:20px 0 0!important;max-width:44ch!important;font-size:15px!important;line-height:1.7!important;color:var(--cd-ink-3)!important}
 .rc-cd{
@@ -10358,7 +10121,7 @@ h1.hero-title,.hero-title{
 .rc-cd-d{font-size:9px!important;color:var(--cd-ink-3)!important}
 .rc-btn{
   display:inline-flex!important;margin-top:24px!important;min-height:48px!important;padding:14px 22px!important;
-  background:var(--cyan)!important;border:0!important;color:#0A0A0F!important;
+  background:var(--cyan)!important;border:0!important;color:var(--bg)!important;
   font-size:11px!important;letter-spacing:.10em!important;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)!important;
 }
@@ -10374,19 +10137,14 @@ h1.hero-title,.hero-title{
 }
 
 /* Timing: open classification ledger with restrained podium semantics. */
-.drh-inline-radio,.drh-inline-timing,.drh-inline-duels,.drh-inline-paddock,.drh-inline-breakthrough,.drh-inline-reveal{
-  margin:0 0 40px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;
-}
-.drh-radio-item,.drh-radio-waiting{
-  margin:0!important;padding:16px 0 16px 20px!important;background:transparent!important;
-  border:0!important;border-bottom:1px solid var(--cd-line-soft)!important;
+.drh-radio-item,.drh-radio-waiting{padding:16px 0 16px 20px!important;border-bottom:1px solid var(--cd-line-soft)!important;
   border-left:1px solid var(--radio-color,var(--violet))!important;
-  clip-path:none!important;box-shadow:none!important;
+  clip-path:none!important;
 }
 .drh-radio-item::before,.drh-radio-waiting::before{left:4px!important;width:5px!important;height:5px!important;animation:none!important}
 .drh-radio-head{font-size:9px!important;letter-spacing:.10em!important;color:var(--cd-ink-3)!important}
 .drh-radio-text{font-size:13px!important;line-height:1.65!important;color:var(--cd-ink-2)!important}
-.timing-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.64fr)!important;gap:72px!important;align-items:start!important}
+.timing-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.64fr)!important;gap:72px!important}
 .timing-left{gap:48px!important}
 .podium-card{padding:28px 0 40px!important;border-top:1px solid var(--cd-line)!important}
 .podium-card .pc-h{margin:12px 0 36px!important}
@@ -10404,13 +10162,13 @@ h1.hero-title,.hero-title{
 .pod.p2 .ppos{color:var(--cd-ink-2)!important}
 .pod.p3 .ppos{color:var(--amber)!important}
 .podium-rd{margin-top:28px!important;background:transparent!important;border:0!important;border-top:1px solid var(--cd-line)!important;clip-path:none!important}
-.rounds-line{margin-top:24px!important;font-size:10px!important;color:var(--cd-ink-3)!important}
+.rounds-line{font-size:10px!important;color:var(--cd-ink-3)!important}
 .intel-card{padding:32px 0 0!important;border-top:1px solid var(--cd-line)!important}
 .intel-card .pc-h{margin:12px 0 28px!important}
 .intel-grid{border:0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important}
 .intel-grid .itile{padding:20px 12px!important;background:transparent!important;border:0!important;border-right:1px solid var(--cd-line-soft)!important}
 .intel-grid .itile:last-child{border-right:0!important}
-.it-k{font-size:8px!important;line-height:1.5!important;color:var(--cd-ink-3)!important}
+.it-k{font-size:8px!important;color:var(--cd-ink-3)!important}
 .it-v,.itile b{font-size:28px!important;color:#FFFFFF!important}
 .intel-ghost{opacity:.025!important}
 #live-card{padding:28px 0 0!important;border-top:1px solid var(--cd-line)!important}
@@ -10418,21 +10176,17 @@ h1.hero-title,.hero-title{
 #live-card .pc-h{margin-top:12px!important}
 .lt-tabs{gap:4px!important;background:transparent!important;border:0!important}
 .lt-tab{
-  min-width:72px!important;min-height:38px!important;padding:9px 14px!important;
-  background:transparent!important;border:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important;
-  font-size:10px!important;letter-spacing:.10em!important;clip-path:none!important;
+  min-width:72px!important;min-height:38px!important;padding:9px 14px!important;border:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important;letter-spacing:.10em!important;
 }
-.lt-tab.on{background:var(--cyan)!important;border-color:var(--cyan)!important;color:#0A0A0F!important}
+.lt-tab.on{background:var(--cyan)!important;border-color:var(--cyan)!important;color:var(--bg)!important}
 .drh-timing-context{margin:20px 0 12px!important;font-size:10px!important;letter-spacing:.10em!important;color:var(--cyan)!important}
 .lb-head{padding:12px 8px!important;border:0!important;border-bottom:1px solid var(--cd-line)!important;font-size:9px!important;color:var(--cd-ink-3)!important}
 .lb-row{
-  min-height:76px!important;padding:12px 8px!important;background:transparent!important;
-  border:0!important;border-bottom:1px solid var(--cd-line-soft)!important;box-shadow:none!important;
+  min-height:76px!important;padding:12px 8px!important;border-bottom:1px solid var(--cd-line-soft)!important;
 }
 .lb-row:hover{background:rgba(255,255,255,.025)!important;transform:none!important;box-shadow:none!important}
 .lb-row.r1{background:rgba(250,204,21,.025)!important}
 .lb-row.r1 .rk{color:var(--yellow)!important}
-.lb-row .rk{font-size:12px!important}
 .lb-row .nm{font-size:14px!important;color:#FFFFFF!important}
 .lb-row .qd{font-size:9px!important;color:var(--cd-ink-3)!important}
 .lb-row .gap,.lb-row .percent{font-size:11px!important;color:var(--cd-ink-3)!important}
@@ -10444,7 +10198,7 @@ h1.hero-title,.hero-title{
 .lb-all{margin-top:16px!important;background:transparent!important;border:1px solid var(--cd-line)!important;color:var(--cyan)!important;clip-path:none!important}
 
 /* Official challenges: two open registers, not nested panels. */
-#challenges .ch-card{padding:0!important;color:#FFFFFF!important}
+#challenges .ch-card{color:#FFFFFF!important}
 #challenges .ch-card .ch-top{margin-bottom:32px!important}
 #challenges .ch-meta{position:absolute!important;right:0!important;bottom:34px!important;padding:0!important;border:0!important;color:var(--cd-ink-3)!important;font-size:9px!important;letter-spacing:.10em!important}
 #challenges .drh-broadcast-signal{display:none!important}
@@ -10468,19 +10222,17 @@ h1.hero-title,.hero-title{
 }
 #championship .tf-vs2 b{color:var(--cyan)!important}
 .tf-names .tf-nm{font-size:22px!important;color:#FFFFFF!important}
-.tf-bar2{height:3px!important;background:rgba(255,255,255,.10)!important}
+.tf-bar2{background:rgba(255,255,255,.10)!important}
 .tf-bar2 .pa{background:var(--cyan)!important}
 .tf-cap{font-size:10px!important;color:var(--cd-ink-3)!important}
-#championship .margin-card{
-  display:flex!important;flex-direction:column!important;justify-content:center!important;
-  padding:32px 0!important;background:transparent!important;color:#FFFFFF!important;
-  border:0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important;
-  clip-path:none!important;box-shadow:none!important;
+#championship .margin-card{justify-content:center!important;
+  padding:32px 0!important;color:#FFFFFF!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important;
+  clip-path:none!important;
 }
 #championship .margin-card .mc-kick{color:var(--cd-ink-3)!important}
-#championship .margin-card .mc-t{margin-top:16px!important;padding-bottom:16px!important;border-bottom:1px solid var(--cd-line)!important;color:#FFFFFF!important;font-size:20px!important}
+#championship .margin-card .mc-t{padding-bottom:16px!important;border-bottom:1px solid var(--cd-line)!important;color:#FFFFFF!important;font-size:20px!important}
 #championship .margin-card .mc-n{color:var(--cyan)!important;font-size:128px!important;line-height:.9!important;letter-spacing:-.06em!important}
-#championship .margin-card .mc-sub{margin-top:16px!important;color:var(--cd-ink-3)!important;font-size:13px!important;line-height:1.6!important}
+#championship .margin-card .mc-sub{margin-top:16px!important;color:var(--cd-ink-3)!important;font-size:13px!important}
 .ribbon{margin:96px 0 0!important;padding:40px 0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important;background:transparent!important}
 .ribbon-line{font-size:64px!important;letter-spacing:-.045em!important;color:#FFFFFF!important}
 .ribbon-line span{color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important}
@@ -10507,72 +10259,67 @@ h1.hero-title,.hero-title{
   border:0!important;border-bottom:1px solid var(--cd-line-soft)!important;border-left:1px solid var(--radio-color,var(--violet))!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .drh-radio-item .drh-radio-text{color:var(--cd-ink-2)!important;-webkit-text-fill-color:var(--cd-ink-2)!important}
-.riv-grid{gap:0!important;border:0!important}
-.riv-card{padding:24px 0!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--cd-line-soft)!important;box-shadow:none!important}
+.riv-grid{border:0!important}
+.riv-card{padding:24px 0!important;border-bottom:1px solid var(--cd-line-soft)!important}
 .riv-card:hover{background:transparent!important;transform:none!important}
 .riv-side .pav{width:56px!important;height:56px!important}
 .riv-side .nm{font-size:15px!important;color:#FFFFFF!important}
 .riv-tag,.riv-opened-tag{font-size:8px!important;color:var(--cd-ink-3)!important}
-.riv-gap{font-size:18px!important;color:var(--orange)!important}
+.riv-gap{font-size:18px!important}
 .riv-vs{color:var(--cd-ink-4)!important}
 
 /* Cinematic dividers stay quiet and subordinate to the data. */
 .band{min-height:360px!important;background-size:cover!important;background-position:center!important}
 .band::before{background:linear-gradient(90deg,rgba(10,10,15,.92),rgba(10,10,15,.38)),linear-gradient(0deg,rgba(10,10,15,.88),transparent 70%)!important}
 .band-in{max-width:1440px!important;margin:0 auto!important;padding:48px!important}
-.band-kick{font-size:10px!important;letter-spacing:.14em!important;color:var(--cyan)!important}
+.band-kick{letter-spacing:.14em!important;color:var(--cyan)!important}
 .band-title{max-width:1100px!important;font-size:56px!important;line-height:.98!important;letter-spacing:-.04em!important}
 .band-title em{color:var(--cyan)!important}
 .band-sub{font-size:14px!important;line-height:1.7!important;color:var(--cd-ink-2)!important}
 
 /* Archive and Hall of Fame: document indexes. */
-#archive>.card{padding:0!important}
-.arc-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;margin:0!important;padding:0 0 24px!important;border:0!important;border-bottom:1px solid var(--cd-line)!important}
-.arc-lab{font-size:10px!important;letter-spacing:.12em!important;color:var(--cd-ink-3)!important}
-.arc-week{
-  width:auto!important;min-width:280px!important;min-height:44px!important;padding:10px 40px 10px 14px!important;
+.arc-top{border:0!important;border-bottom:1px solid var(--cd-line)!important}
+.arc-lab{font-size:10px!important;color:var(--cd-ink-3)!important}
+.arc-week{min-width:280px!important;padding:10px 40px 10px 14px!important;
   background:var(--cd-panel)!important;border:1px solid var(--cd-line-hard)!important;color:#FFFFFF!important;
-  font-family:var(--f-m)!important;font-size:11px!important;clip-path:none!important;border-radius:0!important;
 }
-.arc-race{margin:0!important;padding:0!important;background:transparent!important;border:0!important}
-.arc-rtop{display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:48px!important;padding:40px 0!important;border-bottom:1px solid var(--cd-line)!important}
+.arc-race{margin:0!important}
+.arc-rtop{align-items:flex-end!important;gap:48px!important;border-bottom:1px solid var(--cd-line)!important}
 .arc-track{margin-top:12px!important;font-size:52px!important;line-height:.95!important;letter-spacing:-.04em!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
-.arc-stats{margin-top:24px!important;font-size:10px!important;color:var(--cd-ink-3)!important}
+.arc-stats{font-size:10px!important;color:var(--cd-ink-3)!important}
 .arc-stats b{color:#FFFFFF!important;font-size:14px!important}
-.arc-w{padding-left:24px!important;border-left:1px solid var(--yellow)!important}
-.arc-w .aw-k{color:var(--yellow)!important;font-size:10px!important;letter-spacing:.12em!important}
+.arc-w{border-left:1px solid var(--yellow)!important}
+.arc-w .aw-k{color:var(--yellow)!important;font-size:10px!important}
 .arc-w b{font-size:28px!important;color:#FFFFFF!important}
-.arc-class-h{padding:28px 0 12px!important;font-size:10px!important;letter-spacing:.12em!important;color:var(--cd-ink-3)!important}
-.arc-row{min-height:58px!important;padding:10px 8px!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--cd-line-soft)!important}
+.arc-class-h{font-size:10px!important;letter-spacing:.12em!important;color:var(--cd-ink-3)!important}
+.arc-row{min-height:58px!important;padding:10px 8px!important;border-bottom:1px solid var(--cd-line-soft)!important}
 .arc-row.m1{background:rgba(250,204,21,.025)!important}
-.arc-row .rk{font-size:12px!important}
 .arc-row.m1 .rk,.arc-row.m1 .tm{color:var(--yellow)!important}
 .arc-row .nm{font-size:14px!important;color:#FFFFFF!important}
 .arc-row .tm,.arc-row .pts{font-size:13px!important}
-.hof-card{display:flex!important;align-items:center!important;gap:64px!important;padding:40px 0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important}
-.hof-id{flex:0 0 36%!important;padding:0!important;border:0!important}
+.hof-card{display:flex!important;gap:64px!important;padding:40px 0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important}
+.hof-id{flex:0 0 36%!important}
 .hof-id .pav{width:88px!important;height:88px!important;border-color:rgba(250,204,21,.35)!important}
 .hof-name{font-size:52px!important;line-height:.95!important;letter-spacing:-.04em!important;color:#FFFFFF!important}
 .hof-kick{color:var(--yellow)!important}
-.hof-sub{margin-top:10px!important;font-size:13px!important;line-height:1.6!important;color:var(--cd-ink-3)!important}
-.hof-cols{flex:1!important;margin:0!important;padding:0!important;border:0!important}
-.hof-col{padding:0 28px!important;border:0!important;border-left:1px solid var(--cd-line)!important}
+.hof-sub{margin-top:10px!important;font-size:13px!important;color:var(--cd-ink-3)!important}
+.hof-cols{flex:1!important}
+.hof-col{padding:0 28px!important;border-left:1px solid var(--cd-line)!important}
 .hof-col .v{font-size:48px!important;color:#FFFFFF!important}
 .hof-col:first-child .v{color:var(--yellow)!important}
 .hof-col .k{font-size:8px!important;line-height:1.6!important;color:var(--cd-ink-3)!important}
 .hof-col .v2{font-size:15px!important;color:var(--cyan)!important}
-.hof-foot{padding:20px 0 0!important;border:0!important;font-size:9px!important;line-height:1.7!important;color:var(--cd-ink-4)!important}
+.hof-foot{font-size:9px!important;color:var(--cd-ink-4)!important}
 
 /* Functional overlays keep explicit boundaries. */
 #drawer,.ob-card{background:#141419!important;border:1px solid var(--cd-line-hard)!important;box-shadow:0 24px 80px rgba(0,0,0,.55)!important}
 #drawer{border-radius:0!important}
 .dr-close,.dr-share,.ob-foot a,.pill,.cb-label,.class-bar .pill{clip-path:none!important;border-radius:0!important}
-.dr-share{background:var(--cyan)!important;color:#0A0A0F!important;border:0!important;min-height:44px!important}
+.dr-share{background:var(--cyan)!important;color:var(--bg)!important}
 button,a,select,[tabindex]{outline-offset:4px!important}
 button:focus-visible,a:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--cyan)!important}
 footer{margin-top:96px!important;padding:48px!important;background:#0A0A0F!important;border-top:1px solid var(--cd-line)!important}
-footer .drh-footer-logo{filter:none!important;opacity:.9!important}
-footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter-spacing:.10em!important}
+footer .t,.foot-links a{font-size:9px!important;letter-spacing:.10em!important}
 
 /* Desktop-to-mobile composition is explicit; controls remain usable. */
 @media(max-width:1200px){
@@ -10705,12 +10452,8 @@ footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter
 #challenges .ch-paddock .section-head::after,
 #archive .section-head::after,
 #hall-of-fame .section-head::after{display:none!important;content:none!important}
-#championship .tf-card>.kick{
-  all:unset!important;display:flex!important;align-items:center!important;gap:12px!important;
-  margin:0 0 20px!important;padding:0!important;background:transparent!important;border:0!important;
-  clip-path:none!important;color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important;
-  font-family:var(--f-m)!important;font-size:11px!important;font-weight:700!important;
-  line-height:1.4!important;letter-spacing:.14em!important;text-transform:uppercase!important;
+#championship .tf-card>.kick{display:flex!important;align-items:center!important;gap:12px!important;padding:0!important;background:transparent!important;border:0!important;
+  clip-path:none!important;color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important;font-size:11px!important;
 }
 #championship .tf-card>.kick::before{content:""!important;display:block!important;width:32px!important;height:2px!important;flex:0 0 32px!important;background:var(--cyan)!important}
 #championship .tf-card>.kick .sec-no{
@@ -10721,7 +10464,7 @@ footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter
 #timing .intel-card .intel-grid{background:transparent!important;background-image:none!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k{
   color:var(--cd-ink-3)!important;-webkit-text-fill-color:var(--cd-ink-3)!important;
-  font-size:10px!important;letter-spacing:.12em!important;
+  font-size:10px!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-v{
   color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
@@ -10736,22 +10479,18 @@ footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter
 
 /* Control text remains legible over active signal fills. */
 #lt-tabs .lt-tab{color:var(--cd-ink-3)!important;-webkit-text-fill-color:var(--cd-ink-3)!important}
-#lt-tabs .lt-tab.on{background:var(--cyan)!important;border-color:var(--cyan)!important;color:#0A0A0F!important;-webkit-text-fill-color:#0A0A0F!important}
+#lt-tabs .lt-tab.on{background:var(--cyan)!important;border-color:var(--cyan)!important;color:var(--bg)!important;-webkit-text-fill-color:#0A0A0F!important}
 
 /* Keep bounded controls inside the mobile canvas, including their padding. */
-.arc-week{box-sizing:border-box!important;max-width:100%!important}
 
 /* Interactive overlays must sit above the fixed race-control navigation. */
 #overlay{z-index:5500!important}
 #drawer{z-index:6000!important}
-#drawer:not(.on){pointer-events:none!important;visibility:hidden!important;transform:translateX(105%) scale(.975)!important}
-#drawer.on{pointer-events:auto!important;visibility:visible!important;transform:translateX(0) scale(1)!important}
 #onboard-modal{z-index:6100!important}
 
 /* DRH RACE CONTROL — a new composition, not a skin revision. */
 :root{
   /* Primitive palette */
-  --rc-night-0:oklch(.14 .025 255);
   --rc-night-1:oklch(.19 .035 255);
   --rc-night-2:oklch(.24 .045 255);
   --rc-line-primitive:oklch(.31 .055 255);
@@ -10778,7 +10517,6 @@ footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter
   --rc-border-strong:color-mix(in oklch,var(--rc-line) 100%,transparent);
   --rc-gutter:clamp(20px,3.35vw,64px);
   --rc-nav-h:64px;
-  --cyan:#22d3ee;
   --blue:#22d3ee;
   --cd-bg:#050810;
   --cd-panel:#0c1220;
@@ -10788,7 +10526,7 @@ footer .t,.foot-links a{font-size:9px!important;line-height:1.8!important;letter
 }
 
 html{background:var(--rc-page)!important;scroll-padding-top:var(--rc-nav-h)!important}
-body{background:var(--rc-page)!important;color:var(--rc-text)!important;font-family:Inter,sans-serif!important}
+body{background:var(--rc-page)!important;color:var(--rc-text)!important;font-family:var(--font-body)!important}
 body::before,body::after{display:none!important}
 main{position:relative!important;z-index:1!important}
 ::selection{background:var(--rc-live)!important;color:var(--rc-night-0)!important}
@@ -10819,12 +10557,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,[tabindex]:focus-visib
   border-bottom:1px solid var(--rc-border-strong)!important;
 }
 #hero>.hero-bg{
-  left:auto!important;right:0!important;top:0!important;width:66%!important;height:calc(100% - 88px)!important;
-  object-fit:cover!important;object-position:center!important;opacity:.82!important;filter:saturate(.78) contrast(1.1)!important;
+  left:auto!important;right:0!important;top:0!important;width:66%!important;height:calc(100% - 88px)!important;opacity:.82!important;filter:saturate(.78) contrast(1.1)!important;
   clip-path:polygon(13% 0,100% 0,100% 100%,0 100%)!important;
 }
-#hero>.hero-vignette{
-  position:absolute!important;inset:0 0 88px!important;z-index:2!important;
+#hero>.hero-vignette{inset:0 0 88px!important;
   background:linear-gradient(90deg,var(--rc-night-0) 0%,var(--rc-night-0) 31%,rgba(5,8,16,.82) 43%,rgba(5,8,16,.12) 72%),linear-gradient(0deg,rgba(5,8,16,.88),transparent 52%)!important;
 }
 #hero::after{
@@ -10920,7 +10656,7 @@ main>section[id],main>section.band{margin:0!important;min-width:0!important}
   grid-column:2!important;grid-row:1/4!important;align-self:stretch!important;
   margin:0!important;padding:0!important;background:var(--rc-panel)!important;border-left:1px solid var(--rc-border-strong)!important;
 }
-#challenges .ch-paddock{position:relative;isolation:isolate;margin:36px 0 0!important;padding:32px 0 0!important;border-top:1px solid var(--rc-border-strong)!important}
+#challenges .ch-paddock{position:relative;isolation:isolate;margin:36px 0 0!important;padding:32px 0 0!important}
 main>.band{grid-column:1/-1!important;grid-row:5!important}
 #archive{grid-column:1/-1!important;grid-row:6!important}
 #hall-of-fame{grid-column:1/-1!important;grid-row:7!important}
@@ -10965,7 +10701,7 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 }
 #event-countdown .rc-cd{
   min-width:0!important;margin:0!important;padding:0 0 0 48px!important;display:grid!important;
-  grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;column-gap:32px!important;
+  grid-template-columns:minmax(0,1fr) auto!important;column-gap:32px!important;
   align-items:center!important;border:0!important;
 }
 #event-countdown .rc-cd-l{grid-column:1!important;grid-row:1!important;align-self:end!important;font-size:10px!important;letter-spacing:.14em!important;color:var(--rc-muted)!important}
@@ -10984,7 +10720,7 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 }
 #track-reveal .rc-info{
   min-width:0!important;padding:40px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;
-  background:var(--rc-panel)!important;border:0!important;border-right:1px solid var(--rc-border-strong)!important;
+  background:var(--rc-panel)!important;border:0!important;
 }
 .rc-brand{margin:0 0 40px!important;padding:0!important;display:flex!important;align-items:center!important;gap:18px!important}
 .rc-brand img{width:96px!important;height:auto!important}
@@ -11017,7 +10753,6 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 .drh-radio-text,.drh-radio-item .drh-radio-text{font-size:14px!important;line-height:1.6!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
 
 /* TIMING / the ledger leads, podium and season intelligence support it. */
-#timing .eml-band{display:none!important}
 #timing>.section-head{margin-top:56px!important}
 .timing-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;align-items:start!important}
 #live-card{order:0!important;grid-column:1!important;grid-row:1!important;padding:0!important;background:transparent!important;border:0!important}
@@ -11097,15 +10832,13 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 .tf-bar2 .pb{background:var(--rc-podium)!important}
 .tf-cap{margin-top:12px!important;font-size:11px!important;line-height:1.5!important;color:var(--rc-dim)!important}
 #championship .margin-card{
-  display:block!important;margin:32px 0 0!important;padding:28px 0 0!important;background:transparent!important;border:0!important;border-top:1px solid var(--rc-border-strong)!important;box-shadow:none!important;
+  display:block!important;margin:32px 0 0!important;padding:28px 0 0!important;
 }
-#championship .margin-card .mc-kick{font-size:11px!important;letter-spacing:.14em!important;color:var(--rc-dim)!important}
-#championship .margin-card .mc-t{margin-top:10px!important;font-family:var(--f-m)!important;font-size:11px!important;letter-spacing:.12em!important;color:var(--rc-muted)!important}
+#championship .margin-card .mc-t{margin-top:10px!important}
 #championship .margin-card .mc-n{
-  margin-top:12px!important;font-family:var(--f-m)!important;font-size:132px!important;font-weight:700!important;line-height:.8!important;letter-spacing:-.1em!important;
-  color:var(--rc-live)!important;-webkit-text-fill-color:var(--rc-live)!important;font-variant-numeric:tabular-nums!important;
+  margin-top:12px!important;font-size:132px!important;line-height:.8!important;
 }
-#championship .margin-card .mc-sub{max-width:220px!important;margin-top:20px!important;font-size:14px!important;line-height:1.55!important;color:var(--rc-muted)!important}
+#championship .margin-card .mc-sub{max-width:220px!important;margin-top:20px!important;font-size:14px!important;line-height:1.55!important}
 
 /* CHALLENGES / compact official index in the current-event column. */
 .ch-card{padding:0!important;background:transparent!important;border:0!important}
@@ -11126,7 +10859,7 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 .drh-rivalry-column{padding:32px 0 32px 40px!important}
 .drh-rivalry-panel{padding:0!important;background:transparent!important;border:0!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-grid{display:grid!important;grid-template-columns:1fr!important;gap:0!important;background:transparent!important}
-#challenges .ch-paddock .drh-breakthrough-panel .spot-item{padding:20px 0!important;border:0!important;border-bottom:1px solid var(--rc-border)!important;background:transparent!important}
+#challenges .ch-paddock .drh-breakthrough-panel .spot-item{padding:20px 0!important;border:0!important;background:transparent!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k{font-size:11px!important;letter-spacing:.12em!important;color:var(--rc-dim)!important;-webkit-text-fill-color:var(--rc-dim)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-v{margin-top:8px!important;font-size:30px!important;color:var(--rc-text)!important;-webkit-text-fill-color:var(--rc-text)!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-s{font-size:14px!important;line-height:1.55!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
@@ -11136,7 +10869,7 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 .riv-card:hover{background:var(--rc-panel)!important}
 .riv-side .pav{width:52px!important;height:52px!important;border-radius:0!important}
 .riv-side .nm{font-size:14px!important;color:var(--rc-text)!important}
-.riv-gap{font-family:var(--f-m)!important;font-size:20px!important;color:#fb923c!important}
+.riv-gap{font-family:var(--f-m)!important;font-size:20px!important;color:var(--orange)!important}
 .riv-tag,.riv-opened-tag{font-size:10px!important;color:var(--rc-dim)!important}
 
 /* CINEMATIC TRANSITION / one editorial frame, not another dashboard panel. */
@@ -11445,7 +11178,6 @@ main{display:flex!important;flex-direction:column!important}
 main>.band{order:6!important}
 #archive{order:7!important}
 #hall-of-fame{order:8!important}
-#championship .tf-wrap{position:static!important;height:auto!important;min-height:0!important;overflow:visible!important}
 #championship .margin-card{height:auto!important;min-height:0!important}
 
 /* Championship blocks end at their own content rather than stretching to a shared empty box. */
@@ -11618,8 +11350,7 @@ main>.band{order:6!important}
 #track-reveal .rc-registry-state{display:flex!important;align-items:center!important;gap:24px!important;font-size:10px!important;letter-spacing:.12em!important;color:var(--rc-dim)!important}
 #track-reveal .rc-registry-state b{padding:12px 20px!important;background:var(--rc-live)!important;color:var(--rc-night-0)!important;font-size:10px!important;letter-spacing:.12em!important}
 #track-reveal .reveal-card{
-  grid-template-columns:minmax(340px,5fr) minmax(0,7fr)!important;align-items:start!important;background:var(--rc-page)!important;
-  border:0!important;border-top:1px solid var(--rc-border-strong)!important;border-bottom:1px solid var(--rc-border-strong)!important;
+  grid-template-columns:minmax(340px,5fr) minmax(0,7fr)!important;align-items:start!important;background:var(--rc-page)!important;border-top:1px solid var(--rc-border-strong)!important;border-bottom:1px solid var(--rc-border-strong)!important;
 }
 #track-reveal .rc-info{
   padding:48px 40px 40px 0!important;background:var(--rc-page)!important;border-right:1px solid var(--rc-border-strong)!important;
@@ -11641,7 +11372,7 @@ main>.band{order:6!important}
   background:var(--rc-live)!important;border:0!important;color:var(--rc-night-0)!important;-webkit-text-fill-color:var(--rc-night-0)!important;
   font-size:10px!important;font-weight:800!important;
 }
-#track-reveal .rc-btn:hover{background:var(--rc-text)!important;color:var(--rc-night-0)!important;-webkit-text-fill-color:var(--rc-night-0)!important}
+#track-reveal .rc-btn:hover{color:var(--rc-night-0)!important;-webkit-text-fill-color:var(--rc-night-0)!important}
 #track-reveal .rc-btn.off{opacity:.58!important;cursor:default!important}
 #track-reveal .drh-inline-radio{order:4}
 #track-reveal .reveal-card>#reveal-body,#track-reveal .reveal-awaiting-video #reveal-body{
@@ -11660,7 +11391,7 @@ main>.band{order:6!important}
 }
 #track-reveal .reveal-awaiting-video #reveal-body::after{content:"TRACK MEDIA · AWAITING OFFICIAL REVEAL"!important;color:var(--rc-dim)!important}
 #track-reveal .rc-registry-strip{
-  display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px 24px!important;padding:4px 0 0!important;margin:0!important;
+  display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px 24px!important;padding:4px 0 0!important;
 }
 #track-reveal .rc-registry-strip>span{min-width:0!important;display:flex!important;flex-direction:column!important;gap:8px!important}
 #track-reveal .rc-registry-strip>span:last-child{text-align:right!important}
@@ -11724,14 +11455,13 @@ main>.band{order:6!important}
 #challenges .ch-paddock .drh-rivalry-column{padding:0!important}
 #challenges .ch-paddock .drh-breakthrough-panel,#challenges .ch-paddock .drh-rivalry-panel{padding:0 0 32px!important;border-top:0!important}
 #challenges .ch-paddock .card-head{
-  min-height:64px!important;margin:0!important;padding:0 0 20px!important;
+  min-height:64px!important;padding:0 0 20px!important;
   border-bottom:1px solid var(--rc-border-strong)!important;
 }
-#challenges .ch-paddock .card-head h3{font-size:20px!important;letter-spacing:-.025em!important}
+#challenges .ch-paddock .card-head h3{letter-spacing:-.025em!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-grid{grid-template-columns:1fr 1fr!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item{padding:28px 0!important;border-bottom:1px solid var(--rc-border)!important}
-#challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child{
-  grid-column:1/-1!important;padding:40px 0 36px!important;
+#challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child{padding:40px 0 36px!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child .spot-v{
   margin:16px 0 20px!important;font-size:clamp(40px,4.1vw,68px)!important;line-height:.9!important;letter-spacing:-.055em!important;
@@ -11817,7 +11547,6 @@ main>.band{order:6!important}
 #challenges #drh-inline-duels .drh-radio-head>span:last-child,#challenges #drh-inline-duels .drh-radio-head time{color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
 #challenges .drh-official-pair{
   grid-template-columns:minmax(0,1.35fr) minmax(320px,.65fr)!important;gap:0!important;
-  border-top:0!important;border-bottom:1px solid var(--rc-border-strong)!important;
 }
 #challenges .drh-official-active{padding:0 48px 40px 0!important;border:0!important;border-right:1px solid var(--rc-border-strong)!important}
 #challenges .drh-official-resolved{padding:0 0 40px 48px!important;border:0!important}
@@ -11847,7 +11576,7 @@ main>.band{order:6!important}
   display:block!important;margin:20px 0 16px!important;font-family:var(--f-d)!important;font-size:clamp(32px,3.6vw,56px)!important;font-weight:900!important;
   line-height:.94!important;letter-spacing:-.045em!important;color:var(--rc-text)!important;-webkit-text-fill-color:var(--rc-text)!important;text-wrap:balance!important;
 }
-#challenges .dr-empty--duel>p{max-width:46ch!important;margin:0!important;font-family:Inter,sans-serif!important;font-size:15px!important;font-weight:400!important;line-height:1.65!important;letter-spacing:normal!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
+#challenges .dr-empty--duel>p{max-width:46ch!important;margin:0!important;font-family:var(--font-body)!important;font-size:15px!important;font-weight:400!important;line-height:1.65!important;letter-spacing:normal!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
 #challenges .dr-empty-note{margin-top:28px!important;font-size:10px!important;line-height:1.6!important;letter-spacing:.11em!important;color:var(--rc-dim)!important;-webkit-text-fill-color:var(--rc-dim)!important}
 #challenges .dr-empty--archive{min-height:360px!important}
 #challenges .dr-empty--archive>b{font-size:clamp(28px,2.6vw,40px)!important}
@@ -11918,8 +11647,7 @@ main>.band{order:6!important}
   display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(320px,.7fr)!important;gap:0 56px!important;
   padding:72px var(--rc-gutter) 80px!important;
 }
-#championship .tf-opener{
-  grid-column:1/-1!important;min-width:0!important;margin:0 0 48px!important;padding:0 0 32px!important;
+#championship .tf-opener{min-width:0!important;margin:0 0 48px!important;padding:0 0 32px!important;
   border-bottom:1px solid var(--rc-border-strong)!important;
 }
 #championship .tf-opener-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important}
@@ -11951,8 +11679,8 @@ main>.band{order:6!important}
 #championship .ch-registry span:last-child{color:var(--rc-live)!important;-webkit-text-fill-color:var(--rc-live)!important;text-align:right!important}
 #championship .ch-contenders{min-width:0!important}
 #championship .ch-contender{
-  min-width:0!important;min-height:128px!important;display:grid!important;grid-template-columns:56px 64px minmax(0,1fr) auto!important;align-items:center!important;gap:16px 20px!important;
-  padding:24px 0!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--rc-border)!important;
+  min-width:0!important;min-height:128px!important;grid-template-columns:56px 64px minmax(0,1fr) auto!important;gap:16px 20px!important;
+  padding:24px 0!important;border:0!important;border-bottom:1px solid var(--rc-border)!important;
 }
 #championship .ch-contender--leader{
   min-height:176px!important;grid-template-columns:64px 88px minmax(0,1fr) auto!important;gap:20px 24px!important;padding:28px 24px!important;
@@ -11997,7 +11725,7 @@ main>.band{order:6!important}
 }
 #championship .ch-pending-mark{font-size:32px!important;color:var(--rc-border-strong)!important}
 #championship .ch-pending b{display:block!important;margin-top:8px!important;font-family:var(--f-d)!important;font-size:24px!important;line-height:1!important;color:var(--rc-text)!important}
-#championship .ch-pending p{max-width:46ch!important;margin:12px 0 0!important;font-family:Inter,sans-serif!important;font-size:14px!important;line-height:1.6!important;color:var(--rc-muted)!important}
+#championship .ch-pending p{max-width:46ch!important;margin:12px 0 0!important;font-family:var(--font-body)!important;font-size:14px!important;line-height:1.6!important;color:var(--rc-muted)!important}
 #championship .tf-arena,#championship .tf-names{display:none!important}
 #championship .tf-bar2{height:4px!important;display:flex!important;margin:24px 0 0!important;background:var(--rc-border-strong)!important;overflow:hidden!important}
 #championship .tf-bar2 .pa{background:var(--rc-podium)!important}
@@ -12015,7 +11743,7 @@ main>.band{order:6!important}
   margin-top:32px!important;font-family:var(--f-m)!important;font-size:clamp(120px,11vw,180px)!important;font-weight:700!important;line-height:.75!important;letter-spacing:-.1em!important;
   color:var(--rc-live)!important;-webkit-text-fill-color:var(--rc-live)!important;font-variant-numeric:tabular-nums!important;
 }
-#championship .margin-card .mc-sub{max-width:30ch!important;margin-top:28px!important;font-family:Inter,sans-serif!important;font-size:16px!important;line-height:1.6!important;color:var(--rc-muted)!important}
+#championship .margin-card .mc-sub{max-width:30ch!important;margin-top:28px!important;font-family:var(--font-body)!important;font-size:16px!important;line-height:1.6!important;color:var(--rc-muted)!important}
 #championship .mc-context{margin-top:48px!important;padding-top:20px!important;border-top:1px solid var(--rc-border)!important;font-size:10px!important;line-height:1.6!important;letter-spacing:.1em!important;color:var(--rc-dim)!important}
 
 @media(max-width:1280px){
@@ -12088,7 +11816,7 @@ main>.band{order:6!important}
 #hall-of-fame .hof-feature-shell{min-width:0!important;display:block!important;padding:0!important;background:transparent!important;border:0!important;}
 #hall-of-fame .hof-foot{grid-column:auto!important;margin-top:0!important;padding:24px 0 0!important;background:transparent!important;border:0!important;}
 #archive{padding:64px var(--rc-gutter) 80px!important;overflow:hidden!important;}
-#archive .arc-opener{padding:0 0 32px!important;border-bottom:1px solid var(--rc-border-strong)!important;}
+#archive .arc-opener{padding:0 0 32px!important;}
 #archive .arc-opener-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;}
 #archive .kick{font-size:10px!important;font-weight:700!important;line-height:1.4!important;letter-spacing:.14em!important;color:var(--rc-live)!important;text-transform:uppercase!important;}
 #archive .kick span{color:var(--rc-dim)!important;}
@@ -12096,13 +11824,13 @@ main>.band{order:6!important}
 #archive .arc-opener h2{margin:32px 0 0!important;font-family:var(--f-d)!important;font-size:clamp(64px,7.8vw,120px)!important;font-weight:900!important;line-height:.84!important;letter-spacing:-.065em!important;color:var(--rc-text)!important;text-transform:uppercase!important;text-wrap:balance!important;}
 #archive .arc-opener h2 span{color:var(--rc-live)!important;}
 #archive .arc-opener p{max-width:58ch!important;margin:24px 0 0!important;font-size:16px!important;line-height:1.65!important;color:var(--rc-muted)!important;}
-#archive .arc-browser{display:grid!important;grid-template-columns:minmax(280px,1fr) minmax(0,2fr)!important;border-bottom:1px solid var(--rc-border-strong)!important;}
+#archive .arc-browser{grid-template-columns:minmax(280px,1fr) minmax(0,2fr)!important;border-bottom:1px solid var(--rc-border-strong)!important;}
 #archive .arc-index{min-width:0!important;padding:32px 48px 32px 0!important;border-right:1px solid var(--rc-border-strong)!important;}
 #archive .arc-lab{display:block!important;font-size:11px!important;line-height:1.5!important;letter-spacing:.12em!important;color:var(--rc-dim)!important;text-transform:uppercase!important;}
 #archive .arc-index>div{display:flex!important;align-items:baseline!important;gap:16px!important;margin-top:12px!important;}
 #archive .arc-index b{font-family:var(--f-m)!important;font-size:56px!important;font-weight:700!important;line-height:.9!important;letter-spacing:-.06em!important;color:var(--rc-live)!important;font-variant-numeric:tabular-nums!important;}
 #archive .arc-index>div>span{font-size:10px!important;line-height:1.5!important;letter-spacing:.1em!important;color:var(--rc-muted)!important;}
-#archive .arc-select-wrap{min-width:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:12px!important;padding:32px 0 32px 48px!important;}
+#archive .arc-select-wrap{min-width:0!important;justify-content:center!important;gap:12px!important;padding:32px 0 32px 48px!important;}
 #archive .arc-week{width:100%!important;min-width:0!important;min-height:56px!important;padding:0 48px 0 16px!important;border:1px solid var(--rc-border-strong)!important;border-radius:0!important;background:var(--rc-panel)!important;color:var(--rc-text)!important;font-size:12px!important;font-weight:700!important;line-height:1.4!important;letter-spacing:.04em!important;cursor:pointer!important;}
 #archive .arc-week:hover{border-color:var(--rc-live)!important;}
 #archive .arc-week:disabled{cursor:wait!important;opacity:.65!important;}
@@ -12145,7 +11873,7 @@ main>.band{order:6!important}
 #archive .arc-row .t,#archive .arc-row .pt{font-family:var(--f-m)!important;font-size:16px!important;font-weight:700!important;line-height:1.3!important;text-align:right!important;color:var(--rc-text)!important;font-variant-numeric:tabular-nums!important;}
 #archive .arc-row .pt{font-size:13px!important;color:var(--rc-muted)!important;}
 #archive .arc-distinctions{min-width:0!important;display:flex!important;align-items:center!important;align-content:center!important;flex-wrap:wrap!important;gap:6px!important;}
-#archive .arc-row-badge{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:4px 6px!important;border:1px solid var(--rc-border)!important;font-family:var(--f-m)!important;font-size:10px!important;line-height:1.4!important;letter-spacing:.05em!important;color:var(--rc-muted)!important;text-transform:uppercase!important;}
+#archive .arc-row-badge{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:4px 6px!important;border:1px solid var(--rc-border)!important;font-family:var(--f-m)!important;font-size:10px!important;letter-spacing:.05em!important;color:var(--rc-muted)!important;text-transform:uppercase!important;}
 #archive .arc-row-badge em{font-style:normal!important;color:var(--rc-live)!important;white-space:nowrap!important;}
 #archive .arc-row-badge.is-official{border-color:color-mix(in oklch,var(--rc-podium) 36%,transparent)!important;color:var(--rc-podium)!important;}
 #archive .arc-row-badge.is-official em{color:var(--rc-podium)!important;}
@@ -12227,8 +11955,7 @@ main>.band{order:6!important}
 #hall-of-fame .hof-opener p{max-width:62ch!important;margin:24px 0 0!important;font-size:16px!important;line-height:1.65!important;color:var(--rc-muted)!important;}
 #hall-of-fame .hof-registry{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;border-bottom:1px solid var(--rc-border-strong)!important;}
 #hall-of-fame .hof-registry>div{min-width:0!important;min-height:112px!important;display:flex!important;align-items:center!important;gap:20px!important;padding:24px 32px!important;border-right:1px solid var(--rc-border-strong)!important;}
-#hall-of-fame .hof-registry>div:first-child{padding-left:0!important;}
-#hall-of-fame .hof-registry>div:last-child{padding-right:0!important;border-right:0!important;}
+#hall-of-fame .hof-registry>div:last-child{border-right:0!important;}
 #hall-of-fame .hof-registry span{font-size:10px!important;line-height:1.5!important;letter-spacing:.11em!important;color:var(--rc-dim)!important;}
 #hall-of-fame .hof-registry b{margin-left:auto!important;font-size:16px!important;line-height:1.35!important;letter-spacing:-.025em!important;color:var(--rc-text)!important;text-align:right!important;font-variant-numeric:tabular-nums!important;}
 #hall-of-fame .hof-registry>div:first-child b{font-size:48px!important;line-height:.9!important;color:var(--rc-live)!important;}
@@ -12254,8 +11981,8 @@ main>.band{order:6!important}
 #hall-of-fame .hof-winner-speed-main{display:flex!important;align-items:center!important;gap:16px!important;margin-top:12px!important;}
 #hall-of-fame .hof-winner-speed-value{margin-left:auto!important;font-family:var(--f-m)!important;font-size:44px!important;font-weight:700!important;line-height:.9!important;letter-spacing:-.05em!important;color:var(--rc-ink)!important;font-variant-numeric:tabular-nums!important;}
 #hall-of-fame .hof-winner-speed-value small{font-size:20px!important;}
-#hall-of-fame .hof-speed-name{font-family:var(--f-d)!important;font-size:18px!important;font-weight:900!important;letter-spacing:-.02em!important;color:var(--rc-ink)!important;text-transform:uppercase!important;}
-#hall-of-fame .hof-speed-track{font-size:10px!important;letter-spacing:.1em!important;color:var(--rc-ink-muted)!important;}
+#hall-of-fame .hof-speed-name{font-size:18px!important;letter-spacing:-.02em!important;color:var(--rc-ink)!important;}
+#hall-of-fame .hof-speed-track{color:var(--rc-ink-muted)!important;}
 #hall-of-fame .hof-speed{min-width:0!important;display:flex!important;flex-direction:column!important;padding:40px 0 36px 48px!important;border-left:1px solid var(--rc-border-strong)!important;}
 #hall-of-fame .hof-speed-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;font-size:11px!important;line-height:1.5!important;letter-spacing:.12em!important;color:var(--rc-live)!important;}
 #hall-of-fame .hof-speed-top span:last-child{color:var(--rc-dim)!important;text-align:right!important;}
@@ -12290,7 +12017,7 @@ main>.band{order:6!important}
 #hall-of-fame .hof-loading>span,#hall-of-fame .hof-empty>span{font-size:11px!important;line-height:1.5!important;letter-spacing:.12em!important;color:var(--rc-live)!important;}
 #hall-of-fame .hof-loading>b,#hall-of-fame .hof-empty>b{margin-top:20px!important;font-family:var(--f-d)!important;font-size:32px!important;font-weight:900!important;line-height:1!important;letter-spacing:-.04em!important;color:var(--rc-text)!important;}
 #hall-of-fame .hof-empty>p{max-width:52ch!important;margin:16px 0 0!important;font-size:15px!important;line-height:1.65!important;color:var(--rc-muted)!important;}
-#hall-of-fame .hof-foot{padding-top:24px!important;font-size:10px!important;line-height:1.6!important;letter-spacing:.1em!important;color:var(--rc-dim)!important;text-transform:uppercase!important;}
+#hall-of-fame .hof-foot{font-size:10px!important;line-height:1.6!important;letter-spacing:.1em!important;color:var(--rc-dim)!important;text-transform:uppercase!important;}
 @media(max-width:1100px){#hall-of-fame .hof-feature{grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr)!important;}
 #hall-of-fame .hof-winner{padding-right:32px!important;padding-left:32px!important;}
 #hall-of-fame .hof-speed{padding-left:32px!important;}
@@ -12471,7 +12198,7 @@ main>.band{order:6!important}
 #hero .drh-broadcast-hud{inset:var(--rc-nav-h) 0 72px!important;opacity:.52!important}
 #hero .drh-broadcast-hud__top{padding-top:16px!important;font-size:10px!important}
 #hero .hero-center{top:calc(var(--rc-nav-h) + 72px)!important;width:35%!important;max-width:520px!important}
-#hero h1.hero-title,#hero .hero-title{font-size:clamp(34px,3.55vw,56px)!important;line-height:.9!important}
+#hero h1.hero-title,#hero .hero-title{font-size:clamp(34px,3.55vw,56px)!important}
 #hero .hero-sub{margin-top:22px!important;font-size:15px!important}
 #hero .hero-cta{margin-top:24px!important}
 #hero #fastlap{
@@ -12941,7 +12668,7 @@ main>.band{order:6!important}
 }
 /* SEASON INTELLIGENCE — merged into the championship section (composite with THE MARGIN) */
 #championship .intel-grid{grid-template-columns:repeat(4,1fr)!important;margin-top:28px!important;border-top:1px solid var(--rc-border-strong)!important;}
-#championship .itile{padding:20px 20px 0 0!important;border-bottom:0!important;}
+#championship .itile{padding:20px 20px 0 0!important;}
 #championship .itile:nth-child(odd){border-right:0!important;}
 #championship .itile+.itile{border-left:1px solid var(--rc-border)!important;padding-left:20px!important;}
 #championship .itile b{font-size:26px!important;}
@@ -13046,8 +12773,8 @@ main>.band{order:6!important}
 /* 01 · TRACK REVEAL → fuchsia (ήταν cyan) */
 #track-reveal .rc-kick{color:var(--fuchsia,#e879f9)!important;-webkit-text-fill-color:var(--fuchsia,#e879f9)!important}
 #track-reveal .rc-title::after{background:var(--fuchsia,#e879f9)!important}
-#track-reveal .rc-btn,#track-reveal .rc-btn.off{background:var(--fuchsia,#e879f9)!important;color:#0a0a0f!important;-webkit-text-fill-color:#0a0a0f!important}
-#track-reveal .rc-btn:hover{background:var(--rc-text)!important;color:#0a0a0f!important;-webkit-text-fill-color:#0a0a0f!important}
+#track-reveal .rc-btn,#track-reveal .rc-btn.off{background:var(--fuchsia,#e879f9)!important;color:var(--bg)!important;-webkit-text-fill-color:#0a0a0f!important}
+#track-reveal .rc-btn:hover{background:var(--rc-text)!important;color:var(--bg)!important;-webkit-text-fill-color:#0a0a0f!important}
 
 /* 04 · CHAMPIONSHIP → yellow (βαθμοί/διαφορά = πρωτάθλημα) */
 #championship .tf-display span{color:var(--yellow,#facc15)!important;-webkit-text-fill-color:var(--yellow,#facc15)!important}
@@ -13092,15 +12819,14 @@ main>.band{order:6!important}
 /* player υπάρχει → κρύψε το fallback κουμπί */
 #track-reveal .reveal-card:has(#reveal-body .reveal-vid) .rc-btn{display:inline-flex!important}
 /* registry strip → hairline, και RD note στην ίδια ευθεία */
-#track-reveal .tr-bottom{display:flex!important;align-items:flex-start!important;gap:40px!important;margin-top:0!important;padding-top:20px!important;border-top:1px solid var(--rc-border-strong)!important;grid-template-columns:none!important}
 #track-reveal .tr-bottom>.rc-registry-strip{flex:0 0 auto!important;border:0!important;background:transparent!important;padding:0!important}
-#track-reveal .tr-bottom>.drh-inline-radio{flex:1 1 auto!important;margin:0!important;border:0!important;padding:0!important}
+#track-reveal .tr-bottom>.drh-inline-radio{flex:1 1 auto!important}
 
 /* ---------- §3 TIMING ---------- */
 #timing .eml-band{display:none!important}
 #timing #live-card{background:transparent!important;border:0!important;padding:0!important}
-#timing .lt-tabs{background:transparent!important;padding:0!important;gap:20px!important}
-#timing .lt-tab{font-weight:800!important;border:0!important;background:transparent!important;padding:0 0 6px!important;border-radius:0!important}
+#timing .lt-tabs{gap:20px!important}
+#timing .lt-tab{padding:0 0 6px!important}
 #timing .lt-tab.on{background:transparent!important;color:var(--rc-live)!important;box-shadow:inset 0 -2px 0 var(--rc-live)!important}
 #timing .lc-foot{border-top:1px solid var(--rc-border)!important;background:transparent!important}
 #timing #live-class-tag{border:0!important;background:transparent!important;padding:0!important}
@@ -13108,15 +12834,13 @@ main>.band{order:6!important}
 /* ---------- §4 CHALLENGES / DUELS ---------- */
 #challenges .ch-card,#challenges .ch-top{background:transparent!important;border:0!important}
 #challenges .dr-empty-mark{display:none!important}
-#challenges .drh-official-pair{border:0!important;border-top:1px solid var(--rc-border-strong)!important;border-bottom:1px solid var(--rc-border-strong)!important}
+#challenges .drh-official-pair{border-top:1px solid var(--rc-border-strong)!important;border-bottom:1px solid var(--rc-border-strong)!important}
 #challenges .drh-official-active{border-right:1px solid var(--rc-border)!important}
 #challenges .card-head .tag,#challenges .drh-official-pair .tag{background:transparent!important;border:1px solid var(--rc-border-strong)!important}
 
 /* ---------- §5 PADDOCK ---------- */
 #challenges .ch-paddock .paddock-glyph-target{display:none!important}
 #challenges .ch-paddock .drh-paddock-pair{align-items:stretch!important}
-#challenges .ch-paddock .drh-breakthrough-panel,
-#challenges .ch-paddock .drh-rivalry-panel{border:0!important}
 #challenges .ch-paddock .drh-breakthrough-panel{border-right:1px solid var(--rc-border)!important}
 #challenges .ch-paddock .drh-weekly-empty{color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important;font-size:15px!important;line-height:1.6!important}
 #challenges .ch-paddock .card-head .tag{background:transparent!important;border:1px solid var(--rc-border-strong)!important}
@@ -13132,7 +12856,7 @@ main>.band{order:6!important}
 
 /* ---------- §8 HALL OF FAME : ενιαίο honor roll ---------- */
 #hof-featured{display:none!important}
-#hall-of-fame .hof-registry{border:0!important;background:transparent!important;padding:0!important;border-top:1px solid var(--rc-border)!important}
+#hall-of-fame .hof-registry{border:0!important;background:transparent!important;padding:0!important}
 #hall-of-fame .hof-honors{width:100%!important;max-width:none!important;padding:0!important;margin:32px 0 0!important}
 #hall-of-fame #hof-ledger{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;display:block!important}
 #hall-of-fame .hof-ledger-row{width:100%!important}
@@ -13171,7 +12895,7 @@ footer .foot-links{gap:28px!important}
 #timing{display:grid!important;grid-template-columns:minmax(0,340px) minmax(0,1fr)!important;column-gap:44px!important;align-items:start!important}
 #timing>.section-head{grid-column:1/-1!important}
 #timing>.eml-band{display:none!important}
-#timing>.drh-inline-timing{grid-column:1!important;grid-row:2!important;margin:0!important}
+#timing>.drh-inline-timing{grid-column:1!important;margin:0!important}
 #timing>.timing-grid{grid-column:2!important;grid-row:2!important;margin:0!important}
 #timing>.err-banner{grid-column:1/-1!important}
 @media(max-width:900px){
@@ -13334,22 +13058,19 @@ footer .foot-links{gap:28px!important}
 
 /* ---------- v9 HALL OF FAME: SEASON HONOR ROLL σε μία σειρά full width ---------- */
 #hall-of-fame .hof-ledger{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;column-gap:0!important;align-items:stretch!important}
-#hall-of-fame .hof-ledger-row{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:14px!important;min-height:0!important;padding:26px 20px!important;border-top:0!important;border-left:1px solid var(--rc-border)!important;background:transparent!important}
+#hall-of-fame .hof-ledger-row{min-height:0!important;padding:26px 20px!important;border-top:0!important;border-left:1px solid var(--rc-border)!important;background:transparent!important}
 #hall-of-fame .hof-ledger-row:first-child{border-left:0!important}
-#hall-of-fame .hof-ledger-value{text-align:left!important}
 
 /* v9 fix: υψηλότερη specificity (το παλιό #hof-ledger display:block κέρδιζε) */
 #hall-of-fame #hof-ledger{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;column-gap:0!important;align-items:stretch!important}
 
 /* ---------- v10 HERO: τίτλος τεράστιος + widget χωρίς scroll ---------- */
 #hero h1.hero-title,#hero .hero-title{font-size:clamp(48px,9vw,140px)!important;line-height:.9!important}
-#hero #hero-radio{max-height:none!important;overflow:visible!important}
 /* v10b: ακόμα μεγαλύτερος τίτλος */
-#hero h1.hero-title,#hero .hero-title{font-size:clamp(60px,15vw,230px)!important;line-height:.88!important}
+#hero h1.hero-title,#hero .hero-title{font-size:clamp(60px,15vw,230px)!important}
 /* v10c: αφαίρεση του max-width που έκοβε τον τίτλο */
 #hero .hero-main,#hero .hero-center{max-width:none!important}
 /* v10d: πλήρες πλάτος + μεγαλύτερος τίτλος χωρίς overlap */
-#hero .hero-center{width:auto!important;max-width:none!important}
 #hero h1.hero-title,#hero .hero-title{font-size:clamp(56px,13vw,190px)!important;font-size:clamp(56px,12vw,175px)!important}
 /* v10e: τίτλος τεράστιος αλλά χωρίς σύγκρουση με το fastlap */
 
@@ -13613,7 +13334,7 @@ footer{border-top:0!important}
 }
 
 /* v10.3 — timing parity, safe tab cut and clean Breakthrough broadcast. */
-#timing #lb-body .lb-row > :is(.gap,.percent,.val){font-family:var(--f-m)!important;font-size:var(--fs-body)!important;font-variant-numeric:tabular-nums!important}
+#timing #lb-body .lb-row > :is(.gap,.percent,.val){font-family:var(--f-m)!important;font-size:var(--fs-body)!important}
 #timing #lb-head > span{font-size:var(--fs-label)!important}
 #timing #lt-tabs .lt-tab{padding:0 24px 0 12px!important;flex:0 0 auto!important;overflow:visible!important;box-shadow:none!important}
 #timing #lt-tabs .lt-tab.on{background:var(--cyan)!important;color:var(--rc-night-0)!important;-webkit-text-fill-color:var(--rc-night-0)!important;box-shadow:none!important}
@@ -13639,8 +13360,7 @@ footer{border-top:0!important}
 /* v10.5 release safety: flow owns Hero height, no fixed overlays of real content. */
 #hero {
   display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)!important;
-  grid-template-rows:minmax(min-content,1fr) auto auto!important;
-  align-items:end!important;align-content:stretch!important;gap:32px!important;
+  align-items:end!important;gap:32px!important;
   height:auto!important;min-height:100dvh!important;max-height:none!important;
   padding:calc(var(--rc-nav-h) + 56px) 0 0!important;
 }
