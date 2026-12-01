@@ -22,3 +22,12 @@
 - Τετράγωνη ή οριζόντια εικόνα — κόβεται αυτόματα (object-fit: cover)
 - Προτεινόμενο μέγεθος: 400×400 ή μεγαλύτερο
 - Μετά από κάθε προσθήκη: commit + push, και το Vercel το σερβίρει αμέσως
+
+## Local Track Reveal preview
+Open the extracted site via HTTP, not by double-clicking index.html:
+
+```sh
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000. The official YouTube link remains available when the export identifies a video for the current round. A file:// preview intentionally uses the external link because YouTube can reject missing HTTP referrer information. The embedded fallback snapshot is Week 7 and its unbound video ID is not eligible. Live data access and YouTube embed permission are still required.
