@@ -16,12 +16,12 @@
   --text-dim: rgba(255,255,255,.4);
   --line-strong: rgba(255,255,255,.14);
   --line-accent: rgba(34,211,238,.22);
-  --fs-micro: 10px;
-  --fs-label: 11px;
-  --fs-small: 12px;
-  --fs-body: 13px;
-  --fs-body-lg: 14px;
-  --fs-h3: 16px;
+
+
+
+
+
+
   --s-1: 4px;
   --s-2: 8px;
   --s-3: 12px;
@@ -1021,7 +1021,6 @@ footer {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: clamp(1.2rem,2.4vw,1.7rem);
-  letter-spacing: -.02em;
 }
 .spot-s {
   font-size: var(--fs-small);
@@ -1572,7 +1571,6 @@ body::after {
   font-family: var(--font-mono);
   font-weight: 700;
   opacity: .6;
-  letter-spacing: .08em;
 }
 .sh-left .kick {
 /* Consolidated 226 -> 1664 */
@@ -1757,7 +1755,6 @@ h1.hero-title {
 }
 .rd-top {
   font-size: var(--fs-label);
-  letter-spacing: .16em;
   color: var(--ice-text);
 }
 .rd-ico {
@@ -1836,18 +1833,15 @@ h1.hero-title {
 .fl-kick {
   font-family: var(--font-mono);
   font-size: var(--fs-micro);
-  letter-spacing: .12em;
   color: var(--text-3);
 }
 .fl-name {
   font-family: var(--font-display);
   font-size: clamp(1.6rem,2.6vw,2.2rem);
-  letter-spacing: -.02em;
   margin-top: 8px;
 }
 
 .fl-time small {
-  font-size: .32em;
   color: var(--text-3);
 }
 .fl-meta {
@@ -1857,7 +1851,6 @@ h1.hero-title {
   padding-top: 10px;
   font-family: var(--font-mono);
   font-size: var(--fs-micro);
-  letter-spacing: .12em;
   color: var(--text-3);
 }
 .hero-bar {
@@ -1880,7 +1873,6 @@ h1.hero-title {
 
 .ph-kick {
   font-size: var(--fs-label);
-  letter-spacing: .24em;
   color: var(--text-3);
 }
 .ph-title {
@@ -1893,7 +1885,6 @@ h1.hero-title {
 }
 .ph-meta {
   font-size: var(--fs-label);
-  letter-spacing: .22em;
   color: var(--text-3);
   padding-bottom: 6px;
 }
@@ -1917,7 +1908,6 @@ h1.hero-title {
   line-height: 1;
   color: rgba(255,255,255,.045);
   pointer-events: none;
-  letter-spacing: -.05em;
 }
 .rc-info {
   position: relative;
@@ -2120,7 +2110,6 @@ h1.hero-title {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: 110px;
-  letter-spacing: -.04em;
   color: rgba(255,255,255,.035);
   pointer-events: none;
   line-height: 1;
@@ -2336,7 +2325,6 @@ h1.hero-title {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: clamp(80px,11vw,160px);
-  letter-spacing: -.03em;
   color: rgba(255,255,255,.04);
   pointer-events: none;
   white-space: nowrap;
@@ -2382,7 +2370,6 @@ h1.hero-title {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: clamp(3rem,7vw,5.4rem);
-  letter-spacing: -.05em;
   color: rgba(167,139,250,.28);
   line-height: 1;
   padding: 0 6px;
@@ -2398,7 +2385,6 @@ h1.hero-title {
   font-family: var(--font-display);
   font-weight: 900;
   font-size: clamp(1.15rem,2.2vw,1.65rem);
-  letter-spacing: -.02em;
   cursor: pointer;
   padding-bottom: 4px;
 }
@@ -3149,7 +3135,6 @@ h1.hero-title,.hero-title {
 
 
   font-family: var(--font-display);
-  font-weight: 900;
   letter-spacing: -.03em;
   color: var(--cyan);
 
@@ -3274,7 +3259,6 @@ main>section {
 }
 .riv-vs {
   font-family: var(--font-display);
-  letter-spacing: -.05em;
   color: var(--line-strong);
   line-height: 1;
 
@@ -4554,18 +4538,11 @@ html {
   #hero .hero-bg {
     object-position: center top ;
   }
-}
-
-
-
-
-@media (max-width:720px) {
   .drh-continuous-scene {
     height: calc(100svh + 420px);
     background-size: 100% 100%,auto 100svh;
     background-position: center top,center top;
   }
-
 }
 #timing #lb-head span:nth-child(3) {
   text-align: left ;
@@ -6191,12 +6168,10 @@ html,body {
     max-width: 100%;
     overflow-wrap: anywhere;
   }
-}
 
 
 /* DRH V109 / Step 12 — mobile-only layout repairs.
    Keep desktop, typography scale, data and official standings untouched. */
-@media (max-width: 600px) {
   /* ACTIVE and COMPLETED share the CLOSE RIVALRIES 3-column composition. */
   #duels-active .duel, #duels-resolved .duel {
     display: grid;
@@ -6723,8 +6698,6 @@ h1.hero-title,
   font-family: var(--f-d, "Archivo", sans-serif) !important;
   font-style: italic !important;
   font-size: clamp(60px, 13vw, 186px) !important;
-  line-height: .8 !important;
-  letter-spacing: -.035em !important;
   transform: none !important;
   clip-path: none !important;
   background: linear-gradient(120deg,
@@ -6922,17 +6895,17 @@ h1.hero-title,
 
 :root {
   /* ── Νέα κλίμακα σε rem ── */
-  --fs-micro:   0.75rem;    /* 12px  — micro-labels, overlines */
-  --fs-label:   0.75rem;    /* 12px  — labels, chips, meta */
-  --fs-small:   0.875rem;   /* 14px  — secondary text, feed meta */
-  --fs-body:    0.875rem;   /* 14px  — default κείμενο/πίνακες */
-  --fs-body-lg: 1rem;       /* 16px  — RD notes, έμφαση */
-  --fs-h3:      1.125rem;   /* 18px  — τίτλοι cards */
-  --fs-h2:      1.25rem;    /* 20px  — τίτλοι ενοτήτων (mobile) */
-  --fs-stat:    1.5rem;     /* 24px  — μεγάλα στατιστικά */
-  --font-display: "Archivo", sans-serif;
-  --font-body: "Inter", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+
+
+
+
+
+
+
+
+  --font-display: "Archivo", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -7007,12 +6980,12 @@ h1.hero-title,
    ──────────────────────────────────────────────────────────────────────────── */
 @media (max-width: 480px) {
   :root {
-    --fs-micro:   0.6875rem;  /* 11px */
-    --fs-label:   0.6875rem;  /* 11px */
-    --fs-small:   0.8125rem;  /* 13px */
-    --fs-body:    0.8125rem;  /* 13px */
-    --fs-body-lg: 0.9375rem;  /* 15px */
-    --fs-h3:      1rem;       /* 16px */
+
+
+
+
+
+
   }
   #timing #lb-body .lb-row .nm,
   .lb-row .nm { font-size: 0.9375rem; }   /* 15px */
@@ -7406,9 +7379,9 @@ h1.hero-title,
   --cd-cut:18px;
   --cd-cut-sm:12px;
 
-  --f-d:"Archivo",system-ui,sans-serif;
-  --f-b:"Inter",system-ui,sans-serif;
-  --f-m:"JetBrains Mono",ui-monospace,monospace;
+  --f-d: "Archivo", "Inter", system-ui, sans-serif;
+  --f-b: "Inter", system-ui, sans-serif;
+  --f-m: "JetBrains Mono", ui-monospace, monospace;
 }
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -7458,8 +7431,6 @@ body{
 }
 .hud-tele{
   font-family:var(--f-m) !important;
-  font-size:8px !important;
-  letter-spacing:.20em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
   gap:16px !important;
@@ -7498,8 +7469,6 @@ body{
   background:rgba(34,211,238,.08) !important;
   color:var(--cyan) !important;
   font-family:var(--f-m) !important;
-  font-size:8px !important;
-  letter-spacing:.18em !important;
   padding:6px 10px !important;
 }
 .live-pill .dot{ background:var(--red) !important; box-shadow:0 0 8px var(--red); }
@@ -7540,8 +7509,6 @@ h1.hero-title,
   font-family:var(--f-d) !important;
   font-weight:900 !important;
   text-transform:uppercase;
-  letter-spacing:-.045em !important;
-  line-height:.86 !important;
   background:none !important;
   background-image:none !important;
   -webkit-background-clip:border-box !important;
@@ -7571,7 +7538,6 @@ h1.hero-title .sq,
 .hero-sub{
   font-family:var(--f-b) !important;
   font-size:clamp(13px,1.1vw,15px) !important;
-  line-height:1.7 !important;
   color:var(--cd-ink-2) !important;
   border-left:2px solid var(--cyan);
   padding-left:14px;
@@ -7582,9 +7548,7 @@ h1.hero-title .sq,
 .hero-cta{
   background:var(--cyan) !important;
   color:#05060a !important;
-  font-size:9px !important;
   font-weight:700 !important;
-  letter-spacing:.20em !important;
   text-transform:uppercase;
   padding:13px 26px !important;
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);
@@ -7735,7 +7699,6 @@ h1.hero-title .sq,
 .kick{
   display:inline-flex; align-items:center; gap:8px;
   font-family:var(--f-m) !important;
-  font-size:8px !important;
   letter-spacing:.22em !important;
   text-transform:uppercase;
   color:var(--acc,var(--cd-ink-3)) !important;
@@ -7757,7 +7720,6 @@ h1.hero-title .sq,
   font-family:var(--f-d) !important;
   font-weight:900 !important;
   font-size:clamp(24px,3.6vw,44px) !important;
-  line-height:.94 !important;
   letter-spacing:-.035em !important;
   text-transform:uppercase;
   margin-top:10px;
@@ -7830,8 +7792,6 @@ h1.hero-title .sq,
 .card-head h3 i{ color:var(--acc,var(--cyan)) !important; }
 
 .tag{
-  font-size:7.5px !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
   border:1px solid var(--cd-line) !important;
   background:rgba(255,255,255,.04) !important;
@@ -7840,8 +7800,6 @@ h1.hero-title .sq,
 
 .pc-kick{
   font-family:var(--f-m) !important;
-  font-size:8px !important;
-  letter-spacing:.20em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
 }
@@ -7955,7 +7913,6 @@ h1.hero-title .sq,
 }
 .it-k{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
@@ -7984,7 +7941,6 @@ h1.hero-title .sq,
    ──────────────────────────────────────────────────────────────────────────── */
 .lb-head{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
@@ -8016,7 +7972,6 @@ h1.hero-title .sq,
   border:1px solid var(--cd-line) !important;
   font-family:var(--f-m) !important;
   font-weight:700 !important;
-  font-size:10px !important;
   letter-spacing:.04em;
   color:var(--cd-ink-3) !important;
   box-shadow:none !important;
@@ -8033,14 +7988,12 @@ h1.hero-title .sq,
 .lb-row .nm{
   font-family:var(--f-d) !important;
   font-weight:800 !important;
-  font-size:13px !important;
   letter-spacing:.02em !important;
   text-transform:uppercase;
 }
 .lb-row .nm:hover{ color:var(--cyan) !important; }
 .lb-row .qd{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.12em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
@@ -8064,8 +8017,6 @@ h1.hero-title .sq,
 .lb-award{
   border-radius:0 !important;
   font-family:var(--f-m) !important;
-  font-size:7px !important;
-  letter-spacing:.12em !important;
   text-transform:uppercase;
   background:rgba(255,255,255,.05) !important;
   border:1px solid var(--cd-line-soft) !important;
@@ -8087,7 +8038,6 @@ h1.hero-title .sq,
 
 .lc-foot{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
@@ -8097,8 +8047,6 @@ h1.hero-title .sq,
 }
 .drh-timing-context{
   font-family:var(--f-m) !important;
-  font-size:8px !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
 }
 
@@ -8112,8 +8060,6 @@ h1.hero-title .sq,
 }
 .lt-tab{
   border-radius:0 !important;
-  font-size:8px !important;
-  letter-spacing:.16em !important;
   text-transform:uppercase;
   padding:7px 12px !important;
   background:none !important;
@@ -8144,8 +8090,6 @@ h1.hero-title .sq,
 .drh-radio-item:first-child{ border-top:0 !important; padding-top:0 !important; margin-top:0 !important; }
 .drh-radio-head{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
   color:var(--radio-color,var(--violet)) !important;
   display:flex; justify-content:space-between; gap:10px;
@@ -8154,8 +8098,6 @@ h1.hero-title .sq,
 .drh-radio-head span:last-child{ color:var(--cd-ink-4) !important; }
 .drh-radio-text{
   font-family:var(--f-b) !important;
-  font-size:12px !important;
-  line-height:1.55 !important;
   margin-top:6px !important;
 }
 .drh-radio-waiting{ opacity:.55; }
@@ -8256,7 +8198,6 @@ h1.hero-title .sq,
 .tf-bar2 .pb{ background:var(--yellow) !important; }
 .tf-cap{
   font-family:var(--f-m) !important;
-  font-size:8px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
 }
@@ -8293,7 +8234,6 @@ h1.hero-title .sq,
 .ribbon-line{
   font-family:var(--f-d) !important;
   font-weight:900 !important;
-  letter-spacing:-.04em !important;
   text-transform:uppercase;
   color:transparent !important;
   -webkit-text-stroke:1px rgba(255,255,255,.22);
@@ -8366,7 +8306,6 @@ h1.hero-title .sq,
 }
 .riv-gap{
   font-weight:700 !important;
-  font-size:14px !important;
   font-variant-numeric:tabular-nums;
 }
 .riv-opened-tag{
@@ -8384,8 +8323,6 @@ h1.hero-title .sq,
 .arc-top{ border-bottom:1px solid var(--cd-line); padding-bottom:12px; }
 .arc-lab{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
 }
@@ -8407,7 +8344,6 @@ h1.hero-title .sq,
 .arc-track{
   font-weight:900 !important;
   font-size:clamp(18px,2.4vw,30px) !important;
-  letter-spacing:-.02em !important;
   text-transform:uppercase;
   color:var(--violet) !important;
 }
@@ -8420,7 +8356,6 @@ h1.hero-title .sq,
 }
 .arc-stats b{
   font-family:var(--f-m) !important;
-  font-size:13px !important;
   font-variant-numeric:tabular-nums;
   color:var(--cd-ink) !important;
 }
@@ -8439,7 +8374,6 @@ h1.hero-title .sq,
 .arc-row .nm{
   font-family:var(--f-d) !important;
   font-weight:800 !important;
-  font-size:12.5px !important;
   text-transform:uppercase;
   letter-spacing:.02em;
 }
@@ -8475,20 +8409,16 @@ h1.hero-title .sq,
 .hof-card{ border-top:2px solid var(--yellow) !important; }
 .hof-kick{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
 }
 .hof-name{
   font-weight:900 !important;
   font-size:clamp(26px,3.4vw,46px) !important;
-  letter-spacing:-.03em !important;
   text-transform:uppercase;
   line-height:.95;
 }
 .hof-sub{
   font-family:var(--f-b) !important;
-  font-size:11.5px !important;
   margin-top:4px;
 }
 .hof-cols{ border-top:1px solid var(--cd-line); margin-top:16px; padding-top:14px; }
@@ -8503,7 +8433,6 @@ h1.hero-title .sq,
 }
 .hof-col .k{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.18em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
@@ -8512,14 +8441,12 @@ h1.hero-title .sq,
 .hof-col .v2{
   font-family:var(--f-m) !important;
   font-weight:700 !important;
-  font-size:13px !important;
   font-variant-numeric:tabular-nums;
   color:var(--yellow) !important;
   margin-top:12px;
 }
 .hof-foot{
   font-family:var(--f-m) !important;
-  font-size:7.5px !important;
   letter-spacing:.16em !important;
   text-transform:uppercase;
   border-top:1px solid var(--cd-line);
@@ -8550,8 +8477,6 @@ h1.hero-title .sq,
 }
 .rc-copy{
   font-family:var(--f-b) !important;
-  font-size:12.5px !important;
-  line-height:1.6 !important;
 }
 .rc-cd{
   border:1px solid var(--cd-line);
@@ -8577,9 +8502,7 @@ h1.hero-title .sq,
   border-radius:0 !important;
   color:#05060a !important;
   font-family:var(--f-m) !important;
-  font-size:8px !important;
   font-weight:700 !important;
-  letter-spacing:.18em !important;
   text-transform:uppercase;
   padding:11px 16px !important;
   clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);
@@ -8665,7 +8588,6 @@ h1.hero-title .sq,
 }
 .dr-h{
   font-family:var(--f-m) !important;
-  font-size:8px !important;
   letter-spacing:.2em !important;
   text-transform:uppercase;
   color:var(--cd-ink-3) !important;
@@ -8756,8 +8678,6 @@ h1.hero-title .sq,
 }
 .dr-empty{
   font-family:var(--f-m) !important;
-  font-size:9px !important;
-  letter-spacing:.12em !important;
   text-transform:uppercase;
   color:var(--cd-ink-4) !important;
   border:1px dashed var(--cd-line) !important;
@@ -8871,8 +8791,6 @@ footer .drh-footer-logo{ filter:grayscale(.25) brightness(1.6); opacity:.8; }
   right:16px;
   bottom:-18px;
   font-family:var(--f-d);
-  font-size:96px;
-  line-height:1;
   letter-spacing:-.06em;
   -webkit-text-stroke:1px rgba(255,255,255,.08);
 }
@@ -9010,8 +8928,6 @@ h1.hero-title,
 #challenges .ch-top::after{
   right:20px; bottom:-26px;
   font-family:var(--f-d);
-  font-size:110px;
-  line-height:1;
   letter-spacing:-.06em;
   -webkit-text-stroke:1px rgba(8,8,12,.18);
 }
@@ -9051,8 +8967,6 @@ h1.hero-title,
   content:"VS";
   right:18px; bottom:-22px;
   font-family:var(--f-d);
-  font-size:110px;
-  line-height:1;
   -webkit-text-stroke:1px rgba(232,121,249,.16);
 }
 #championship .tf-h{
@@ -9100,8 +9014,8 @@ h1.hero-title,
    BRAND LOCK — τελευταίο λέξη: κανένα πλάγιο brand, πουθενά.
    ============================================================ */
 h1.hero-title{
-  font-family:var(--f-m,"JetBrains Mono",monospace)!important;font-style:normal!important;font-weight:700!important;
-  font-size:clamp(34px,6vw,76px)!important;line-height:.95!important;letter-spacing:.02em!important;
+  font-family:var(--f-m,"JetBrains Mono",monospace)!important;font-style:normal!important;
+  font-size:clamp(34px,6vw,76px)!important;
   text-transform:uppercase!important;background:none!important;-webkit-text-fill-color:currentColor!important;
 }
 h1.hero-title .cy{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--cyan)!important}
@@ -9306,10 +9220,8 @@ h1,h2,h3,.kick,.eml-kick,.tf-card>h2,.ch-card .ch-top h2,.arc-track,.hof-name,
 html{font-size:17px}
 body{font-size:15px}
 .nav-links a{font-size:12px!important;letter-spacing:.1em!important}
-.hud-tele{font-size:11px!important}
-.live-pill{font-size:10px!important;padding:7px 12px!important}
+.live-pill{padding:7px 12px!important}
 .kick{font-size:10px!important}
-.tag{font-size:10px!important}
 .ph-kick,.ph-meta{font-size:10px!important}
 .d-top,.d-foot,.spec{font-size:9px!important}
 .hero-bar{font-size:9px!important}
@@ -9319,7 +9231,6 @@ body{font-size:15px}
 .dr-week{font-size:10px!important}
 .arc-kick,.arc-stats{font-size:9px!important}
 .mc-kick,.mc-sub{font-size:9px!important}
-.hero-sub{font-size:17px!important}
 .hero-cta{padding:14px 22px!important}
 /* 2. RD μηνύματα: σαν κάρτες (κομμένη γωνία) + πιο ορατά */
 .drh-radio-item{
@@ -9452,7 +9363,7 @@ body{font-size:15px}
 }
 .kick *,.eml-kick *,.tf-card>.kick *{color:var(--bg)!important}
 /* 3. hero title γιγάντιος */
-h1.hero-title{font-size:clamp(52px,11vw,150px)!important;line-height:.92!important;letter-spacing:0!important}
+h1.hero-title{font-size:clamp(52px,11vw,150px)!important;line-height:.92!important}
 /* 4. κάθετες γραμμές / corners έξω — μόνο κείμενο */
 #hero .hero-main{border-left:0!important;padding-left:0!important}
 .hero-center::before,#hero .hero-center::after{content:none!important;display:none!important}
@@ -10024,9 +9935,6 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
   font-family:var(--f-m)!important;font-size:10px!important;line-height:1.5!important;
   letter-spacing:.13em!important;text-transform:uppercase!important;color:var(--cd-ink-3)!important;
 }
-.pc-h,.card-head h3{font-size:24px!important;
-  line-height:1.05!important;letter-spacing:-.025em!important;
-}
 .pc-h span,.card-head h3 i{font-style:normal!important;color:var(--cyan)!important}
 
 /* Open Canvas surfaces: only functional controls and media keep boundaries. */
@@ -10063,7 +9971,7 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
 .nav-links{gap:4px!important}
 .nav-links>a{font-size:9px!important;letter-spacing:.08em!important;padding:8px!important;border-radius:0!important}
 .nav-links>a:hover{color:var(--cyan)!important;background:transparent!important;border-color:transparent!important}
-.live-pill{font-size:9px!important;letter-spacing:.10em!important;border-radius:0!important;clip-path:none!important}
+.live-pill{border-radius:0!important;clip-path:none!important}
 #hero{border-bottom:1px solid var(--cd-line)!important}
 .hero-bg{filter:saturate(.82) contrast(1.06) brightness(.62)!important}
 .hero-vignette{
@@ -10075,12 +9983,11 @@ section,#track-reveal,#timing,#challenges,#championship,#challenges .ch-paddock,
 .drh-broadcast-hud{opacity:.55!important}
 .hero-main{padding-left:0!important;border-left:0!important}
 .hero-main::before{
-  margin-bottom:24px!important;font-size:10px!important;letter-spacing:.14em!important;color:var(--cyan)!important;
+  margin-bottom:24px!important;font-size:10px!important;color:var(--cyan)!important;
 }
-h1.hero-title,.hero-title{font-size:104px!important;
-  line-height:.84!important;letter-spacing:-.055em!important;text-shadow:none!important;
+h1.hero-title,.hero-title{font-size:104px!important;text-shadow:none!important;
 }
-.hero-sub{border-left:0!important;padding-left:0!important;margin-top:28px!important;line-height:1.65!important}
+.hero-sub{border-left:0!important;padding-left:0!important;margin-top:28px!important}
 .hero-cta,.band-cta{
   min-height:48px!important;margin-top:24px!important;padding:14px 24px!important;
   font-size:11px!important;letter-spacing:.12em!important;
@@ -10091,7 +9998,7 @@ h1.hero-title,.hero-title{font-size:104px!important;
 .fastlap{border-top:2px solid var(--yellow)!important;
   clip-path:none!important;padding:20px 0 0!important;
 }
-.fl-name{font-size:26px!important;letter-spacing:-.02em!important}
+.fl-name{font-size:26px!important}
 .fl-time{color:var(--yellow)!important}
 .hero-bar{border-top:1px solid var(--cd-line)!important;border-bottom:0!important;background:rgba(10,10,15,.72)!important}
 .hero-bar b{color:#FFFFFF!important}
@@ -10104,13 +10011,12 @@ h1.hero-title,.hero-title{font-size:104px!important;
 .rc-ghost{display:none!important}
 .rc-brand{margin-bottom:48px!important}
 .rc-brand img{width:88px!important}
-.rc-pre{font-size:9px!important;line-height:1.6!important;color:var(--cd-ink-3)!important}
+.rc-pre{color:var(--cd-ink-3)!important}
 .rc-kick{color:var(--cyan)!important;margin-bottom:16px!important}
 .rc-title{
-  margin:0!important;font-size:56px!important;
-  line-height:.95!important;letter-spacing:-.045em!important;color:#FFFFFF!important;
+  margin:0!important;font-size:56px!important;color:#FFFFFF!important;
 }
-.rc-copy{margin:20px 0 0!important;max-width:44ch!important;font-size:15px!important;line-height:1.7!important;color:var(--cd-ink-3)!important}
+.rc-copy{margin:20px 0 0!important;max-width:44ch!important;color:var(--cd-ink-3)!important}
 .rc-cd{
   display:flex!important;align-items:baseline!important;flex-wrap:wrap!important;gap:12px!important;
   margin:32px 0 0!important;padding:20px 0!important;background:transparent!important;
@@ -10151,9 +10057,9 @@ h1.hero-title,.hero-title{font-size:104px!important;
 .podium{gap:20px!important}
 .pod{border:0!important;background:transparent!important;box-shadow:none!important}
 .pod .pav{width:64px!important;height:64px!important}
-.pod .name{font-size:17px!important;color:#FFFFFF!important}
-.pod .ptime{font-size:30px!important;color:#FFFFFF!important}
-.pod .pmeta{font-size:9px!important;line-height:1.5!important;color:var(--cd-ink-3)!important}
+.pod .name{color:#FFFFFF!important}
+.pod .ptime{color:#FFFFFF!important}
+.pod .pmeta{line-height:1.5!important;color:var(--cd-ink-3)!important}
 .pod .block{height:44px!important;min-height:44px!important;border:0!important}
 .pod.p1 .block{background:var(--yellow)!important}
 .pod.p2 .block{background:rgba(255,255,255,.45)!important}
@@ -10162,13 +10068,13 @@ h1.hero-title,.hero-title{font-size:104px!important;
 .pod.p2 .ppos{color:var(--cd-ink-2)!important}
 .pod.p3 .ppos{color:var(--amber)!important}
 .podium-rd{margin-top:28px!important;background:transparent!important;border:0!important;border-top:1px solid var(--cd-line)!important;clip-path:none!important}
-.rounds-line{font-size:10px!important;color:var(--cd-ink-3)!important}
+.rounds-line{color:var(--cd-ink-3)!important}
 .intel-card{padding:32px 0 0!important;border-top:1px solid var(--cd-line)!important}
 .intel-card .pc-h{margin:12px 0 28px!important}
 .intel-grid{border:0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important}
 .intel-grid .itile{padding:20px 12px!important;background:transparent!important;border:0!important;border-right:1px solid var(--cd-line-soft)!important}
 .intel-grid .itile:last-child{border-right:0!important}
-.it-k{font-size:8px!important;color:var(--cd-ink-3)!important}
+.it-k{color:var(--cd-ink-3)!important}
 .it-v,.itile b{font-size:28px!important;color:#FFFFFF!important}
 .intel-ghost{opacity:.025!important}
 #live-card{padding:28px 0 0!important;border-top:1px solid var(--cd-line)!important}
@@ -10176,25 +10082,25 @@ h1.hero-title,.hero-title{font-size:104px!important;
 #live-card .pc-h{margin-top:12px!important}
 .lt-tabs{gap:4px!important;background:transparent!important;border:0!important}
 .lt-tab{
-  min-width:72px!important;min-height:38px!important;padding:9px 14px!important;border:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important;letter-spacing:.10em!important;
+  min-width:72px!important;min-height:38px!important;padding:9px 14px!important;border:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important;
 }
 .lt-tab.on{background:var(--cyan)!important;border-color:var(--cyan)!important;color:var(--bg)!important}
-.drh-timing-context{margin:20px 0 12px!important;font-size:10px!important;letter-spacing:.10em!important;color:var(--cyan)!important}
-.lb-head{padding:12px 8px!important;border:0!important;border-bottom:1px solid var(--cd-line)!important;font-size:9px!important;color:var(--cd-ink-3)!important}
+.drh-timing-context{margin:20px 0 12px!important;color:var(--cyan)!important}
+.lb-head{padding:12px 8px!important;border:0!important;border-bottom:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important}
 .lb-row{
   min-height:76px!important;padding:12px 8px!important;border-bottom:1px solid var(--cd-line-soft)!important;
 }
 .lb-row:hover{background:rgba(255,255,255,.025)!important;transform:none!important;box-shadow:none!important}
 .lb-row.r1{background:rgba(250,204,21,.025)!important}
 .lb-row.r1 .rk{color:var(--yellow)!important}
-.lb-row .nm{font-size:14px!important;color:#FFFFFF!important}
+.lb-row .nm{color:#FFFFFF!important}
 .lb-row .qd{font-size:9px!important;color:var(--cd-ink-3)!important}
 .lb-row .gap,.lb-row .percent{font-size:11px!important;color:var(--cd-ink-3)!important}
-.lb-row .val,.lb-row .gtime{font-size:14px!important;color:#FFFFFF!important}
+.lb-row .val,.lb-row .gtime{color:#FFFFFF!important}
 .lb-row.r1 .val,.lb-row.r1 .gtime{color:var(--yellow)!important}
 .lb-row .pav{width:42px!important;height:42px!important}
 .lb-award{font-size:8px!important;letter-spacing:.06em!important;background:transparent!important;border-color:var(--cd-line)!important}
-.lc-foot{padding:20px 0 0!important;border:0!important;border-top:1px solid var(--cd-line)!important;font-size:9px!important;color:var(--cd-ink-3)!important}
+.lc-foot{padding:20px 0 0!important;border:0!important;border-top:1px solid var(--cd-line)!important;color:var(--cd-ink-3)!important}
 .lb-all{margin-top:16px!important;background:transparent!important;border:1px solid var(--cd-line)!important;color:var(--cyan)!important;clip-path:none!important}
 
 /* Official challenges: two open registers, not nested panels. */
@@ -10212,7 +10118,7 @@ h1.hero-title,.hero-title{font-size:104px!important;
 /* Title fight: the points margin is the single metric statement. */
 .tf-wrap{grid-template-columns:minmax(0,1fr) 300px!important;gap:72px!important;align-items:stretch!important}
 .tf-card{padding:28px 0 0!important;border-top:1px solid var(--cd-line)!important}
-.tf-card>.tf-h{padding-bottom:28px!important;border-bottom:1px solid var(--cd-line)!important;font-size:48px!important}
+.tf-card>.tf-h{padding-bottom:28px!important;border-bottom:1px solid var(--cd-line)!important}
 .tf-ghost{display:none!important}
 .tf-arena{margin:36px 0!important}
 .tf-side .pav{width:112px!important;height:112px!important}
@@ -10221,18 +10127,18 @@ h1.hero-title,.hero-title{font-size:104px!important;
   color:var(--cyan)!important;clip-path:none!important;font-family:var(--f-d)!important;font-size:22px!important;
 }
 #championship .tf-vs2 b{color:var(--cyan)!important}
-.tf-names .tf-nm{font-size:22px!important;color:#FFFFFF!important}
+.tf-names .tf-nm{color:#FFFFFF!important}
 .tf-bar2{background:rgba(255,255,255,.10)!important}
 .tf-bar2 .pa{background:var(--cyan)!important}
-.tf-cap{font-size:10px!important;color:var(--cd-ink-3)!important}
+.tf-cap{color:var(--cd-ink-3)!important}
 #championship .margin-card{justify-content:center!important;
   padding:32px 0!important;color:#FFFFFF!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important;
   clip-path:none!important;
 }
 #championship .margin-card .mc-kick{color:var(--cd-ink-3)!important}
-#championship .margin-card .mc-t{padding-bottom:16px!important;border-bottom:1px solid var(--cd-line)!important;color:#FFFFFF!important;font-size:20px!important}
-#championship .margin-card .mc-n{color:var(--cyan)!important;font-size:128px!important;line-height:.9!important;letter-spacing:-.06em!important}
-#championship .margin-card .mc-sub{margin-top:16px!important;color:var(--cd-ink-3)!important;font-size:13px!important}
+#championship .margin-card .mc-t{padding-bottom:16px!important;border-bottom:1px solid var(--cd-line)!important;color:#FFFFFF!important}
+#championship .margin-card .mc-n{color:var(--cyan)!important;font-size:128px!important}
+#championship .margin-card .mc-sub{margin-top:16px!important;color:var(--cd-ink-3)!important}
 .ribbon{margin:96px 0 0!important;padding:40px 0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important;background:transparent!important}
 .ribbon-line{font-size:64px!important;letter-spacing:-.045em!important;color:#FFFFFF!important}
 .ribbon-line span{color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important}
@@ -10263,53 +10169,51 @@ h1.hero-title,.hero-title{font-size:104px!important;
 .riv-card{padding:24px 0!important;border-bottom:1px solid var(--cd-line-soft)!important}
 .riv-card:hover{background:transparent!important;transform:none!important}
 .riv-side .pav{width:56px!important;height:56px!important}
-.riv-side .nm{font-size:15px!important;color:#FFFFFF!important}
-.riv-tag,.riv-opened-tag{font-size:8px!important;color:var(--cd-ink-3)!important}
-.riv-gap{font-size:18px!important}
+.riv-side .nm{color:#FFFFFF!important}
+.riv-tag,.riv-opened-tag{color:var(--cd-ink-3)!important}
 .riv-vs{color:var(--cd-ink-4)!important}
 
 /* Cinematic dividers stay quiet and subordinate to the data. */
 .band{min-height:360px!important;background-size:cover!important;background-position:center!important}
 .band::before{background:linear-gradient(90deg,rgba(10,10,15,.92),rgba(10,10,15,.38)),linear-gradient(0deg,rgba(10,10,15,.88),transparent 70%)!important}
 .band-in{max-width:1440px!important;margin:0 auto!important;padding:48px!important}
-.band-kick{letter-spacing:.14em!important;color:var(--cyan)!important}
-.band-title{max-width:1100px!important;font-size:56px!important;line-height:.98!important;letter-spacing:-.04em!important}
+.band-kick{color:var(--cyan)!important}
+.band-title{max-width:1100px!important;font-size:56px!important}
 .band-title em{color:var(--cyan)!important}
 .band-sub{font-size:14px!important;line-height:1.7!important;color:var(--cd-ink-2)!important}
 
 /* Archive and Hall of Fame: document indexes. */
 .arc-top{border:0!important;border-bottom:1px solid var(--cd-line)!important}
-.arc-lab{font-size:10px!important;color:var(--cd-ink-3)!important}
+.arc-lab{color:var(--cd-ink-3)!important}
 .arc-week{min-width:280px!important;padding:10px 40px 10px 14px!important;
   background:var(--cd-panel)!important;border:1px solid var(--cd-line-hard)!important;color:#FFFFFF!important;
 }
 .arc-race{margin:0!important}
 .arc-rtop{align-items:flex-end!important;gap:48px!important;border-bottom:1px solid var(--cd-line)!important}
-.arc-track{margin-top:12px!important;font-size:52px!important;line-height:.95!important;letter-spacing:-.04em!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
-.arc-stats{font-size:10px!important;color:var(--cd-ink-3)!important}
-.arc-stats b{color:#FFFFFF!important;font-size:14px!important}
+.arc-track{margin-top:12px!important;font-size:52px!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+.arc-stats{color:var(--cd-ink-3)!important}
+.arc-stats b{color:#FFFFFF!important}
 .arc-w{border-left:1px solid var(--yellow)!important}
-.arc-w .aw-k{color:var(--yellow)!important;font-size:10px!important}
-.arc-w b{font-size:28px!important;color:#FFFFFF!important}
-.arc-class-h{font-size:10px!important;letter-spacing:.12em!important;color:var(--cd-ink-3)!important}
+.arc-w .aw-k{color:var(--yellow)!important}
+.arc-w b{color:#FFFFFF!important}
+.arc-class-h{color:var(--cd-ink-3)!important}
 .arc-row{min-height:58px!important;padding:10px 8px!important;border-bottom:1px solid var(--cd-line-soft)!important}
 .arc-row.m1{background:rgba(250,204,21,.025)!important}
 .arc-row.m1 .rk,.arc-row.m1 .tm{color:var(--yellow)!important}
-.arc-row .nm{font-size:14px!important;color:#FFFFFF!important}
-.arc-row .tm,.arc-row .pts{font-size:13px!important}
+.arc-row .nm{color:#FFFFFF!important}
 .hof-card{display:flex!important;gap:64px!important;padding:40px 0!important;border-top:1px solid var(--cd-line)!important;border-bottom:1px solid var(--cd-line)!important}
 .hof-id{flex:0 0 36%!important}
 .hof-id .pav{width:88px!important;height:88px!important;border-color:rgba(250,204,21,.35)!important}
-.hof-name{font-size:52px!important;line-height:.95!important;letter-spacing:-.04em!important;color:#FFFFFF!important}
+.hof-name{color:#FFFFFF!important}
 .hof-kick{color:var(--yellow)!important}
-.hof-sub{margin-top:10px!important;font-size:13px!important;color:var(--cd-ink-3)!important}
+.hof-sub{margin-top:10px!important;color:var(--cd-ink-3)!important}
 .hof-cols{flex:1!important}
 .hof-col{padding:0 28px!important;border-left:1px solid var(--cd-line)!important}
-.hof-col .v{font-size:48px!important;color:#FFFFFF!important}
+.hof-col .v{color:#FFFFFF!important}
 .hof-col:first-child .v{color:var(--yellow)!important}
-.hof-col .k{font-size:8px!important;line-height:1.6!important;color:var(--cd-ink-3)!important}
-.hof-col .v2{font-size:15px!important;color:var(--cyan)!important}
-.hof-foot{font-size:9px!important;color:var(--cd-ink-4)!important}
+.hof-col .k{color:var(--cd-ink-3)!important}
+.hof-col .v2{color:var(--cyan)!important}
+.hof-foot{color:var(--cd-ink-4)!important}
 
 /* Functional overlays keep explicit boundaries. */
 #drawer,.ob-card{background:#141419!important;border:1px solid var(--cd-line-hard)!important;box-shadow:0 24px 80px rgba(0,0,0,.55)!important}
@@ -10319,7 +10223,6 @@ h1.hero-title,.hero-title{font-size:104px!important;
 button,a,select,[tabindex]{outline-offset:4px!important}
 button:focus-visible,a:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--cyan)!important}
 footer{margin-top:96px!important;padding:48px!important;background:#0A0A0F!important;border-top:1px solid var(--cd-line)!important}
-footer .t,.foot-links a{font-size:9px!important;letter-spacing:.10em!important}
 
 /* Desktop-to-mobile composition is explicit; controls remain usable. */
 @media(max-width:1200px){
@@ -10453,7 +10356,7 @@ footer .t,.foot-links a{font-size:9px!important;letter-spacing:.10em!important}
 #archive .section-head::after,
 #hall-of-fame .section-head::after{display:none!important;content:none!important}
 #championship .tf-card>.kick{display:flex!important;align-items:center!important;gap:12px!important;padding:0!important;background:transparent!important;border:0!important;
-  clip-path:none!important;color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important;font-size:11px!important;
+  clip-path:none!important;color:var(--cyan)!important;-webkit-text-fill-color:var(--cyan)!important;
 }
 #championship .tf-card>.kick::before{content:""!important;display:block!important;width:32px!important;height:2px!important;flex:0 0 32px!important;background:var(--cyan)!important}
 #championship .tf-card>.kick .sec-no{
@@ -10464,7 +10367,6 @@ footer .t,.foot-links a{font-size:9px!important;letter-spacing:.10em!important}
 #timing .intel-card .intel-grid{background:transparent!important;background-image:none!important}
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k{
   color:var(--cd-ink-3)!important;-webkit-text-fill-color:var(--cd-ink-3)!important;
-  font-size:10px!important;
 }
 #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-v{
   color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
@@ -10705,7 +10607,7 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
   align-items:center!important;border:0!important;
 }
 #event-countdown .rc-cd-l{grid-column:1!important;grid-row:1!important;align-self:end!important;font-size:10px!important;letter-spacing:.14em!important;color:var(--rc-muted)!important}
-#event-countdown .rc-cd-d{grid-column:1!important;grid-row:2!important;align-self:start!important;margin-top:12px!important;font-size:10px!important;line-height:1.6!important;color:var(--rc-dim)!important}
+#event-countdown .rc-cd-d{grid-column:1!important;grid-row:2!important;align-self:start!important;margin-top:12px!important;font-size:10px!important;color:var(--rc-dim)!important}
 #event-countdown #cd-digits{
   grid-column:2!important;grid-row:1/3!important;align-self:center!important;margin:0!important;
   font-family:var(--f-m)!important;font-size:clamp(48px,6.4vw,112px)!important;font-weight:700!important;line-height:.85!important;
@@ -10836,9 +10738,9 @@ main>.band{grid-column:1/-1!important;grid-row:5!important}
 }
 #championship .margin-card .mc-t{margin-top:10px!important}
 #championship .margin-card .mc-n{
-  margin-top:12px!important;font-size:132px!important;line-height:.8!important;
+  margin-top:12px!important;font-size:132px!important;
 }
-#championship .margin-card .mc-sub{max-width:220px!important;margin-top:20px!important;font-size:14px!important;line-height:1.55!important}
+#championship .margin-card .mc-sub{max-width:220px!important;margin-top:20px!important}
 
 /* CHALLENGES / compact official index in the current-event column. */
 .ch-card{padding:0!important;background:transparent!important;border:0!important}
@@ -11576,7 +11478,7 @@ main>.band{order:6!important}
   display:block!important;margin:20px 0 16px!important;font-family:var(--f-d)!important;font-size:clamp(32px,3.6vw,56px)!important;font-weight:900!important;
   line-height:.94!important;letter-spacing:-.045em!important;color:var(--rc-text)!important;-webkit-text-fill-color:var(--rc-text)!important;text-wrap:balance!important;
 }
-#challenges .dr-empty--duel>p{max-width:46ch!important;margin:0!important;font-family:var(--font-body)!important;font-size:15px!important;font-weight:400!important;line-height:1.65!important;letter-spacing:normal!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
+#challenges .dr-empty--duel>p{max-width:46ch!important;margin:0!important;font-family:var(--font-body)!important;font-size:15px!important;font-weight:400!important;letter-spacing:normal!important;color:var(--rc-muted)!important;-webkit-text-fill-color:var(--rc-muted)!important}
 #challenges .dr-empty-note{margin-top:28px!important;font-size:10px!important;line-height:1.6!important;letter-spacing:.11em!important;color:var(--rc-dim)!important;-webkit-text-fill-color:var(--rc-dim)!important}
 #challenges .dr-empty--archive{min-height:360px!important}
 #challenges .dr-empty--archive>b{font-size:clamp(28px,2.6vw,40px)!important}
@@ -11715,10 +11617,8 @@ main>.band{order:6!important}
   color:var(--rc-night-0)!important;-webkit-text-fill-color:var(--rc-night-0)!important;
 }
 #championship .ch-contender--leader .ch-avatar .pav{border-color:color-mix(in oklch,var(--rc-night-0) 48%,transparent)!important}
-#championship .ch-contender--leader .ch-name{font-size:44px!important}
 #championship .ch-contender--leader .ch-name:hover{text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:6px!important}
 #championship .ch-contender--leader .ch-name:focus-visible{outline-color:var(--rc-night-0)!important}
-#championship .ch-contender--leader .ch-points b{font-size:64px!important}
 #championship .ch-pending{
   min-height:152px!important;display:grid!important;grid-template-columns:64px minmax(0,1fr)!important;align-items:center!important;gap:24px!important;
   padding:28px 0!important;border-bottom:1px solid var(--rc-border)!important;
@@ -11873,7 +11773,7 @@ main>.band{order:6!important}
 #archive .arc-row .t,#archive .arc-row .pt{font-family:var(--f-m)!important;font-size:16px!important;font-weight:700!important;line-height:1.3!important;text-align:right!important;color:var(--rc-text)!important;font-variant-numeric:tabular-nums!important;}
 #archive .arc-row .pt{font-size:13px!important;color:var(--rc-muted)!important;}
 #archive .arc-distinctions{min-width:0!important;display:flex!important;align-items:center!important;align-content:center!important;flex-wrap:wrap!important;gap:6px!important;}
-#archive .arc-row-badge{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:4px 6px!important;border:1px solid var(--rc-border)!important;font-family:var(--f-m)!important;font-size:10px!important;letter-spacing:.05em!important;color:var(--rc-muted)!important;text-transform:uppercase!important;}
+#archive .arc-row-badge{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:4px 6px!important;border:1px solid var(--rc-border)!important;font-family:var(--f-m)!important;color:var(--rc-muted)!important;text-transform:uppercase!important;}
 #archive .arc-row-badge em{font-style:normal!important;color:var(--rc-live)!important;white-space:nowrap!important;}
 #archive .arc-row-badge.is-official{border-color:color-mix(in oklch,var(--rc-podium) 36%,transparent)!important;color:var(--rc-podium)!important;}
 #archive .arc-row-badge.is-official em{color:var(--rc-podium)!important;}
@@ -11981,7 +11881,7 @@ main>.band{order:6!important}
 #hall-of-fame .hof-winner-speed-main{display:flex!important;align-items:center!important;gap:16px!important;margin-top:12px!important;}
 #hall-of-fame .hof-winner-speed-value{margin-left:auto!important;font-family:var(--f-m)!important;font-size:44px!important;font-weight:700!important;line-height:.9!important;letter-spacing:-.05em!important;color:var(--rc-ink)!important;font-variant-numeric:tabular-nums!important;}
 #hall-of-fame .hof-winner-speed-value small{font-size:20px!important;}
-#hall-of-fame .hof-speed-name{font-size:18px!important;letter-spacing:-.02em!important;color:var(--rc-ink)!important;}
+#hall-of-fame .hof-speed-name{color:var(--rc-ink)!important;}
 #hall-of-fame .hof-speed-track{color:var(--rc-ink-muted)!important;}
 #hall-of-fame .hof-speed{min-width:0!important;display:flex!important;flex-direction:column!important;padding:40px 0 36px 48px!important;border-left:1px solid var(--rc-border-strong)!important;}
 #hall-of-fame .hof-speed-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;font-size:11px!important;line-height:1.5!important;letter-spacing:.12em!important;color:var(--rc-live)!important;}
@@ -12004,7 +11904,7 @@ main>.band{order:6!important}
 #hall-of-fame .hof-ledger-title{display:block!important;margin-top:10px!important;font-family:var(--f-d)!important;font-size:20px!important;font-weight:800!important;line-height:1.05!important;letter-spacing:-.025em!important;color:var(--rc-text)!important;text-transform:uppercase!important;}
 #hall-of-fame .hof-holders{min-width:0!important;display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:16px 32px!important;}
 #hall-of-fame .hof-holder{min-width:0!important;display:flex!important;align-items:center!important;gap:14px!important;}
-#hall-of-fame .hof-holder>.pav{flex:0 0 48px!important;width:48px!important;height:48px!important;border:1px solid var(--rc-border-strong)!important;color:var(--rc-muted)!important;font-size:11px!important;}
+#hall-of-fame .hof-holder>.pav{flex:0 0 48px!important;width:48px!important;height:48px!important;border:1px solid var(--rc-border-strong)!important;color:var(--rc-muted)!important;}
 #hall-of-fame .hof-holder-name{font-family:var(--f-d)!important;font-size:20px!important;font-weight:800!important;line-height:1.05!important;letter-spacing:-.025em!important;color:var(--rc-text)!important;text-transform:uppercase!important;overflow-wrap:anywhere!important;}
 #hall-of-fame .hof-holder-value{font-size:11px!important;line-height:1.4!important;color:var(--rc-live)!important;white-space:nowrap!important;}
 #hall-of-fame .hof-winner-names small,#hall-of-fame .hof-speed-name small{font-size:.3em!important;letter-spacing:0!important;}
@@ -12209,14 +12109,14 @@ main>.band{order:6!important}
 #hero #fastlap::before{width:40px!important;height:2px!important;margin-bottom:12px!important}
 #hero .fl-kick{font-size:11px!important}
 #hero .fl-name{margin-top:12px!important;font-size:clamp(23px,2.1vw,34px)!important}
-#hero .fl-time{margin-top:4px!important;font-size:clamp(72px,7.4vw,124px)!important;line-height:.9!important;letter-spacing:-.085em!important}
+#hero .fl-time{margin-top:4px!important;font-size:clamp(72px,7.4vw,124px)!important;line-height:.9!important}
 #hero .fl-time small{margin-top:8px!important;font-size:15px!important}
 #hero .fl-meta{margin-top:14px!important;padding-top:12px!important;font-size:10px!important}
 #hero #hero-radio{
   bottom:108px!important;width:30%!important;max-width:430px!important;max-height:122px!important;
   padding:12px 0 0!important;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
 }
-#hero #hero-radio .rd-text{font-size:12px!important;line-height:1.5!important}
+#hero #hero-radio .rd-text{font-size:12px!important}
 #hero .hero-bar{height:72px!important}
 #hero .hero-bar>span{gap:6px!important;font-size:10px!important}
 #hero .hero-bar b{font-size:11px!important}
@@ -12622,9 +12522,6 @@ main>.band{order:6!important}
     border-top:1px solid var(--rc-border-strong)!important;
   }
   #timing .intel-grid{max-width:none!important}
-}
-
-@media(min-width:1181px){
   #timing #live-card{grid-row:2!important}
   #timing .podium-card{grid-row:3!important}
   #timing .intel-card{grid-row:3!important}
@@ -12807,7 +12704,7 @@ main>.band{order:6!important}
 #hero .hero-bar>span:nth-child(5),#hero .hero-bar>span:nth-child(6){display:none!important}
 /* RD radio: floating, όχι boxed */
 #hero #hero-radio{border:0!important;border-top:1px solid var(--rc-border)!important;padding:18px 0 0!important;max-width:520px!important}
-#hero #hero-radio .rd-text{font-size:15px!important;line-height:1.6!important;color:var(--rc-muted)!important}
+#hero #hero-radio .rd-text{font-size:15px!important;color:var(--rc-muted)!important}
 
 /* ---------- §2 TRACK REVEAL ---------- */
 #track-reveal .reveal-card{border:0!important;background:transparent!important}
@@ -13065,9 +12962,8 @@ footer .foot-links{gap:28px!important}
 #hall-of-fame #hof-ledger{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;column-gap:0!important;align-items:stretch!important}
 
 /* ---------- v10 HERO: τίτλος τεράστιος + widget χωρίς scroll ---------- */
-#hero h1.hero-title,#hero .hero-title{font-size:clamp(48px,9vw,140px)!important;line-height:.9!important}
-/* v10b: ακόμα μεγαλύτερος τίτλος */
-#hero h1.hero-title,#hero .hero-title{font-size:clamp(60px,15vw,230px)!important}
+#hero h1.hero-title,#hero .hero-title{font-size:clamp(48px,9vw,140px)!important;
+/* v10b: ακόμα μεγαλύτερος τίτλος */font-size:clamp(60px,15vw,230px)!important}
 /* v10c: αφαίρεση του max-width που έκοβε τον τίτλο */
 #hero .hero-main,#hero .hero-center{max-width:none!important}
 /* v10d: πλήρες πλάτος + μεγαλύτερος τίτλος χωρίς overlap */
@@ -13183,14 +13079,12 @@ footer .foot-links{gap:28px!important}
   #championship .sg-slot .sg{width:300px;height:300px}
   #challenges .sg-slot .sg{width:160px;height:160px}
   #timing .sg-slot .sg{width:90px;height:90px}
-}
 
 /* ============================================================
    v15 — 5 διορθώσεις (2026-12-01)
    ============================================================ */
 
 /* 1. Mobile: κρύψε τα supergraphics */
-@media(max-width:820px){
   .sg-slot{display:none!important}
 }
 
@@ -13437,9 +13331,7 @@ footer{border-top:0!important}
  #hero:has(#hero-radio[style*="display: none"]) #fastlap,#hero:has(#hero-radio[style*="display: none"]) .hero-bottom.hero-no-radio #fastlap{grid-row:2!important}
  #hero:has(#hero-radio[style*="display: none"]) .hero-bar{grid-row:3!important}
  #hero:has(#hero-radio[style*="display: none"]){grid-template-rows:auto auto auto!important;}
-}
 /* Keep an actual official Hero announcement visible on mobile, in normal grid flow. */
-@media (max-width:820px) {
   #hero #hero-radio:not([style*="display: none"]) {display:block!important;}
 }
 
@@ -13509,7 +13401,7 @@ main>#event-countdown{margin-top:0!important}
 /* v10.7 — brand in normal flow; aligned rivalry columns; remove reveal hairline. */
 #hero .hero-main::before{content:none!important;display:none!important}
 #hero .drh-hero-brand{display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;gap:8px 20px!important;margin:0 0 24px!important;padding:0!important;position:static!important;font:700 12px/1.5 var(--f-m)!important;letter-spacing:.1em!important;text-align:left!important}
-#hero .drh-hero-brand .drh-broadcast-mark{font-size:clamp(12px,1.15vw,16px)!important;opacity:1!important;position:static!important;transform:none!important;color:var(--rc-live)!important}
+#hero .drh-hero-brand .drh-broadcast-mark{font-size:clamp(14px,1.5vw,20px)!important;opacity:1!important;position:static!important;transform:none!important;color:var(--rc-live)!important}
 #hero .drh-hero-brand .drh-broadcast-freq{display:inline!important;font-size:11px!important;position:static!important;transform:none!important;color:var(--rc-muted)!important;opacity:1!important}
 #hero .hero-center{transform:none!important;text-align:left!important;padding:0!important}
 #hero .hero-main{transform:none!important;text-align:left!important}
@@ -13539,10 +13431,10 @@ main>#event-countdown{margin-top:0!important}
 /* v11.1 — role-based typography (§6.2) and compact Hero RD.
    Preserve display statements and numeric focal points; normalize equivalent labels. */
 :root {
-  --drh-type-label: 11px;
-  --drh-type-small: 12px;
-  --drh-type-note: 16px;
-  --drh-type-subhead: 20px;
+
+
+
+
 }
 #hero #fastlap::before, #hero .hero-bottom .fastlap::before {
   position:static!important; inset:auto!important; margin:0 0 12px!important;
@@ -13567,3 +13459,419 @@ main>#event-countdown{margin-top:0!important}
 #track-reveal .drh-radio-item .drh-radio-text,#timing .drh-radio-item .drh-radio-text,#challenges .drh-radio-item .drh-radio-text {font-size:var(--drh-type-note)!important;line-height:25px!important;}
 #challenges .ch-paddock .card-head h3,#challenges .card-head h3,#championship .tf-h {font-size:var(--drh-type-subhead)!important;line-height:24px!important;}
 #challenges .ch-card .ch-top .kick,#challenges .ch-paddock .card-head .tag,#challenges .ch-paddock .drh-rivalry-panel .card-head .tag,#challenges .drh-official-active .card-head .tag,#challenges .drh-official-resolved .card-head .tag {font-size:var(--drh-type-label)!important;line-height:16px!important;}
+
+/* v11.4 — canonical typography: Design Method v1.2 §§6.1–6.5 */
+:root {
+  --fs-micro: 10px; --lh-micro: 14px;
+  --fs-label: 11px; --lh-label: 16px;
+  --fs-small: 12px; --lh-small: 18px;
+  --fs-body: 14px; --lh-body: 22px;
+  --fs-body-lg: 16px; --lh-body-lg: 25px;
+  --fs-h3: 20px; --lh-h3: 24px;
+  --fs-h2: clamp(28px, 4vw, 48px); --lh-h2: 1;
+  --fs-stat: clamp(32px, 6vw, 72px); --lh-stat: 0.95;
+  --fs-hero: clamp(48px, 10vw, 144px); --lh-hero: 0.88;
+  --drh-type-label: var(--fs-label); --drh-type-small: var(--fs-small); --drh-type-note: var(--fs-body-lg); --drh-type-subhead: var(--fs-h3);
+  --tracking-label:.12em; --tracking-section:-.02em; --tracking-display:-.045em;
+}
+@media(max-width:480px){:root{--fs-body:13px;--lh-body:20px;}}
+:root body .top-nav .hud-tele span,
+:root body .top-nav .hud-tele b,
+:root body .top-nav .nav-links a,
+:root body #drh-feed-badge,
+:root body #mobile-nav-toggle,
+:root body #hero .drh-hero-brand .drh-broadcast-mark,
+:root body #hero .drh-hero-brand .drh-broadcast-freq,
+:root body #hero .fl-kick,
+:root body #hero .fl-meta,
+:root body #hero .hero-bar>span,
+:root body #hero #hero-radio .rd-top,
+:root body #hero #hero-radio .rd-tag,
+:root body #hero #hero-radio .rd-date,
+:root body #hero #hero-radio .rd-track,
+:root body .kick,
+:root body .pc-kick,
+:root body .rc-kick,
+:root body .ec-kick,
+:root body .ph-kick,
+:root body .ph-meta,
+:root body .eml-kick,
+:root body .mc-kick,
+:root body .band-kick,
+:root body .cb-label,
+:root body .tag,
+:root body .it-k,
+:root body .rc-cd-l,
+:root body .rc-registry-state,
+:root body .rc-pre,
+:root body .drh-radio-head,
+:root body .drh-radio-head time,
+:root body .drh-intel-tag,
+:root body #timing #lb-head>span,
+:root body #timing #live-class-tag,
+:root body #timing #live-updated,
+:root body #timing .drh-timing-context,
+:root body #challenges .ch-paddock .riv-card .riv-tag,
+:root body #challenges .ch-paddock .riv-card .riv-opened-tag,
+:root body .ch-meta,
+:root body .spot-k,
+:root body .dr-empty-kicker,
+:root body .tf-meta,
+:root body #championship .ch-two-way .ch-points span,
+:root body #championship .ch-two-way .ch-gap-lab,
+:root body #championship .ch-points span,
+:root body #championship .ch-gap-lab,
+:root body #ch-round-state,
+:root body .arc-season,
+:root body .arc-lab,
+:root body .arc-round,
+:root body .arc-date,
+:root body .arc-results-count,
+:root body .arc-table-head,
+:root body #archive .arc-row-badge,
+:root body .hof-season,
+:root body .hof-honors-head,
+:root body .hof-ledger-scope,
+:root body .hof-winner-top,
+:root body .hof-winner-foot,
+:root body .hof-speed-top,
+:root body .hof-ledger-value span,
+:root body .hof-winner-score span,
+:root body .hof-speed-track,
+:root body #drawer .dr-h,
+:root body #drawer .dr-sub,
+:root body #drawer .rd-head,
+:root body #drawer .dr-quad,
+:root body #drawer .drwa-head,
+:root body #onboard-modal .ob-k,
+:root body .progress-note { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;text-transform:uppercase!important; }
+:root body #hero #onboard-open.hero-cta,
+:root body #track-reveal #rc-btn,
+:root body #timing #lt-tabs .lt-tab,
+:root body #timing #lb-more,
+:root body #archive .arc-more,
+:root body #archive .arc-week,
+:root body #drawer .dr-share,
+:root body #onboard-modal .ob-foot a,
+:root body .band-cta,
+:root body .foot-links a,
+:root body #back-top,
+:root body #retry-btn,
+:root body .show-more,
+:root body .pills button { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;text-transform:uppercase!important; }
+:root body #hero .hero-bar b,
+:root body #hero #fl-track,
+:root body #event-countdown #cd-date,
+:root body #timing .lb-row .qd,
+:root body #timing .lb-row .season-sub,
+:root body #timing .lb-row .lb-no-award,
+:root body #hof-period,
+:root body #hof-export,
+:root body .progress-legend>span,
+:root body .dr-spark-meta,
+:root body .hof-holder-value { font-family:var(--f-m)!important;font-size:var(--fs-small)!important;line-height:var(--lh-small)!important;font-weight:400!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #hof-source,
+:root body .dr-empty-note,
+:root body footer .foot-l .t,
+:root body .drh-broadcast-hud__top,
+:root body #toast-ic,
+:root body #toast-tx { font-family:var(--f-m)!important;font-size:var(--fs-micro)!important;line-height:var(--lh-micro)!important;font-weight:400!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #timing #lb-body .lb-row .lb-award.lb-award--title,
+:root body #timing .lb-row .lb-award,
+:root body #lb-progression .progress-chart svg text { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;text-transform:uppercase!important;text-transform:none!important; }
+:root body #timing #lb-body .lb-row > :is(.rk,.gap,.percent,.val),
+:root body #archive .arc-row .r,
+:root body #archive .arc-row .t,
+:root body #archive .arc-row .pt,
+:root body #drawer .dl-from,
+:root body #drawer .dl-to,
+:root body #drawer .dl-pct,
+:root body #drawer .form-chip,
+:root body #drawer .dr-week .mono,
+:root body #rc-registry-track,
+:root body #rc-registry-class,
+:root body #rc-registry-field,
+:root body #rc-registry-status { font-family:var(--f-m)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #timing #lb-body .lb-row .nm,
+:root body #archive .arc-row .arc-pilot-name,
+:root body #challenges .ch-paddock .riv-card .nm,
+:root body #drawer .drwa-title,
+:root body #drawer .dl-head { font-family:var(--f-b)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:700!important;letter-spacing:normal!important; }
+:root body #drawer .dr-target-detail,
+:root body #drawer .dr-badge,
+:root body #drawer .drwa-sub,
+:root body #drawer .drwa-count,
+:root body #drawer .dr-stat .s,
+:root body #drawer .rr-sub,
+:root body #onboard-modal .ob-step,
+:root body .band-sub,
+:root body .dr-empty,
+:root body .dr-empty p,
+:root body .arc-empty p,
+:root body .hof-empty p { font-family:var(--f-b)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:400!important;letter-spacing:normal!important; }
+:root body #drawer .dr-stat .k,
+:root body #drawer .drwa-meta,
+:root body #drawer .dr-target-extra,
+:root body #drawer .dl-sub { font-family:var(--f-b)!important;font-size:var(--fs-small)!important;line-height:var(--lh-small)!important;font-weight:400!important;letter-spacing:normal!important; }
+:root body #hero .hero-sub,
+:root body #hero #hero-radio .rd-text,
+:root body #track-reveal .rc-copy,
+:root body #timing .section-head p,
+:root body #challenges .section-head p,
+:root body #championship .tf-opener p,
+:root body #archive .arc-opener p,
+:root body #hall-of-fame .hof-opener p,
+:root body .drh-radio-item .drh-radio-text,
+:root body #track-reveal .drh-radio-item .drh-radio-text,
+:root body #timing .drh-radio-item .drh-radio-text,
+:root body #challenges .drh-radio-item .drh-radio-text,
+:root body #drawer .rd-note,
+:root body .spot-s,
+:root body .ch-paddock-head p { font-family:var(--f-b)!important;font-size:var(--fs-body-lg)!important;line-height:var(--lh-body-lg)!important;font-weight:400!important;letter-spacing:normal!important; }
+:root body #timing .pc-h,
+:root body #challenges .card-head h3,
+:root body #challenges .ch-paddock .card-head h3,
+:root body #championship .tf-h,
+:root body #championship .ch-contender .ch-name,
+:root body #championship .ch-two-way .ch-name,
+:root body #championship .ch-contender--leader .ch-name,
+:root body #hall-of-fame .hof-ledger-title,
+:root body #hall-of-fame .hof-holder-name,
+:root body .progress-chart h4,
+:root body .ec-name,
+:root body #onboard-modal .ob-t,
+:root body #drawer .dr-name,
+:root body #challenges .dr-empty--duel>b,
+:root body #challenges .dr-empty--archive>b { font-family:var(--f-d)!important;font-size:var(--fs-h3)!important;line-height:var(--lh-h3)!important;font-weight:800!important;letter-spacing:normal!important; }
+:root body #timing .section-head h2,
+:root body #challenges .section-head h2,
+:root body #championship .tf-display,
+:root body #archive .arc-opener h2,
+:root body #hall-of-fame .hof-opener h2,
+:root body #track-reveal .rc-title,
+:root body #archive .arc-track,
+:root body .ph-title,
+:root body .eml-title,
+:root body #hero .fl-name,
+:root body #challenges .spot-v,
+:root body #hall-of-fame .hof-winner-names,
+:root body #hall-of-fame .hof-speed-name,
+:root body #archive .aw-main .aw-name { font-family:var(--f-d)!important;font-size:var(--fs-h2)!important;line-height:var(--lh-h2)!important;font-weight:900!important;letter-spacing:var(--tracking-section)!important;overflow-wrap:normal!important;text-wrap:balance; }
+:root body #hero h1.hero-title,
+:root body #hero .hero-title,
+:root body .band-title { font-family:var(--f-d)!important;font-size:var(--fs-hero)!important;line-height:var(--lh-hero)!important;font-weight:900!important;letter-spacing:var(--tracking-display)!important;text-transform:uppercase!important; }
+:root body #hero .fl-time,
+:root body #event-countdown #cd-digits,
+:root body #archive .arc-index b,
+:root body #hall-of-fame .hof-winner-score b,
+:root body #hall-of-fame .hof-speed-value,
+:root body #hall-of-fame .hof-winner-speed-value,
+:root body #hof-honor-count,
+:root body #drawer .dr-target-value,
+:root body #championship .ch-two-way .ch-gap-num,
+:root body #championship .ch-gap-num { font-family:var(--f-m)!important;font-size:var(--fs-stat)!important;line-height:var(--lh-stat)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #championship .ch-two-way .ch-points b,
+:root body #championship .ch-points b,
+:root body #championship .ch-contender--leader .ch-points b,
+:root body #championship .itile b,
+:root body #timing .intel-grid .itile b,
+:root body #challenges .ch-paddock .riv-card .riv-gap,
+:root body #archive .arc-stats b,
+:root body #hall-of-fame .hof-ledger-value b,
+:root body #drawer .dr-stat .v { font-family:var(--f-m)!important;font-size:var(--fs-h3)!important;line-height:var(--lh-h3)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #drawer .dr-week .wk,
+:root body #drawer .dr-title,
+:root body #drawer .dr-chips,
+:root body .riv-vs,
+:root body .rc-video-caption,
+:root body .rc-media-label { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;text-transform:uppercase!important; }
+:root body #timing .lb-row .pav,
+:root body #archive .arc-row .pav,
+:root body #championship .ch-avatar .pav,
+:root body #championship .ch-two-way .ch-avatar .pav,
+:root body #championship .ch-three-way .ch-avatar .pav { font-family:var(--f-m)!important;font-size:var(--fs-small)!important;line-height:var(--lh-small)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+:root body #challenges .ch-paddock .riv-card .pav,
+:root body #hall-of-fame .hof-holder>.pav,
+:root body #hall-of-fame .hof-winner-identity>.pav,
+:root body #drawer .dr-avatar,
+:root body #drawer .dr-close,
+:root body #onboard-modal .dr-close { font-family:var(--f-m)!important;font-size:var(--fs-h3)!important;line-height:var(--lh-h3)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #timing #lt-tabs .lt-tab {padding-inline:12px 24px!important;min-width:max-content!important;}
+:root body #timing #lt-tabs {flex-wrap:wrap!important;}
+:root body #archive .arc-row .arc-row-badge,:root body #hall-of-fame .hof-holder-name,:root body #hall-of-fame .hof-ledger-title {overflow-wrap:anywhere!important;white-space:normal!important;min-width:0!important;}
+:root body #hero .drh-hero-brand {gap:4px 16px!important;}
+:root body #timing .section-head h2,:root body #challenges .section-head h2 {max-width:100%!important;overflow-wrap:anywhere!important;}
+:root body #event-countdown #cd-digits {white-space:normal!important;overflow-wrap:normal!important;}
+
+:root body #track-reveal .rc-registry-strip small,
+:root body #track-reveal .rc-accessible-title,
+:root body #championship .tf-meta,
+:root body #archive .arc-season,
+:root body #archive .arc-lab,
+:root body #archive .arc-round,
+:root body #archive .arc-date,
+:root body #archive .arc-results-count,
+:root body #archive .arc-recs-wrap,
+:root body #archive .arc-index>div>span,
+:root body #archive .arc-selected-meta span,
+:root body #hall-of-fame .hof-season,
+:root body #hall-of-fame .hof-ledger-scope,
+:root body #hall-of-fame .hof-ledger-value span,
+:root body #hall-of-fame .hof-registry span,
+:root body #hall-of-fame .hof-winner-score span,
+:root body #challenges .dr-empty--duel .dr-empty-kicker,
+:root body #challenges .ch-top .kick,
+:root body #challenges .ch-paddock .card-head .tag,
+:root body #challenges .drh-official-active .card-head .tag,
+:root body #challenges .drh-official-resolved .card-head .tag,
+:root body #drawer .dr-next-target .rd-head,
+:root body #onboard-modal .ob-n,
+:root body .drh-radio-item .drh-radio-head,
+:root body .drh-radio-intel-inline .drh-radio-head,
+:root body #timing .progress-chart h4 { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;text-transform:uppercase!important; }
+
+:root body #challenges .dr-empty--duel>p,
+:root body #challenges .dr-empty--archive>p,
+:root body #onboard-modal .ob-step>span:not(.ob-n),
+:root body #drawer .dr-week,
+:root body #drawer .dr-duel { font-family:var(--f-b)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:400!important;letter-spacing:normal!important; }
+
+:root body #challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-s,
+:root body #challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child .spot-s,
+:root body #challenges .ch-paddock .drh-breakthrough-panel .spot-item:nth-child(n+2) .spot-s { font-family:var(--f-b)!important;font-size:var(--fs-body-lg)!important;line-height:var(--lh-body-lg)!important;font-weight:400!important;letter-spacing:normal!important; }
+
+:root body #challenges .ch-card .ch-top h2,
+:root body #challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child .spot-v { font-family:var(--f-d)!important;font-size:var(--fs-h2)!important;line-height:var(--lh-h2)!important;font-weight:900!important;letter-spacing:var(--tracking-section)!important;overflow-wrap:anywhere!important; }
+
+:root body #event-countdown .ec-name,
+:root body #challenges .ch-paddock .drh-breakthrough-panel .spot-item:nth-child(n+2) .spot-v { font-family:var(--f-d)!important;font-size:var(--fs-h3)!important;line-height:var(--lh-h3)!important;font-weight:800!important;letter-spacing:normal!important; }
+
+:root body #hall-of-fame .hof-registry>div:first-child b { font-family:var(--f-m)!important;font-size:var(--fs-stat)!important;line-height:var(--lh-stat)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #hall-of-fame .hof-registry b:not(#hof-honor-count),
+:root body #archive .arc-row-badge em { font-family:var(--f-m)!important;font-size:var(--fs-small)!important;line-height:var(--lh-small)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #challenges .ch-card .ch-top h2>span,:root body #timing .section-head h2>span,:root body #hero h1.hero-title>span.cy{font:inherit!important;letter-spacing:inherit!important;}
+
+:root body #event-countdown .rc-cd-l,
+:root body #track-reveal .rc-registry-state,
+:root body #track-reveal .rc-registry-state span,
+:root body #track-reveal .rc-registry-state b,
+:root body #track-reveal .rc-pre,
+:root body #track-reveal .kick .sec-no,
+:root body #track-reveal .section-head .kick .sec-no,
+:root body #timing .lc-foot,
+:root body #championship .ch-registry,
+:root body #archive .arc-event-meta,
+:root body #archive #arc-round,
+:root body #archive #arc-date,
+:root body #archive #arc-recs-wrap,
+:root body #archive .arc-class-h,
+:root body #archive #arc-results-count,
+:root body .drh-radio-item:not(.drh-radio-waiting) .drh-radio-head>span:first-child,
+:root body #challenges .ch-paddock .drh-radio-item:not(.drh-radio-waiting) .drh-radio-head>span:first-child,
+:root body #challenges .ch-paddock .riv-card .riv-vs,
+:root body #drawer .quest-top .mono { font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #challenges .dr-empty--duel .dr-empty-note { font-family:var(--f-m)!important;font-size:var(--fs-micro)!important;line-height:var(--lh-micro)!important;font-weight:400!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #challenges .ch-paddock-head p { font-family:var(--f-b)!important;font-size:var(--fs-body-lg)!important;line-height:var(--lh-body-lg)!important;font-weight:400!important;letter-spacing:normal!important; }
+
+:root body #drawer .quest-top b { font-family:var(--f-b)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:600!important;letter-spacing:normal!important; }
+
+:root body #drawer .dl-flow span:not([class]),
+:root body #drawer .dl-values span:not([class]) { font-family:var(--f-m)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important; }
+
+:root body #archive .arc-stats>span {font-family:var(--f-m)!important;font-size:var(--fs-label)!important;line-height:var(--lh-label)!important;font-weight:700!important;letter-spacing:var(--tracking-label)!important;font-variant-numeric:tabular-nums!important;}
+
+:root body #drawer .dl-row>span:not([class]),
+:root body #drawer .rr-head>.mono {font-family:var(--f-m)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:700!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important;}
+
+/* Retain the five-track Title Fight order; names occupy the full contender width on narrow screens. */
+@media(max-width:600px){
+ :root body #championship .ch-two-way .ch-contender{grid-template-rows:auto minmax(44px,auto)!important;align-self:start!important;}
+ :root body #championship .ch-two-way .ch-contender .ch-identity{grid-column:1/-1!important;grid-row:2!important;min-width:0!important;}
+ :root body #championship .ch-two-way .ch-contender .ch-points{grid-row:1!important;}
+ :root body #championship .ch-two-way .ch-contender .ch-name{overflow-wrap:anywhere!important;word-break:normal!important;}
+}
+
+:root body #drawer .rr-head>span:not(.mono) {font-family:var(--f-b)!important;font-size:var(--fs-body)!important;line-height:var(--lh-body)!important;font-weight:600!important;letter-spacing:normal!important;}
+
+/* v11.5 — restore the established v11.3 display-opener sizes only.
+   These scoped aliases retain the exact approved responsive size formulas;
+   the canonical §6.2 scale remains unchanged for all other typography.
+   Display family, weight, tracking and leading use the existing Method tokens. */
+#track-reveal { --fs-opener-display:clamp(48px,5.6vw,88px); }
+#timing { --fs-opener-display:clamp(56px,6.2vw,96px); }
+#challenges { --fs-opener-display:clamp(52px,6.2vw,96px); }
+#championship,#archive { --fs-opener-display:clamp(64px,7.8vw,120px); }
+#hall-of-fame { --fs-opener-display:clamp(64px,8vw,124px); }
+@media(max-width:1180px){
+  #challenges { --fs-opener-display:clamp(48px,7vw,80px); }
+}
+@media(max-width:640px){
+  #challenges { --fs-opener-display:clamp(44px,13vw,68px); }
+  #championship { --fs-opener-display:clamp(40px,11vw,64px); }
+  #archive { --fs-opener-display:clamp(44px,12vw,68px); }
+  #hall-of-fame { --fs-opener-display:clamp(48px,13vw,72px); }
+}
+:root body #track-reveal .rc-title,
+:root body #challenges .ch-card .ch-top h2,
+:root body #championship .tf-display,
+:root body #archive .arc-opener h2,
+:root body #hall-of-fame .hof-opener h2 {
+  font-size:var(--fs-opener-display)!important;
+  line-height:var(--lh-hero)!important;
+  letter-spacing:var(--tracking-display)!important;
+  min-width:0!important;
+  max-width:100%!important;
+  overflow-wrap:anywhere!important;
+}
+/* Timing was a large display statement only on wide desktop in v11.3.
+   Do not shrink the smaller-screen heading introduced by v11.4. */
+@media(min-width:1181px){
+  :root body #timing>.section-head h2 {
+    font-size:var(--fs-opener-display)!important;
+    line-height:var(--lh-hero)!important;
+    letter-spacing:var(--tracking-display)!important;
+    min-width:0!important;
+    max-width:100%!important;
+    overflow-wrap:anywhere!important;
+  }
+}
+/* v11.5 — open canvas: remove redundant decorative heading rules.
+   Keep section/band boundaries, data dividers, interactive outlines and RD accents. */
+:root body #track-reveal .rc-registry-head,
+:root body #timing>.section-head,
+:root body #challenges .ch-card .ch-top,
+:root body #challenges .drh-official-pair .card-head,
+:root body #challenges .ch-paddock .card-head {
+  border-bottom:0!important;
+}
+:root body #challenges .ch-card .ch-top .kick::before {
+  content:none!important;
+  display:none!important;
+}
+/* Previously approved removals: prevent a more-specific legacy rule reviving them. */
+:root body #track-reveal .rc-info,
+:root body #track-reveal .rc-kick { border-top:0!important; }
+:root body #challenges #drh-inline-breakthrough,
+:root body #challenges #drh-inline-breakthrough .drh-radio-item { border:0!important; box-shadow:none!important; }
+:root body #challenges #drh-inline-breakthrough .drh-radio-item::before,
+:root body #challenges #drh-inline-breakthrough .drh-radio-item::after { content:none!important; display:none!important; }
+:root body #hall-of-fame .hof-registry>div:nth-child(n),
+:root body #hall-of-fame .hof-opener,
+:root body #hall-of-fame .hof-honors,
+:root body #hall-of-fame .hof-honors-head,
+:root body #hall-of-fame .hof-ledger-row:nth-child(n) { border-top:0!important; border-bottom:0!important; }
+/* Adjacent Archive index/browser borders were exactly 1px apart at <=1100px. */
+@media(max-width:1100px){
+  :root body #archive .arc-browser>.arc-index { border-bottom:0!important; }
+}
+
+/* v11.6 — restore the established YOUR MOVE CTA title size only. */
+.band { --fs-cta-display:clamp(52px,6vw,96px); }
+:root body .band-title { font-size:var(--fs-cta-display)!important; }
+@media(max-width:640px){ .band { --fs-cta-display:48px; } }
+@media(max-width:390px){ .band { --fs-cta-display:42px; } }
