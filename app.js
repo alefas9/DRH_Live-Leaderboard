@@ -997,15 +997,27 @@ function buildSidebar(raw, d) {
       ? `<div class="rd-note rd-note--full-row"><span class="rdn-tag">RACE DIRECTOR / ${esc(rdLabel(note, "RIVAL WATCH"))}</span>${esc(rdClean(note.text))}</div>`
       : "";
     if (hb.length) {
-      rivEl.innerHTML = hb.map(h => h.opened === true ? `<div class="riv-card is-opened">
-        <div class="riv-side">${avHtml(h.leader)}<span class="nm" data-pilot="${esc(h.leader)}">${esc(h.leader)}</span><span class="riv-tag">ΚΡΑΤΑΕΙ</span></div>
-        <div class="riv-mid"><span class="riv-vs">VS</span><span class="riv-gap">${h.verifiedGap != null ? fmtGap(h.verifiedGap) : "—"}</span><span class="riv-opened-tag">ΑΝΟΙΞΕ · ήταν ${fmtGap(h.wasGap)}</span></div>
-        <div class="riv-side">${avHtml(h.chaser)}<span class="nm" data-pilot="${esc(h.chaser)}">${esc(h.chaser)}</span><span class="riv-tag">ΚΥΝΗΓΑΕΙ</span></div>
-      </div>` : `<div class="riv-card">
-        <div class="riv-side">${avHtml(h.leader)}<span class="nm" data-pilot="${esc(h.leader)}">${esc(h.leader)}</span><span class="riv-tag">ΚΡΑΤΑΕΙ</span></div>
-        <div class="riv-mid"><span class="riv-vs">VS</span><span class="riv-gap">${fmtGap(h.verifiedGap)}</span>${h.days ? `<span class="riv-days">${h.days}Η ΗΜΕΡΑ</span>` : ""}</div>
-        <div class="riv-side">${avHtml(h.chaser)}<span class="nm" data-pilot="${esc(h.chaser)}">${esc(h.chaser)}</span><span class="riv-tag">ΚΥΝΗΓΑΕΙ</span></div>
-      </div>`).join("");
+      // Formula B: verified current leaderboard times, not official duel times.
+      const times = new Map();
+      for (const entry of d.currentLb || []) {
+        const key = String(entry.pilot || entry.callsign || "").trim().toLowerCase();
+        const value = lapNumber(entry.time);
+        if (!key || !Number.isFinite(value)) continue;
+        if (times.has(key) && Math.abs(times.get(key) - value) > 0.0005) times.set(key, NaN);
+        else if (!times.has(key)) times.set(key, value);
+      }
+      const time = (pilot, side) => `<div class="riv-b-time riv-b-time-${side}"><span class="riv-b-label">TIME</span><span class="riv-b-value">${fmtTime(times.get(String(pilot).trim().toLowerCase()))}</span></div>`;
+      const identity = (pilot, side, role) => `<div class="riv-side riv-b-${side}">${avHtml(pilot)}<button type="button" class="nm" data-pilot="${esc(pilot)}">${esc(pilot)}</button><span class="riv-tag">${role}</span></div>`;
+      rivEl.innerHTML = hb.map(h => {
+        const opened = h.opened === true;
+        const gap = h.verifiedGap != null ? fmtGap(h.verifiedGap) : "—";
+        return `<div class="riv-card drh-riv-b${opened ? " is-opened" : ""}${gap.length > 7 ? " riv-b-long-gap" : ""}">
+          ${time(h.leader, "a")}${identity(h.leader, "a", opened ? "ΑΡΧΙΚΑ ΜΠΡΟΣΤΑ" : "ΚΡΑΤΑΕΙ")}
+          <div class="riv-mid"><span class="riv-b-label">GAP</span><span class="riv-gap">${gap}</span></div>
+          ${identity(h.chaser, "b", opened ? "ΑΡΧΙΚΑ ΠΙΣΩ" : "ΚΥΝΗΓΑΕΙ")}${time(h.chaser, "b")}
+          ${opened || h.days ? `<div class="riv-b-meta">${opened ? `<span class="riv-opened-tag">ΑΝΟΙΞΕ · ήταν ${fmtGap(h.wasGap)}</span>` : `<span class="riv-days">${esc(h.days)}Η ΗΜΕΡΑ</span>`}</div>` : ""}
+        </div>`;
+      }).join("");
       hydrateAvatars(rivEl);
     } else {
       rivEl.innerHTML = `<div class="dr-empty" style="padding:20px 6px">Καμία ενεργή μάχη αυτή την εβδομάδα.</div>`;
@@ -1068,30 +1080,39 @@ function buildDuels(raw, d) {
   if (active.length) {
     html += `<div class="duel-sep">⚡ ΕΝΕΡΓΑ</div>`;
     html += actShow.map(p => {
-      const ta = Number.isFinite(lapNumber(p.best_time_a)) ? lapNumber(p.best_time_a) : null, tb = Number.isFinite(lapNumber(p.best_time_b)) ? lapNumber(p.best_time_b) : null;
-      const lead = duelWinner(p);
+      const ta = lapNumber(p.best_time_a), tb = lapNumber(p.best_time_b);
+      const hasA = Number.isFinite(ta), hasB = Number.isFinite(tb);
+      const gapMs = hasA && hasB ? Math.abs(Math.round(ta * 1000) - Math.round(tb * 1000)) : null;
+      const metric = gapMs === null ? "VS" : fmtGap(gapMs / 1000);
       let dl = "";
-      if (p.deadline) {
-        const hrs = (new Date(p.deadline) - Date.now()) / 36e5;
-        dl = hrs >= 0 && hrs < 24
-          ? ` · <span style="color:var(--red);font-weight:700">⏱ λήγει σε ${Math.max(1, Math.ceil(hrs))}h</span>`
-          : " · λήγει " + parseTs(p.deadline).toLocaleDateString("el-GR", { day: "numeric", month: "short" });
+      const deadline = p.deadline ? parseTs(p.deadline) : null;
+      if (deadline && Number.isFinite(deadline.getTime())) {
+        const hrs = (deadline.getTime() - Date.now()) / 36e5;
+        const label = hrs < 0 ? "Η ΠΡΟΘΕΣΜΙΑ ΠΕΡΑΣΕ" : hrs < 24
+          ? `ΛΗΓΕΙ ΣΕ ${Math.max(1, Math.ceil(hrs))}H`
+          : "ΛΗΓΕΙ " + deadline.toLocaleDateString("el-GR", { day: "numeric", month: "short" });
+        dl = `<time class="duel-b-deadline" datetime="${esc(deadline.toISOString())}">${esc(label)}</time>`;
       }
+      const identity = (pilot, side) => `<div class="duel-b-pilot duel-b-${side}">
+        ${avHtml(pilot)}
+        <button type="button" class="nm duel-b-name" data-pilot="${esc(pilot)}">${esc(pilot)}</button>
+      </div>`;
+      const time = (value, valid, side, pilot) => `<div class="duel-b-time duel-b-time-${side}" aria-label="Χρόνος ${esc(pilot)}">
+        <span class="duel-b-label">TIME</span>
+        <span class="duel-b-value">${valid ? fmtTime(value) : "—"}</span>
+        ${valid ? "" : '<span class="duel-b-missing">Δεν έχει ξαναπετάξει</span>'}
+      </div>`;
       return `
-      <div class="duel">
-        <div class="who">
-          ${avHtml(p.pilot_a)}
-          <div class="n${lead === p.pilot_a ? " w" : ""}"><span class="nm" data-pilot="${esc(p.pilot_a)}">${esc(p.pilot_a)}</span></div>
-          <div class="s">${ta != null ? fmtTime(ta) : "— δεν έχει ξαναπετάξει"}</div>
+      <div class="duel drh-duel-b${gapMs !== null ? " duel-b-has-gap" : ""}${metric.length > 7 ? " duel-b-long-gap" : ""}">
+        ${identity(p.pilot_a, "a")}
+        ${time(ta, hasA, "a", p.pilot_a)}
+        <div class="duel-b-focal">
+          <span class="duel-b-label">${gapMs === null ? "DUEL" : "GAP"}</span>
+          <span class="duel-b-metric">${esc(metric)}</span>
         </div>
-        <div class="mid"><div class="score"><b>${ta != null ? fmtTime(ta) : "—"}</b><span class="d">vs</span><b>${tb != null ? fmtTime(tb) : "—"}</b></div>
-          <div class="duel-track">${esc(p.track || "")}${dl}</div>
-        </div>
-        <div class="who">
-          ${avHtml(p.pilot_b)}
-          <div class="n${lead === p.pilot_b ? " w" : ""}"><span class="nm" data-pilot="${esc(p.pilot_b)}">${esc(p.pilot_b)}</span></div>
-          <div class="s">${tb != null ? fmtTime(tb) : "— δεν έχει ξαναπετάξει"}</div>
-        </div>
+        ${identity(p.pilot_b, "b")}
+        ${time(tb, hasB, "b", p.pilot_b)}
+        <div class="duel-b-meta">${p.track ? `<span>${esc(p.track)}</span>` : ""}${dl}</div>
       </div>`;
     }).join("");
   }

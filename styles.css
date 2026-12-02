@@ -13875,3 +13875,160 @@ main>#event-countdown{margin-top:0!important}
 :root body .band-title { font-size:var(--fs-cta-display)!important; }
 @media(max-width:640px){ .band { --fs-cta-display:48px; } }
 @media(max-width:390px){ .band { --fs-cta-display:42px; } }
+
+/* ACTIVE DUELS / approved Formula B. Scoped to active rows only.
+   §6 role tokens, §7.3.1 square avatars, §7.7 Open Canvas.
+   Container width (not viewport width) drives re-composition inside the existing grid. */
+#challenges #duels-active { container: drh-active-duels / inline-size; }
+:root body #challenges #duels-active .drh-duel-b {
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(96px,1fr) minmax(0,1.8fr) minmax(96px,1fr) minmax(0,1fr)!important;
+  grid-template-areas:"ta a focal b tb" "meta meta meta meta meta"!important;
+  align-items:center!important;gap:var(--s-3)!important;
+  min-width:0!important;min-height:0!important;padding:var(--s-7) 0!important;margin:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;clip-path:none!important;
+  transition:none!important;text-align:center!important;
+}
+:root body #challenges #duels-active .drh-duel-b::before,
+:root body #challenges #duels-active .drh-duel-b::after {content:none!important;display:none!important}
+#challenges #duels-active .duel-b-a {grid-area:a}
+#challenges #duels-active .duel-b-b {grid-area:b}
+#challenges #duels-active .duel-b-time-a {grid-area:ta}
+#challenges #duels-active .duel-b-time-b {grid-area:tb}
+#challenges #duels-active .duel-b-focal {grid-area:focal}
+#challenges #duels-active .duel-b-meta {grid-area:meta}
+#challenges #duels-active .duel-b-pilot,
+#challenges #duels-active .duel-b-time,
+#challenges #duels-active .duel-b-focal {min-width:0;display:grid;justify-items:center;align-content:center;gap:var(--s-2);text-align:center}
+/* The time values share the middle axis, including when one side has a no-flight note. */
+#challenges #duels-active .duel-b-pilot {align-self:start}
+#challenges #duels-active .duel-b-time,
+#challenges #duels-active .duel-b-focal {
+  align-self:stretch;align-content:stretch;grid-template-rows:minmax(0,1fr) auto minmax(0,1fr);
+}
+#challenges #duels-active .duel-b-label {align-self:end}
+#challenges #duels-active .duel-b-missing {align-self:start}
+:root body #challenges #duels-active .duel-b-pilot>.pav {
+  display:grid!important;place-items:center!important;width:96px!important;height:auto!important;max-width:100%!important;aspect-ratio:1!important;
+  margin:0!important;padding:0!important;border:0!important;border-radius:0!important;clip-path:none!important;box-shadow:none!important;
+  background:var(--surface-1)!important;color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;
+  font:700 var(--fs-h3)/var(--lh-h3) var(--f-m)!important;letter-spacing:normal!important;
+}
+:root body #challenges #duels-active .duel-b-pilot>.pav img {width:100%;height:100%;object-fit:cover;border-radius:0!important;clip-path:none!important}
+:root body #challenges #duels-active .duel-b-name {
+  display:block!important;max-width:100%!important;min-width:min(44px,100%)!important;min-height:44px!important;height:auto!important;
+  padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;clip-path:none!important;
+  font:800 var(--fs-h3)/var(--lh-h3) var(--f-d)!important;letter-spacing:normal!important;
+  text-transform:uppercase!important;white-space:normal!important;overflow-wrap:anywhere!important;text-align:center!important;
+  color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;transition:none!important;
+}
+:root body #challenges #duels-active .duel-b-name:focus-visible {outline:2px solid var(--cyan)!important;outline-offset:4px!important}
+:root body #challenges #duels-active .duel-b-label,
+:root body #challenges #duels-active .duel-b-meta {
+  font:700 var(--fs-label)/var(--lh-label) var(--f-m)!important;letter-spacing:var(--tracking-label)!important;
+  text-transform:uppercase!important;color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important;
+}
+:root body #challenges #duels-active .duel-b-value {
+  font:700 var(--fs-h3)/var(--lh-h3) var(--f-m)!important;letter-spacing:normal!important;font-variant-numeric:tabular-nums!important;
+  color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;max-width:100%;overflow-wrap:anywhere;
+}
+:root body #challenges #duels-active .duel-b-missing {
+  font:400 var(--fs-small)/var(--lh-small) var(--f-b)!important;letter-spacing:normal!important;
+  color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important;
+  white-space:normal!important;overflow-wrap:anywhere;
+}
+:root body #challenges #duels-active .duel-b-metric {
+  /* Stat role: same §6.2 endpoints, scaled against available component width. */
+  font:800 var(--fs-stat)/var(--lh-stat) var(--f-m)!important;font-size:clamp(32px,6cqi,72px)!important;
+  letter-spacing:normal!important;font-variant-numeric:tabular-nums!important;max-width:100%;overflow-wrap:anywhere;
+  color:var(--orange)!important;-webkit-text-fill-color:var(--orange)!important;
+}
+#challenges #duels-active .duel-b-meta {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--s-3);min-width:0;overflow-wrap:anywhere;text-align:center}
+/* Intermediate column widths keep Formula B; use the approved Body role for compact identity/time. */
+@container drh-active-duels (min-width:601px) and (max-width:760px) {
+  :root body #challenges #duels-active .duel-b-name {font:800 var(--fs-body)/var(--lh-body) var(--f-d)!important}
+  :root body #challenges #duels-active .duel-b-value {font:700 var(--fs-body)/var(--lh-body) var(--f-m)!important}
+}
+/* Compact reconstruction, rather than reducing the main numerical scale. */
+@container drh-active-duels (max-width: 600px) {
+  :root body #challenges #duels-active .drh-duel-b {
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    grid-template-areas:"a focal b" "ta focal tb" "meta meta meta"!important;
+    gap:var(--s-4)!important;padding:var(--s-6) 0!important;
+  }
+  #challenges #duels-active .duel-b-time {align-self:start;align-content:start;grid-template-rows:auto auto auto}
+  #challenges #duels-active .duel-b-focal {align-self:center;align-content:center;grid-template-rows:auto auto}
+  :root body #challenges #duels-active .duel-b-pilot>.pav {width:64px!important}
+  :root body #challenges #duels-active .duel-b-name {font:800 var(--fs-body)/var(--lh-body) var(--f-d)!important}
+  :root body #challenges #duels-active .duel-b-value {font:700 var(--fs-body)/var(--lh-body) var(--f-m)!important}
+  :root body #challenges #duels-active .duel-b-has-gap {
+    grid-template-areas:"focal focal focal" "a . b" "ta . tb" "meta meta meta"!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,.35fr) minmax(0,1fr)!important;
+  }
+}
+/* Exceptionally long gaps retain one whole reading on their own row. */
+#challenges #duels-active .duel-b-long-gap .duel-b-focal {align-self:center;align-content:center;grid-template-rows:auto auto}
+:root body #challenges #duels-active .duel-b-long-gap {grid-template-areas:"focal focal focal focal focal" "ta a . b tb" "meta meta meta meta meta"!important}
+@container drh-active-duels (max-width:600px){
+  :root body #challenges #duels-active .duel-b-long-gap {grid-template-areas:"focal focal focal" "a . b" "ta . tb" "meta meta meta"!important}
+}
+
+/* v11.9 / HERO: full bleed, preserve aspect ratio, no additional zoom. */
+#hero > video.drh-hero-video {
+  transform:none!important;object-fit:cover!important;object-position:center top!important;
+  left:0!important;right:0!important;width:100%!important;
+  top:var(--rc-nav-h)!important;height:calc(100% - 72px - var(--rc-nav-h))!important;
+}
+@media(max-width:820px){
+  #hero > video.drh-hero-video {height:auto!important;aspect-ratio:16/9!important;}
+}
+@media(max-width:820px) and (prefers-reduced-motion:no-preference){
+  #hero{padding-top:calc(var(--rc-nav-h) + 56.25vw + var(--s-6))!important;}
+}
+/* v11.8 / CLOSE RIVALRIES: Formula B, statistical (not official duel) data.
+   §6 role tokens; square avatars per approved Formula B (user correction); §7.7 Open Canvas. */
+#rivalries {container:drh-rivalries / inline-size;}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b {
+ display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr) minmax(0,1.8fr) minmax(0,1.3fr) minmax(0,.85fr)!important;
+ grid-template-areas:"ta a focal b tb" "meta meta meta meta meta"!important;align-items:center!important;
+ gap:var(--s-3)!important;min-width:0!important;min-height:0!important;padding:var(--s-6) 0!important;margin:0!important;
+ background:transparent!important;box-shadow:none!important;clip-path:none!important;transform:none!important;
+}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b>.riv-side {
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto auto!important;
+ gap:var(--s-2)!important;justify-items:center!important;align-self:start!important;text-align:center!important;min-width:0!important;width:100%!important;
+}
+#rivalries .riv-b-a{grid-area:a} #rivalries .riv-b-b{grid-area:b}
+#rivalries .riv-b-time-a{grid-area:ta} #rivalries .riv-b-time-b{grid-area:tb}
+#rivalries .riv-mid{grid-area:focal} #rivalries .riv-b-meta{grid-area:meta}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b>.riv-side>.pav{
+ grid-column:1!important;grid-row:1!important;width:min(96px,100%)!important;height:auto!important;max-width:100%!important;aspect-ratio:1!important;
+ display:grid!important;place-items:center!important;overflow:hidden!important;position:relative!important;min-height:0!important;padding:0!important;
+ margin:0!important;justify-self:center!important;clip-path:none!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b>.riv-side>.pav img {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;clip-path:none!important;border-radius:0!important;transform:none!important;}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-side>.nm{
+ grid-column:1!important;grid-row:2!important;min-width:0!important;max-width:100%!important;min-height:44px!important;width:100%!important;
+ font:800 var(--fs-body)/var(--lh-body) var(--f-d)!important;letter-spacing:normal!important;text-align:center!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;background:transparent!important;border:0!important;clip-path:none!important;padding:0!important;margin:0!important;
+ color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;
+}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-tag{grid-column:1!important;grid-row:3!important;margin:0!important;text-align:center!important;white-space:normal!important;overflow-wrap:anywhere!important;color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-mid,
+#rivalries .riv-b-time{display:grid!important;justify-items:center!important;align-content:center!important;gap:var(--s-2)!important;min-width:0!important;text-align:center!important;max-width:none!important;width:100%!important}
+#rivalries .riv-b-label,#rivalries .riv-b-meta{font:700 var(--fs-label)/var(--lh-label) var(--f-m);letter-spacing:var(--tracking-label);color:var(--text-2);text-transform:uppercase;text-align:center;overflow-wrap:anywhere;}
+#rivalries .riv-b-value{font:700 var(--fs-body)/var(--lh-body) var(--f-m);color:var(--text);font-variant-numeric:tabular-nums;max-width:100%;overflow-wrap:anywhere;}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-gap{
+ font:800 var(--fs-stat)/var(--lh-stat) var(--f-m)!important;font-size:clamp(32px,6cqi,72px)!important;letter-spacing:normal!important;
+ color:var(--orange)!important;-webkit-text-fill-color:var(--orange)!important;max-width:100%!important;overflow-wrap:anywhere!important;white-space:normal!important;
+}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b.is-opened .riv-gap{color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-opened-tag{background:transparent!important;border:0!important;color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important;white-space:normal!important}
+@container drh-rivalries (max-width:550px){
+ :root body #challenges .ch-paddock #rivalries .drh-riv-b{grid-template-columns:minmax(0,1fr) minmax(0,.35fr) minmax(0,1fr)!important;grid-template-areas:"focal focal focal" "a . b" "ta . tb" "meta meta meta"!important;gap:var(--s-3)!important;}
+ :root body #challenges .ch-paddock #rivalries .drh-riv-b>.riv-side>.pav{width:min(64px,100%)!important;}
+}
+:root body #challenges .ch-paddock #rivalries .riv-b-long-gap{grid-template-areas:"focal focal focal focal focal" "ta a . b tb" "meta meta meta meta meta"!important;}
+@container drh-rivalries (max-width:550px){:root body #challenges .ch-paddock #rivalries .riv-b-long-gap{grid-template-areas:"focal focal focal" "a . b" "ta . tb" "meta meta meta"!important;}}
+:root body #challenges .ch-paddock #rivalries .drh-riv-b .riv-days {font:700 var(--fs-label)/var(--lh-label) var(--f-m)!important;letter-spacing:var(--tracking-label)!important;color:var(--text-2)!important;-webkit-text-fill-color:var(--text-2)!important;background:transparent!important;border:0!important;}
