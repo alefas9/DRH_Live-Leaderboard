@@ -1,0 +1,1553 @@
+[
+  {
+    "test": "Actual Week 8 export and embedded snapshot validate",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Stale gateway falls through to fresh API",
+    "pass": true,
+    "detail": [
+      "https://drh-data-gateway.alefas9.workers.dev/data",
+      "https://api.github.com/repos/alefas9/velocidrone-bot-data/contents/site_data.json"
+    ]
+  },
+  {
+    "test": "Round-bound YouTube URL from actual export",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Track Reveal official RD; Intelligence suppressed",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Reject unbound legacy and wrong-round/season video",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Lap formatting and no fake zero",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Malformed export rejected",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: Hero accent in flow, 12px separation, compact date, role scale",
+    "pass": true,
+    "detail": {
+      "accent": "static",
+      "accentGap": "12px",
+      "dateMargin": "0px",
+      "label": "11px",
+      "note": "16px",
+      "width": 1440
+    }
+  },
+  {
+    "test": "1440px: Hero brand aligned above title",
+    "pass": true,
+    "detail": {
+      "aligned": true,
+      "gap": 24,
+      "size": 11
+    }
+  },
+  {
+    "test": "1440px: Reveal info hairline removed",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: Rivalry column alignment",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: Hero RD visible; no content overlap, document fits",
+    "pass": true,
+    "detail": {
+      "rs": [
+        {
+          "q": ".hero-center",
+          "x": 48.234375,
+          "y": 120,
+          "w": 682.828125,
+          "h": 568.15625,
+          "scroll": 683,
+          "client": 683
+        },
+        {
+          "q": "#hero-radio",
+          "x": 48.234375,
+          "y": 720.15625,
+          "w": 480,
+          "h": 149,
+          "scroll": 477,
+          "client": 477
+        },
+        {
+          "q": "#fastlap",
+          "x": 763.0625,
+          "y": 661.765625,
+          "w": 628.703125,
+          "h": 207.390625,
+          "scroll": 629,
+          "client": 629
+        },
+        {
+          "q": ".hero-bar",
+          "x": 0,
+          "y": 901.15625,
+          "w": 1440,
+          "h": 72,
+          "scroll": 1440,
+          "client": 1440
+        }
+      ],
+      "overlaps": [],
+      "doc": 1440
+    }
+  },
+  {
+    "test": "1440px: normal motion verified and RD pulses, hero autoplay enabled",
+    "pass": true,
+    "detail": {
+      "feed": "drhVerifiedPulse",
+      "rd": "drh-rd-only-pulse",
+      "heroAutoplay": true
+    }
+  },
+  {
+    "test": "1440px: Hero telemetry flush with countdown",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 901.15625,
+        "w": 1440,
+        "h": 72,
+        "right": 1440,
+        "bottom": 973.15625
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 973.15625,
+        "right": 1440,
+        "bottom": 973.15625
+      },
+      "countdown": {
+        "x": 0,
+        "y": 973.15625,
+        "w": 1440,
+        "h": 184,
+        "right": 1440,
+        "bottom": 1157.15625
+      },
+      "label": {
+        "x": 552.078125,
+        "y": 1045.640625,
+        "w": 287.515625,
+        "h": 16,
+        "right": 839.59375,
+        "bottom": 1061.640625
+      },
+      "date": {
+        "x": 552.078125,
+        "y": 1065.640625,
+        "w": 287.515625,
+        "h": 18,
+        "right": 839.59375,
+        "bottom": 1083.640625
+      },
+      "gap": {
+        "x": 484.03125,
+        "y": 5589.359375,
+        "w": 130.046875,
+        "h": 90.390625,
+        "right": 614.078125,
+        "bottom": 5679.75
+      },
+      "p1": {
+        "x": 48.234375,
+        "y": 5612.5625,
+        "w": 205.890625,
+        "h": 44,
+        "right": 254.125,
+        "bottom": 5656.5625
+      },
+      "a1": {
+        "x": 321.078125,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 417.078125,
+        "bottom": 5658.5625
+      },
+      "p2": {
+        "x": 843.96875,
+        "y": 5612.5625,
+        "w": 205.90625,
+        "h": 44,
+        "right": 1049.875,
+        "bottom": 5656.5625
+      },
+      "a2": {
+        "x": 681.015625,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 777.015625,
+        "bottom": 5658.5625
+      },
+      "rival": {
+        "x": 817.453125,
+        "y": 4483.734375,
+        "w": 80,
+        "h": 80,
+        "right": 897.453125,
+        "bottom": 4563.734375
+      }
+    }
+  },
+  {
+    "test": "1440px: Countdown label/date gap <= 8px",
+    "pass": true,
+    "detail": 4.0
+  },
+  {
+    "test": "1440px: Title Fight mirrored order",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 901.15625,
+        "w": 1440,
+        "h": 72,
+        "right": 1440,
+        "bottom": 973.15625
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 973.15625,
+        "right": 1440,
+        "bottom": 973.15625
+      },
+      "countdown": {
+        "x": 0,
+        "y": 973.15625,
+        "w": 1440,
+        "h": 184,
+        "right": 1440,
+        "bottom": 1157.15625
+      },
+      "label": {
+        "x": 552.078125,
+        "y": 1045.640625,
+        "w": 287.515625,
+        "h": 16,
+        "right": 839.59375,
+        "bottom": 1061.640625
+      },
+      "date": {
+        "x": 552.078125,
+        "y": 1065.640625,
+        "w": 287.515625,
+        "h": 18,
+        "right": 839.59375,
+        "bottom": 1083.640625
+      },
+      "gap": {
+        "x": 484.03125,
+        "y": 5589.359375,
+        "w": 130.046875,
+        "h": 90.390625,
+        "right": 614.078125,
+        "bottom": 5679.75
+      },
+      "p1": {
+        "x": 48.234375,
+        "y": 5612.5625,
+        "w": 205.890625,
+        "h": 44,
+        "right": 254.125,
+        "bottom": 5656.5625
+      },
+      "a1": {
+        "x": 321.078125,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 417.078125,
+        "bottom": 5658.5625
+      },
+      "p2": {
+        "x": 843.96875,
+        "y": 5612.5625,
+        "w": 205.90625,
+        "h": 44,
+        "right": 1049.875,
+        "bottom": 5656.5625
+      },
+      "a2": {
+        "x": 681.015625,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 777.015625,
+        "bottom": 5658.5625
+      },
+      "rival": {
+        "x": 817.453125,
+        "y": 4483.734375,
+        "w": 80,
+        "h": 80,
+        "right": 897.453125,
+        "bottom": 4563.734375
+      }
+    }
+  },
+  {
+    "test": "1440px: Title Fight portrait size",
+    "pass": true,
+    "detail": [
+      {
+        "x": 321.078125,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 417.078125,
+        "bottom": 5658.5625
+      },
+      {
+        "x": 681.015625,
+        "y": 5562.5625,
+        "w": 96,
+        "h": 96,
+        "right": 777.015625,
+        "bottom": 5658.5625
+      }
+    ]
+  },
+  {
+    "test": "1440px: Rivalry avatar enlarged",
+    "pass": true,
+    "detail": {
+      "x": 817.453125,
+      "y": 4483.734375,
+      "w": 80,
+      "h": 80,
+      "right": 897.453125,
+      "bottom": 4563.734375
+    }
+  },
+  {
+    "test": "1440px: Hero CTA opens dialog, focus moves",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: onboarding Esc returns focus",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: pilot keyboard opens drawer",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: drawer closes and focus returns",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: Progression top6 and >=11px screen labels",
+    "pass": true,
+    "detail": {
+      "w": 802.359375,
+      "h": 240.09375,
+      "svgWidth": 802,
+      "screenFont": 11.004296875000001,
+      "legend": 6,
+      "doc": 1440
+    }
+  },
+  {
+    "test": "1440px: switch back to weekly table",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1440px: no uncaught application JS errors",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "test": "1024px: Hero accent in flow, 12px separation, compact date, role scale",
+    "pass": true,
+    "detail": {
+      "accent": "static",
+      "accentGap": "12px",
+      "dateMargin": "0px",
+      "label": "11px",
+      "note": "16px",
+      "width": 1024
+    }
+  },
+  {
+    "test": "1024px: Hero brand aligned above title",
+    "pass": true,
+    "detail": {
+      "aligned": true,
+      "gap": 24,
+      "size": 11
+    }
+  },
+  {
+    "test": "1024px: Reveal info hairline removed",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: Rivalry column alignment",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: Hero RD visible; no content overlap, document fits",
+    "pass": true,
+    "detail": {
+      "rs": [
+        {
+          "q": ".hero-center",
+          "x": 32,
+          "y": 120,
+          "w": 483.0625,
+          "h": 458.328125,
+          "scroll": 483,
+          "client": 483
+        },
+        {
+          "q": "#hero-radio",
+          "x": 32,
+          "y": 610.328125,
+          "w": 480,
+          "h": 149,
+          "scroll": 477,
+          "client": 477
+        },
+        {
+          "q": "#fastlap",
+          "x": 547.0625,
+          "y": 569.015625,
+          "w": 444.9375,
+          "h": 190.3125,
+          "scroll": 445,
+          "client": 445
+        },
+        {
+          "q": ".hero-bar",
+          "x": 0,
+          "y": 791.328125,
+          "w": 1024,
+          "h": 72,
+          "scroll": 1024,
+          "client": 1024
+        }
+      ],
+      "overlaps": [],
+      "doc": 1024
+    }
+  },
+  {
+    "test": "1024px: normal motion verified and RD pulses, hero autoplay enabled",
+    "pass": true,
+    "detail": {
+      "feed": "drhVerifiedPulse",
+      "rd": "drh-rd-only-pulse",
+      "heroAutoplay": true
+    }
+  },
+  {
+    "test": "1024px: Hero telemetry flush with countdown",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 791.328125,
+        "w": 1024,
+        "h": 72,
+        "right": 1024,
+        "bottom": 863.328125
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 863.328125,
+        "right": 1024,
+        "bottom": 863.328125
+      },
+      "countdown": {
+        "x": 0,
+        "y": 863.328125,
+        "w": 1024,
+        "h": 184,
+        "right": 1024,
+        "bottom": 1047.328125
+      },
+      "label": {
+        "x": 405.6875,
+        "y": 909.828125,
+        "w": 110.4375,
+        "h": 32,
+        "right": 516.125,
+        "bottom": 941.828125
+      },
+      "date": {
+        "x": 405.6875,
+        "y": 945.828125,
+        "w": 110.4375,
+        "h": 54,
+        "right": 516.125,
+        "bottom": 999.828125
+      },
+      "gap": {
+        "x": 456.515625,
+        "y": 6212.125,
+        "w": 110.96875,
+        "h": 80.359375,
+        "right": 567.484375,
+        "bottom": 6292.484375
+      },
+      "p1": {
+        "x": 32,
+        "y": 6230.296875,
+        "w": 200.25,
+        "h": 44,
+        "right": 232.25,
+        "bottom": 6274.296875
+      },
+      "a1": {
+        "x": 308.546875,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 380.21875,
+        "bottom": 6264.140625
+      },
+      "p2": {
+        "x": 791.734375,
+        "y": 6230.296875,
+        "w": 200.265625,
+        "h": 44,
+        "right": 992,
+        "bottom": 6274.296875
+      },
+      "a2": {
+        "x": 643.765625,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 715.4375,
+        "bottom": 6264.140625
+      },
+      "rival": {
+        "x": 210.953125,
+        "y": 5047.1875,
+        "w": 64,
+        "h": 64,
+        "right": 274.953125,
+        "bottom": 5111.1875
+      }
+    }
+  },
+  {
+    "test": "1024px: Countdown label/date gap <= 8px",
+    "pass": true,
+    "detail": 4.0
+  },
+  {
+    "test": "1024px: Title Fight mirrored order",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 791.328125,
+        "w": 1024,
+        "h": 72,
+        "right": 1024,
+        "bottom": 863.328125
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 863.328125,
+        "right": 1024,
+        "bottom": 863.328125
+      },
+      "countdown": {
+        "x": 0,
+        "y": 863.328125,
+        "w": 1024,
+        "h": 184,
+        "right": 1024,
+        "bottom": 1047.328125
+      },
+      "label": {
+        "x": 405.6875,
+        "y": 909.828125,
+        "w": 110.4375,
+        "h": 32,
+        "right": 516.125,
+        "bottom": 941.828125
+      },
+      "date": {
+        "x": 405.6875,
+        "y": 945.828125,
+        "w": 110.4375,
+        "h": 54,
+        "right": 516.125,
+        "bottom": 999.828125
+      },
+      "gap": {
+        "x": 456.515625,
+        "y": 6212.125,
+        "w": 110.96875,
+        "h": 80.359375,
+        "right": 567.484375,
+        "bottom": 6292.484375
+      },
+      "p1": {
+        "x": 32,
+        "y": 6230.296875,
+        "w": 200.25,
+        "h": 44,
+        "right": 232.25,
+        "bottom": 6274.296875
+      },
+      "a1": {
+        "x": 308.546875,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 380.21875,
+        "bottom": 6264.140625
+      },
+      "p2": {
+        "x": 791.734375,
+        "y": 6230.296875,
+        "w": 200.265625,
+        "h": 44,
+        "right": 992,
+        "bottom": 6274.296875
+      },
+      "a2": {
+        "x": 643.765625,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 715.4375,
+        "bottom": 6264.140625
+      },
+      "rival": {
+        "x": 210.953125,
+        "y": 5047.1875,
+        "w": 64,
+        "h": 64,
+        "right": 274.953125,
+        "bottom": 5111.1875
+      }
+    }
+  },
+  {
+    "test": "1024px: Title Fight portrait size",
+    "pass": true,
+    "detail": [
+      {
+        "x": 308.546875,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 380.21875,
+        "bottom": 6264.140625
+      },
+      {
+        "x": 643.765625,
+        "y": 6192.46875,
+        "w": 71.671875,
+        "h": 71.671875,
+        "right": 715.4375,
+        "bottom": 6264.140625
+      }
+    ]
+  },
+  {
+    "test": "1024px: Rivalry avatar enlarged",
+    "pass": true,
+    "detail": {
+      "x": 210.953125,
+      "y": 5047.1875,
+      "w": 64,
+      "h": 64,
+      "right": 274.953125,
+      "bottom": 5111.1875
+    }
+  },
+  {
+    "test": "1024px: mobile nav keyboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: mobile nav Escape",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: Hero CTA opens dialog, focus moves",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: onboarding Esc returns focus",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: pilot keyboard opens drawer",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: drawer closes and focus returns",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: Progression top6 and >=11px screen labels",
+    "pass": true,
+    "detail": {
+      "w": 576,
+      "h": 240,
+      "svgWidth": 576,
+      "screenFont": 11,
+      "legend": 6,
+      "doc": 1024
+    }
+  },
+  {
+    "test": "1024px: switch back to weekly table",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "1024px: no uncaught application JS errors",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "test": "390px: Hero accent in flow, 12px separation, compact date, role scale",
+    "pass": true,
+    "detail": {
+      "accent": "static",
+      "accentGap": "12px",
+      "dateMargin": "0px",
+      "label": "11px",
+      "note": "16px",
+      "width": 390
+    }
+  },
+  {
+    "test": "390px: Hero brand aligned above title",
+    "pass": true,
+    "detail": {
+      "aligned": true,
+      "gap": 20,
+      "size": 11
+    }
+  },
+  {
+    "test": "390px: Reveal info hairline removed",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: Rivalry column alignment",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: Hero RD visible; no content overlap, document fits",
+    "pass": true,
+    "detail": {
+      "rs": [
+        {
+          "q": ".hero-center",
+          "x": 20,
+          "y": 312.265625,
+          "w": 350,
+          "h": 250.703125,
+          "scroll": 350,
+          "client": 350
+        },
+        {
+          "q": "#hero-radio",
+          "x": 20,
+          "y": 586.96875,
+          "w": 350,
+          "h": 174,
+          "scroll": 347,
+          "client": 347
+        },
+        {
+          "q": "#fastlap",
+          "x": 20,
+          "y": 784.96875,
+          "w": 350,
+          "h": 147.390625,
+          "scroll": 350,
+          "client": 350
+        },
+        {
+          "q": ".hero-bar",
+          "x": 0,
+          "y": 956.359375,
+          "w": 390,
+          "h": 149,
+          "scroll": 390,
+          "client": 390
+        }
+      ],
+      "overlaps": [],
+      "doc": 390
+    }
+  },
+  {
+    "test": "390px: normal motion verified and RD pulses, hero autoplay enabled",
+    "pass": true,
+    "detail": {
+      "feed": "drhVerifiedPulse",
+      "rd": "drh-rd-only-pulse",
+      "heroAutoplay": true
+    }
+  },
+  {
+    "test": "390px: Hero telemetry flush with countdown",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 956.359375,
+        "w": 390,
+        "h": 149,
+        "right": 390,
+        "bottom": 1105.359375
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1105.359375,
+        "right": 390,
+        "bottom": 1105.359375
+      },
+      "countdown": {
+        "x": 0,
+        "y": 1105.359375,
+        "w": 390,
+        "h": 246.390625,
+        "right": 390,
+        "bottom": 1351.75
+      },
+      "label": {
+        "x": 20,
+        "y": 1238.359375,
+        "w": 350,
+        "h": 16,
+        "right": 370,
+        "bottom": 1254.359375
+      },
+      "date": {
+        "x": 20,
+        "y": 1258.359375,
+        "w": 350,
+        "h": 18,
+        "right": 370,
+        "bottom": 1276.359375
+      },
+      "gap": {
+        "x": 166.09375,
+        "y": 7528.078125,
+        "w": 57.796875,
+        "h": 68.390625,
+        "right": 223.890625,
+        "bottom": 7596.46875
+      },
+      "p1": {
+        "x": 20,
+        "y": 7516.28125,
+        "w": 60.03125,
+        "h": 44,
+        "right": 80.03125,
+        "bottom": 7560.28125
+      },
+      "a1": {
+        "x": 87.96875,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 158.15625,
+        "bottom": 7573.375
+      },
+      "p2": {
+        "x": 309.9375,
+        "y": 7516.28125,
+        "w": 60.0625,
+        "h": 44,
+        "right": 370,
+        "bottom": 7560.28125
+      },
+      "a2": {
+        "x": 231.8125,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 302,
+        "bottom": 7573.375
+      },
+      "rival": {
+        "x": 51,
+        "y": 6397.4375,
+        "w": 64,
+        "h": 64,
+        "right": 115,
+        "bottom": 6461.4375
+      }
+    }
+  },
+  {
+    "test": "390px: Countdown label/date gap <= 8px",
+    "pass": true,
+    "detail": 4.0
+  },
+  {
+    "test": "390px: Title Fight mirrored order",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 956.359375,
+        "w": 390,
+        "h": 149,
+        "right": 390,
+        "bottom": 1105.359375
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1105.359375,
+        "right": 390,
+        "bottom": 1105.359375
+      },
+      "countdown": {
+        "x": 0,
+        "y": 1105.359375,
+        "w": 390,
+        "h": 246.390625,
+        "right": 390,
+        "bottom": 1351.75
+      },
+      "label": {
+        "x": 20,
+        "y": 1238.359375,
+        "w": 350,
+        "h": 16,
+        "right": 370,
+        "bottom": 1254.359375
+      },
+      "date": {
+        "x": 20,
+        "y": 1258.359375,
+        "w": 350,
+        "h": 18,
+        "right": 370,
+        "bottom": 1276.359375
+      },
+      "gap": {
+        "x": 166.09375,
+        "y": 7528.078125,
+        "w": 57.796875,
+        "h": 68.390625,
+        "right": 223.890625,
+        "bottom": 7596.46875
+      },
+      "p1": {
+        "x": 20,
+        "y": 7516.28125,
+        "w": 60.03125,
+        "h": 44,
+        "right": 80.03125,
+        "bottom": 7560.28125
+      },
+      "a1": {
+        "x": 87.96875,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 158.15625,
+        "bottom": 7573.375
+      },
+      "p2": {
+        "x": 309.9375,
+        "y": 7516.28125,
+        "w": 60.0625,
+        "h": 44,
+        "right": 370,
+        "bottom": 7560.28125
+      },
+      "a2": {
+        "x": 231.8125,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 302,
+        "bottom": 7573.375
+      },
+      "rival": {
+        "x": 51,
+        "y": 6397.4375,
+        "w": 64,
+        "h": 64,
+        "right": 115,
+        "bottom": 6461.4375
+      }
+    }
+  },
+  {
+    "test": "390px: Title Fight portrait size",
+    "pass": true,
+    "detail": [
+      {
+        "x": 87.96875,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 158.15625,
+        "bottom": 7573.375
+      },
+      {
+        "x": 231.8125,
+        "y": 7503.1875,
+        "w": 70.1875,
+        "h": 70.1875,
+        "right": 302,
+        "bottom": 7573.375
+      }
+    ]
+  },
+  {
+    "test": "390px: Rivalry avatar enlarged",
+    "pass": true,
+    "detail": {
+      "x": 51,
+      "y": 6397.4375,
+      "w": 64,
+      "h": 64,
+      "right": 115,
+      "bottom": 6461.4375
+    }
+  },
+  {
+    "test": "390px: mobile nav keyboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: mobile nav Escape",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: Hero CTA opens dialog, focus moves",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: onboarding Esc returns focus",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: pilot keyboard opens drawer",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: drawer closes and focus returns",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: Progression top6 and >=11px screen labels",
+    "pass": true,
+    "detail": {
+      "w": 350,
+      "h": 240,
+      "svgWidth": 350,
+      "screenFont": 11,
+      "legend": 6,
+      "doc": 390
+    }
+  },
+  {
+    "test": "390px: switch back to weekly table",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "weekly_titles-only update re-renders table",
+    "pass": true,
+    "detail": {
+      "before": "🔵 Rising Star",
+      "after": "🟢 PB Machine",
+      "title": "PB Machine"
+    }
+  },
+  {
+    "test": "Missing lap is unranked, no false time or gap; next gap unknown",
+    "pass": true,
+    "detail": [
+      [
+        "01",
+        "—",
+        "—",
+        "1:58.917"
+      ],
+      [
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "02",
+        "—",
+        "+20.3%",
+        "2:23.016"
+      ]
+    ]
+  },
+  {
+    "test": "Missing lap drawer target",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "Three contenders: three correct pilots, one explicit P1–P3 gap, mobile width",
+    "pass": true,
+    "detail": {
+      "n": 3,
+      "dividers": 0,
+      "label": "3 CONTENDERS · P1–P3 +7 PTS",
+      "w": 350,
+      "doc": 390
+    }
+  },
+  {
+    "test": "Reject malformed and rollback export, retain last known data",
+    "pass": true,
+    "detail": {
+      "invalid": true,
+      "rollback": true,
+      "status": "stale"
+    }
+  },
+  {
+    "test": "Conflicting season points fail closed in Progression",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "390px: no uncaught application JS errors",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "test": "320px: Hero accent in flow, 12px separation, compact date, role scale",
+    "pass": true,
+    "detail": {
+      "accent": "static",
+      "accentGap": "12px",
+      "dateMargin": "0px",
+      "label": "11px",
+      "note": "16px",
+      "width": 320
+    }
+  },
+  {
+    "test": "320px: Hero brand aligned above title",
+    "pass": true,
+    "detail": {
+      "aligned": true,
+      "gap": 20,
+      "size": 11
+    }
+  },
+  {
+    "test": "320px: Reveal info hairline removed",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: Rivalry column alignment",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: Hero RD visible; no content overlap, document fits",
+    "pass": true,
+    "detail": {
+      "rs": [
+        {
+          "q": ".hero-center",
+          "x": 20,
+          "y": 216,
+          "w": 280,
+          "h": 250.703125,
+          "scroll": 280,
+          "client": 280
+        },
+        {
+          "q": "#hero-radio",
+          "x": 20,
+          "y": 490.703125,
+          "w": 280,
+          "h": 219,
+          "scroll": 277,
+          "client": 277
+        },
+        {
+          "q": "#fastlap",
+          "x": 20,
+          "y": 733.703125,
+          "w": 280,
+          "h": 147.390625,
+          "scroll": 280,
+          "client": 280
+        },
+        {
+          "q": ".hero-bar",
+          "x": 0,
+          "y": 905.09375,
+          "w": 320,
+          "h": 149,
+          "scroll": 320,
+          "client": 320
+        }
+      ],
+      "overlaps": [],
+      "doc": 320
+    }
+  },
+  {
+    "test": "320px: normal motion verified and RD pulses, hero autoplay enabled",
+    "pass": true,
+    "detail": {
+      "feed": "drhVerifiedPulse",
+      "rd": "drh-rd-only-pulse",
+      "heroAutoplay": true
+    }
+  },
+  {
+    "test": "320px: Hero telemetry flush with countdown",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 905.09375,
+        "w": 320,
+        "h": 149,
+        "right": 320,
+        "bottom": 1054.09375
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 1054.09375,
+        "right": 320,
+        "bottom": 1054.09375
+      },
+      "countdown": {
+        "x": 0,
+        "y": 1054.09375,
+        "w": 320,
+        "h": 246.390625,
+        "right": 320,
+        "bottom": 1300.484375
+      },
+      "label": {
+        "x": 20,
+        "y": 1187.09375,
+        "w": 280,
+        "h": 16,
+        "right": 300,
+        "bottom": 1203.09375
+      },
+      "date": {
+        "x": 20,
+        "y": 1207.09375,
+        "w": 280,
+        "h": 18,
+        "right": 300,
+        "bottom": 1225.09375
+      },
+      "gap": {
+        "x": 131.09375,
+        "y": 8209.078125,
+        "w": 57.796875,
+        "h": 68.390625,
+        "right": 188.890625,
+        "bottom": 8277.46875
+      },
+      "p1": {
+        "x": 20,
+        "y": 8195.28125,
+        "w": 44.8125,
+        "h": 44,
+        "right": 64.8125,
+        "bottom": 8239.28125
+      },
+      "a1": {
+        "x": 69.15625,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 126.75,
+        "bottom": 8246.078125
+      },
+      "p2": {
+        "x": 255.15625,
+        "y": 8195.28125,
+        "w": 44.84375,
+        "h": 44,
+        "right": 300,
+        "bottom": 8239.28125
+      },
+      "a2": {
+        "x": 193.21875,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 250.8125,
+        "bottom": 8246.078125
+      },
+      "rival": {
+        "x": 33.5,
+        "y": 6985.109375,
+        "w": 64,
+        "h": 64,
+        "right": 97.5,
+        "bottom": 7049.109375
+      }
+    }
+  },
+  {
+    "test": "320px: Countdown label/date gap <= 8px",
+    "pass": true,
+    "detail": 4.0
+  },
+  {
+    "test": "320px: Title Fight mirrored order",
+    "pass": true,
+    "detail": {
+      "bar": {
+        "x": 0,
+        "y": 905.09375,
+        "w": 320,
+        "h": 149,
+        "right": 320,
+        "bottom": 1054.09375
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 1054.09375,
+        "right": 320,
+        "bottom": 1054.09375
+      },
+      "countdown": {
+        "x": 0,
+        "y": 1054.09375,
+        "w": 320,
+        "h": 246.390625,
+        "right": 320,
+        "bottom": 1300.484375
+      },
+      "label": {
+        "x": 20,
+        "y": 1187.09375,
+        "w": 280,
+        "h": 16,
+        "right": 300,
+        "bottom": 1203.09375
+      },
+      "date": {
+        "x": 20,
+        "y": 1207.09375,
+        "w": 280,
+        "h": 18,
+        "right": 300,
+        "bottom": 1225.09375
+      },
+      "gap": {
+        "x": 131.09375,
+        "y": 8209.078125,
+        "w": 57.796875,
+        "h": 68.390625,
+        "right": 188.890625,
+        "bottom": 8277.46875
+      },
+      "p1": {
+        "x": 20,
+        "y": 8195.28125,
+        "w": 44.8125,
+        "h": 44,
+        "right": 64.8125,
+        "bottom": 8239.28125
+      },
+      "a1": {
+        "x": 69.15625,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 126.75,
+        "bottom": 8246.078125
+      },
+      "p2": {
+        "x": 255.15625,
+        "y": 8195.28125,
+        "w": 44.84375,
+        "h": 44,
+        "right": 300,
+        "bottom": 8239.28125
+      },
+      "a2": {
+        "x": 193.21875,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 250.8125,
+        "bottom": 8246.078125
+      },
+      "rival": {
+        "x": 33.5,
+        "y": 6985.109375,
+        "w": 64,
+        "h": 64,
+        "right": 97.5,
+        "bottom": 7049.109375
+      }
+    }
+  },
+  {
+    "test": "320px: Title Fight portrait size",
+    "pass": true,
+    "detail": [
+      {
+        "x": 69.15625,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 126.75,
+        "bottom": 8246.078125
+      },
+      {
+        "x": 193.21875,
+        "y": 8188.484375,
+        "w": 57.59375,
+        "h": 57.59375,
+        "right": 250.8125,
+        "bottom": 8246.078125
+      }
+    ]
+  },
+  {
+    "test": "320px: Rivalry avatar enlarged",
+    "pass": true,
+    "detail": {
+      "x": 33.5,
+      "y": 6985.109375,
+      "w": 64,
+      "h": 64,
+      "right": 97.5,
+      "bottom": 7049.109375
+    }
+  },
+  {
+    "test": "320px: mobile nav keyboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: mobile nav Escape",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: Hero CTA opens dialog, focus moves",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: onboarding Esc returns focus",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: pilot keyboard opens drawer",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: drawer closes and focus returns",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: Progression top6 and >=11px screen labels",
+    "pass": true,
+    "detail": {
+      "w": 280,
+      "h": 240,
+      "svgWidth": 280,
+      "screenFont": 11,
+      "legend": 6,
+      "doc": 320
+    }
+  },
+  {
+    "test": "320px: switch back to weekly table",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "test": "320px: no uncaught application JS errors",
+    "pass": true,
+    "detail": []
+  }
+]

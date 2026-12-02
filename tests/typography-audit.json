@@ -1,0 +1,4307 @@
+{
+  "before": {
+    "1440": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "15px",
+        "24px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "drh-broadcast-timing__lead",
+        "GRID TELEMETRY",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "SYNCCONNECTED",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "CONNECTED",
+        "11px",
+        "normal"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "normal"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-accessible-title",
+        "TRACK REVEAL",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "10px",
+        "15px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "10px",
+        "14px"
+      ],
+      [
+        "timing",
+        "",
+        "OFFICIAL CLASSIFICATION",
+        "89.28px",
+        "78.5664px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "26px",
+        "26px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "9px",
+        "normal"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "WEEKLY TITLE",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "% TO LEADER",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "89.28px",
+        "78.5664px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "20px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "10px",
+        "12px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "22px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "22px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "112.32px",
+        "94.3488px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "20px",
+        "24px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "10px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "10px",
+        "14px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "112.32px",
+        "94.3488px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "74.88px",
+        "67.392px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "10px",
+        "14px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "115.2px",
+        "96.768px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "1024": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "15px",
+        "24px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "drh-broadcast-timing__lead",
+        "GRID TELEMETRY",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "SYNCCONNECTED",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "CONNECTED",
+        "11px",
+        "normal"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "normal"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-accessible-title",
+        "TRACK REVEAL",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "10px",
+        "15px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "10px",
+        "14px"
+      ],
+      [
+        "timing",
+        "",
+        "OFFICIAL CLASSIFICATION",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "26px",
+        "26px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "9px",
+        "normal"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "WEEKLY TITLE",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "% TO LEADER",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "12.75px",
+        "18.4875px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "71.68px",
+        "63.0784px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "20px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "10px",
+        "12px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "22px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "22px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "79.872px",
+        "67.0925px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "24px",
+        "27.6px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "10px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "10px",
+        "14px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "79.872px",
+        "67.0925px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "53.248px",
+        "47.9232px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "10px",
+        "14px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "81.92px",
+        "68.8128px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "390": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "15px",
+        "24px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "11px",
+        "normal"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "normal"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "10px",
+        "15px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "10px",
+        "14px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "23px",
+        "23px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "9px",
+        "normal"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "50.7px",
+        "44.616px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "20px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "10px",
+        "12px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "18px",
+        "19.8px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "18px",
+        "19.8px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "42.9px",
+        "37.752px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "18px",
+        "22.5px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "9px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "10px",
+        "14px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "46.8px",
+        "41.184px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "42px",
+        "37.8px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "10px",
+        "14px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "50.7px",
+        "44.616px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "10px",
+        "15px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "320": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "15px",
+        "24px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "11px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "10px",
+        "normal"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "11px",
+        "normal"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "normal"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "10px",
+        "15px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "10px",
+        "14px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16.5px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "23px",
+        "23px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "9px",
+        "normal"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11.6875px",
+        "16.9469px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "44px",
+        "38.72px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "20px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "10px",
+        "12px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "18px",
+        "19.8px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "18px",
+        "19.8px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "14px",
+        "22.4px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "40px",
+        "35.2px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "18px",
+        "22.5px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "9px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "10px",
+        "15px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "10px",
+        "14px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "44px",
+        "38.72px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "42px",
+        "37.8px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "10px",
+        "15px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "10px",
+        "14px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "48px",
+        "42.24px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "10px",
+        "15px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ]
+  },
+  "after": {
+    "1440": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "16px",
+        "25px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "drh-broadcast-timing__lead",
+        "GRID TELEMETRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "SYNCCONNECTED",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "CONNECTED",
+        "12px",
+        "18px"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "rc-accessible-title",
+        "TRACK REVEAL",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "OFFICIAL CLASSIFICATION",
+        "89.28px",
+        "78.5664px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "26px",
+        "26px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "WEEKLY TITLE",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "% TO LEADER",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "89.28px",
+        "78.5664px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "16px",
+        "25px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "112.32px",
+        "94.3488px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "20px",
+        "24px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "10px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "112.32px",
+        "94.3488px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "74.88px",
+        "67.392px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "115.2px",
+        "96.768px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "1024": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "16px",
+        "25px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "drh-broadcast-timing__lead",
+        "GRID TELEMETRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "SYNCCONNECTED",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "CONNECTED",
+        "12px",
+        "18px"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "rc-accessible-title",
+        "TRACK REVEAL",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "OFFICIAL CLASSIFICATION",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "26px",
+        "26px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "14px",
+        "normal"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "WEEKLY TITLE",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "% TO LEADER",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "71.68px",
+        "63.0784px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "16px",
+        "25px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "79.872px",
+        "67.0925px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "20px",
+        "24px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "10px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "10px",
+        "14px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "79.872px",
+        "67.0925px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "53.248px",
+        "47.9232px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "81.92px",
+        "68.8128px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "390": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "16px",
+        "25px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "12px",
+        "18px"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "23px",
+        "23px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "50.7px",
+        "44.616px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "16px",
+        "25px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "42.9px",
+        "37.752px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "20px",
+        "24px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "9px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "46.8px",
+        "41.184px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "42px",
+        "37.8px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "50.7px",
+        "44.616px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ],
+    "320": [
+      [
+        "hero",
+        "rd-tag",
+        "RACE DIRECTOR / NEW TOP",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-date",
+        "22 Νοε · 21:15",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-track",
+        "[5INCH] «SimRushWeek8»",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "rd-text",
+        "🚂 ΤΡΕΝΟ στην «SimRushWeek8»! Ο DedalosFPV με 125.768s ",
+        "16px",
+        "25px"
+      ],
+      [
+        "hero",
+        "fl-kick",
+        "THE CURRENT GRID / 5INCH",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "fl-meta",
+        "FASTEST LAPSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TRACKSim Rush Week 8",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "Sim Rush Week 8",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "LEADERTettixPro",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "TettixPro",
+        "12px",
+        "18px"
+      ],
+      [
+        "hero",
+        "",
+        "BEST LAP1:58.917",
+        "11px",
+        "16px"
+      ],
+      [
+        "hero",
+        "",
+        "1:58.917",
+        "12px",
+        "18px"
+      ],
+      [
+        "event-countdown",
+        "ec-kick mono",
+        "DRH / NEXT EVENT",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "kick",
+        "01 /DRH TRACK REGISTRY",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "rc-kick mono",
+        "SIMRUSH / OFFICIAL TRACK",
+        "11px",
+        "16px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-head",
+        "RACE DIRECTOR / TRACK REVEAL21 Νοε · 18:23",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "track-reveal",
+        "drh-radio-text",
+        "📢 Νέα εβδομάδα = νέο κυνήγι! Χάρτης: «SimRushWeek8» - ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "kick",
+        "02 / RACE RESULT",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING26 Νοε · 00:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🪛 Το ρεκόρ το πήρε με το στανιό",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / CHAMPIONSHIP25 Νοε · 20:00",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 TettixPro  11",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "drh-radio-head",
+        "RACE DIRECTOR / TIMING25 Νοε · 18:20",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "timing",
+        "drh-radio-text",
+        "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «DedalosFPV ΣΥΝ",
+        "16px",
+        "25px"
+      ],
+      [
+        "timing",
+        "pc-kick mono",
+        "DRH // OFFICIAL TIMING",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "pc-h",
+        "CLASSIFICATION.",
+        "23px",
+        "23px"
+      ],
+      [
+        "timing",
+        "lt-tab on",
+        "WEEK 8",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "SEASON",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "lt-tab",
+        "PROGRESSION",
+        "12px",
+        "15px"
+      ],
+      [
+        "timing",
+        "tag mono",
+        "5INCH / CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "POS",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "PILOT / QUAD",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "GAP TO PREV",
+        "11px",
+        "16px"
+      ],
+      [
+        "timing",
+        "",
+        "TIME",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "kick",
+        "03 / OFFICIAL CHALLENGES",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "challenges",
+        "",
+        "OFFICIAL CHALLENGES.",
+        "44px",
+        "38.72px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / OFFICIAL DUELSDERIVED",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "7 πιλότοι στο grid της εβδομάδας — το duel feed ενεργοπ",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "ACTIVE DUELS",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "OFFICIAL RULINGS",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "kick",
+        "COMMUNITY PADDOCK",
+        "11px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "",
+        "THE BREAKTHROUGH",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΑΥΤΗ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+        "10px",
+        "14.5px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "RACE DIRECTOR / RIVALRY RADAR23 Νοε · 14:05",
+        "11px",
+        "15.4px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "😈 Η πίστα σπέρνει διχόνοιες: @Liapos vs @tomahok για 1",
+        "16px",
+        "25px"
+      ],
+      [
+        "challenges",
+        "",
+        "CLOSE RIVALRIES",
+        "20px",
+        "24px"
+      ],
+      [
+        "challenges",
+        "tag",
+        "ΣΤΑΤΙΣΤΙΚΕΣ ΜΑΧΕΣ",
+        "10px",
+        "normal"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΡΑΤΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "riv-tag",
+        "ΚΥΝΗΓΑΕΙ",
+        "10px",
+        "16px"
+      ],
+      [
+        "challenges",
+        "drh-radio-head",
+        "SITE INTELLIGENCE / COMMUNITY UPDATESDERIVED",
+        "11px",
+        "15.95px"
+      ],
+      [
+        "challenges",
+        "drh-radio-text",
+        "Περισσότερα προσωπικά ρεκόρ σεζόν: dimbazus — 89 PBs.Με",
+        "16px",
+        "25px"
+      ],
+      [
+        "championship",
+        "kick",
+        "04 / CHAMPIONSHIP",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "tf-display",
+        "CHAMPIONSHIP.",
+        "40px",
+        "35.2px"
+      ],
+      [
+        "championship",
+        "tf-h",
+        "ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.",
+        "20px",
+        "24px"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "ch-gap-lab mono",
+        "P1 / P2 GAP",
+        "9px",
+        "normal"
+      ],
+      [
+        "championship",
+        "mono",
+        "POINTS",
+        "9px",
+        "12.6px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "SEASON PILOTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "CURRENT GRID",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "COMPLETED ROUNDS",
+        "11px",
+        "16px"
+      ],
+      [
+        "championship",
+        "it-k mono",
+        "IMPROVEMENTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "kick mono",
+        "05 / THE SEASON RECORD",
+        "11px",
+        "16px"
+      ],
+      [
+        "archive",
+        "",
+        "RACE ARCHIVE.",
+        "44px",
+        "38.72px"
+      ],
+      [
+        "archive",
+        "arc-track",
+        "Sim Rush Week 7",
+        "42px",
+        "37.8px"
+      ],
+      [
+        "archive",
+        "arc-table-head mono",
+        "POSPILOTRACE MARKSTIMEPOINTS",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "kick mono",
+        "06 / THE LEGACY",
+        "11px",
+        "16px"
+      ],
+      [
+        "hall-of-fame",
+        "",
+        "HALL OF FAME.",
+        "48px",
+        "42.24px"
+      ],
+      [
+        "",
+        "hof-honors-head mono",
+        "SEASON HONOR ROLL6 ADDITIONAL HONORS",
+        "11px",
+        "16px"
+      ],
+      [
+        "",
+        "band-kick",
+        "DRH // YOUR MOVE",
+        "10px",
+        "normal"
+      ]
+    ]
+  },
+  "note": "After survey precedes final specificity refinement for Official Challenges kicker and tags; final regression results are separate."
+}

@@ -1,0 +1,566 @@
+{
+  "source": "DRH Design Method v1.2 §§6.1–6.5",
+  "removed_old_token_declarations": 24,
+  "scale": {
+    "micro": [
+      "10px",
+      "14px"
+    ],
+    "label": [
+      "11px",
+      "16px"
+    ],
+    "small": [
+      "12px",
+      "18px"
+    ],
+    "body": [
+      "14px",
+      "22px"
+    ],
+    "body-lg": [
+      "16px",
+      "25px"
+    ],
+    "h3": [
+      "20px",
+      "24px"
+    ],
+    "h2": [
+      "clamp(28px, 4vw, 48px)",
+      "1"
+    ],
+    "stat": [
+      "clamp(32px, 6vw, 72px)",
+      "0.95"
+    ],
+    "hero": [
+      "clamp(48px, 10vw, 144px)",
+      "0.88"
+    ]
+  },
+  "groups": [
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        ".top-nav .hud-tele span",
+        ".top-nav .hud-tele b",
+        ".top-nav .nav-links a",
+        "#drh-feed-badge",
+        "#mobile-nav-toggle",
+        "#hero .drh-hero-brand .drh-broadcast-mark",
+        "#hero .drh-hero-brand .drh-broadcast-freq",
+        "#hero .fl-kick",
+        "#hero .fl-meta",
+        "#hero .hero-bar>span",
+        "#hero #hero-radio .rd-top",
+        "#hero #hero-radio .rd-tag",
+        "#hero #hero-radio .rd-date",
+        "#hero #hero-radio .rd-track",
+        ".kick",
+        ".pc-kick",
+        ".rc-kick",
+        ".ec-kick",
+        ".ph-kick",
+        ".ph-meta",
+        ".eml-kick",
+        ".mc-kick",
+        ".band-kick",
+        ".cb-label",
+        ".tag",
+        ".it-k",
+        ".rc-cd-l",
+        ".rc-registry-state",
+        ".rc-pre",
+        ".drh-radio-head",
+        ".drh-radio-head time",
+        ".drh-intel-tag",
+        "#timing #lb-head>span",
+        "#timing #live-class-tag",
+        "#timing #live-updated",
+        "#timing .drh-timing-context",
+        "#challenges .ch-paddock .riv-card .riv-tag",
+        "#challenges .ch-paddock .riv-card .riv-opened-tag",
+        ".ch-meta",
+        ".spot-k",
+        ".dr-empty-kicker",
+        ".tf-meta",
+        "#championship .ch-two-way .ch-points span",
+        "#championship .ch-two-way .ch-gap-lab",
+        "#championship .ch-points span",
+        "#championship .ch-gap-lab",
+        "#ch-round-state",
+        ".arc-season",
+        ".arc-lab",
+        ".arc-round",
+        ".arc-date",
+        ".arc-results-count",
+        ".arc-table-head",
+        "#archive .arc-row-badge",
+        ".hof-season",
+        ".hof-honors-head",
+        ".hof-ledger-scope",
+        ".hof-winner-top",
+        ".hof-winner-foot",
+        ".hof-speed-top",
+        ".hof-ledger-value span",
+        ".hof-winner-score span",
+        ".hof-speed-track",
+        "#drawer .dr-h",
+        "#drawer .dr-sub",
+        "#drawer .rd-head",
+        "#drawer .dr-quad",
+        "#drawer .drwa-head",
+        "#onboard-modal .ob-k",
+        ".progress-note"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#hero #onboard-open.hero-cta",
+        "#track-reveal #rc-btn",
+        "#timing #lt-tabs .lt-tab",
+        "#timing #lb-more",
+        "#archive .arc-more",
+        "#archive .arc-week",
+        "#drawer .dr-share",
+        "#onboard-modal .ob-foot a",
+        ".band-cta",
+        ".foot-links a",
+        "#back-top",
+        "#retry-btn",
+        ".show-more",
+        ".pills button"
+      ]
+    },
+    {
+      "role": "small",
+      "family": "data",
+      "weight": 400,
+      "selectors": [
+        "#hero .hero-bar b",
+        "#hero #fl-track",
+        "#event-countdown #cd-date",
+        "#timing .lb-row .qd",
+        "#timing .lb-row .season-sub",
+        "#timing .lb-row .lb-no-award",
+        "#hof-period",
+        "#hof-export",
+        ".progress-legend>span",
+        ".dr-spark-meta",
+        ".hof-holder-value"
+      ]
+    },
+    {
+      "role": "micro",
+      "family": "data",
+      "weight": 400,
+      "selectors": [
+        "#hof-source",
+        ".dr-empty-note",
+        "footer .foot-l .t",
+        ".drh-broadcast-hud__top",
+        "#toast-ic",
+        "#toast-tx"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#timing #lb-body .lb-row .lb-award.lb-award--title",
+        "#timing .lb-row .lb-award",
+        "#lb-progression .progress-chart svg text"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#timing #lb-body .lb-row > :is(.rk,.gap,.percent,.val)",
+        "#archive .arc-row .r",
+        "#archive .arc-row .t",
+        "#archive .arc-row .pt",
+        "#drawer .dl-from",
+        "#drawer .dl-to",
+        "#drawer .dl-pct",
+        "#drawer .form-chip",
+        "#drawer .dr-week .mono",
+        "#rc-registry-track",
+        "#rc-registry-class",
+        "#rc-registry-field",
+        "#rc-registry-status"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "body",
+      "weight": 700,
+      "selectors": [
+        "#timing #lb-body .lb-row .nm",
+        "#archive .arc-row .arc-pilot-name",
+        "#challenges .ch-paddock .riv-card .nm",
+        "#drawer .drwa-title",
+        "#drawer .dl-head"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#drawer .dr-target-detail",
+        "#drawer .dr-badge",
+        "#drawer .drwa-sub",
+        "#drawer .drwa-count",
+        "#drawer .dr-stat .s",
+        "#drawer .rr-sub",
+        "#onboard-modal .ob-step",
+        ".band-sub",
+        ".dr-empty",
+        ".dr-empty p",
+        ".arc-empty p",
+        ".hof-empty p"
+      ]
+    },
+    {
+      "role": "small",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#drawer .dr-stat .k",
+        "#drawer .drwa-meta",
+        "#drawer .dr-target-extra",
+        "#drawer .dl-sub"
+      ]
+    },
+    {
+      "role": "body-lg",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#hero .hero-sub",
+        "#hero #hero-radio .rd-text",
+        "#track-reveal .rc-copy",
+        "#timing .section-head p",
+        "#challenges .section-head p",
+        "#championship .tf-opener p",
+        "#archive .arc-opener p",
+        "#hall-of-fame .hof-opener p",
+        ".drh-radio-item .drh-radio-text",
+        "#track-reveal .drh-radio-item .drh-radio-text",
+        "#timing .drh-radio-item .drh-radio-text",
+        "#challenges .drh-radio-item .drh-radio-text",
+        "#drawer .rd-note",
+        ".spot-s",
+        ".ch-paddock-head p"
+      ]
+    },
+    {
+      "role": "h3",
+      "family": "display",
+      "weight": 800,
+      "selectors": [
+        "#timing .pc-h",
+        "#challenges .card-head h3",
+        "#challenges .ch-paddock .card-head h3",
+        "#championship .tf-h",
+        "#championship .ch-contender .ch-name",
+        "#championship .ch-two-way .ch-name",
+        "#championship .ch-contender--leader .ch-name",
+        "#hall-of-fame .hof-ledger-title",
+        "#hall-of-fame .hof-holder-name",
+        ".progress-chart h4",
+        ".ec-name",
+        "#onboard-modal .ob-t",
+        "#drawer .dr-name",
+        "#challenges .dr-empty--duel>b",
+        "#challenges .dr-empty--archive>b"
+      ]
+    },
+    {
+      "role": "h2",
+      "family": "display",
+      "weight": 900,
+      "selectors": [
+        "#timing .section-head h2",
+        "#challenges .section-head h2",
+        "#championship .tf-display",
+        "#archive .arc-opener h2",
+        "#hall-of-fame .hof-opener h2",
+        "#track-reveal .rc-title",
+        "#archive .arc-track",
+        ".ph-title",
+        ".eml-title",
+        "#hero .fl-name",
+        "#challenges .spot-v",
+        "#hall-of-fame .hof-winner-names",
+        "#hall-of-fame .hof-speed-name",
+        "#archive .aw-main .aw-name"
+      ]
+    },
+    {
+      "role": "hero",
+      "family": "display",
+      "weight": 900,
+      "selectors": [
+        "#hero h1.hero-title",
+        "#hero .hero-title",
+        ".band-title"
+      ]
+    },
+    {
+      "role": "stat",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#hero .fl-time",
+        "#event-countdown #cd-digits",
+        "#archive .arc-index b",
+        "#hall-of-fame .hof-winner-score b",
+        "#hall-of-fame .hof-speed-value",
+        "#hall-of-fame .hof-winner-speed-value",
+        "#hof-honor-count",
+        "#drawer .dr-target-value",
+        "#championship .ch-two-way .ch-gap-num",
+        "#championship .ch-gap-num"
+      ]
+    },
+    {
+      "role": "h3",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#championship .ch-two-way .ch-points b",
+        "#championship .ch-points b",
+        "#championship .ch-contender--leader .ch-points b",
+        "#championship .itile b",
+        "#timing .intel-grid .itile b",
+        "#challenges .ch-paddock .riv-card .riv-gap",
+        "#archive .arc-stats b",
+        "#hall-of-fame .hof-ledger-value b",
+        "#drawer .dr-stat .v"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#drawer .dr-week .wk",
+        "#drawer .dr-title",
+        "#drawer .dr-chips",
+        ".riv-vs",
+        ".rc-video-caption",
+        ".rc-media-label"
+      ]
+    },
+    {
+      "role": "small",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#timing .lb-row .pav",
+        "#archive .arc-row .pav",
+        "#championship .ch-avatar .pav",
+        "#championship .ch-two-way .ch-avatar .pav",
+        "#championship .ch-three-way .ch-avatar .pav"
+      ]
+    },
+    {
+      "role": "h3",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#challenges .ch-paddock .riv-card .pav",
+        "#hall-of-fame .hof-holder>.pav",
+        "#hall-of-fame .hof-winner-identity>.pav",
+        "#drawer .dr-avatar",
+        "#drawer .dr-close",
+        "#onboard-modal .dr-close"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#track-reveal .rc-registry-strip small",
+        "#track-reveal .rc-accessible-title",
+        "#championship .tf-meta",
+        "#archive .arc-season",
+        "#archive .arc-lab",
+        "#archive .arc-round",
+        "#archive .arc-date",
+        "#archive .arc-results-count",
+        "#archive .arc-recs-wrap",
+        "#archive .arc-index>div>span",
+        "#archive .arc-selected-meta span",
+        "#hall-of-fame .hof-season",
+        "#hall-of-fame .hof-ledger-scope",
+        "#hall-of-fame .hof-ledger-value span",
+        "#hall-of-fame .hof-registry span",
+        "#hall-of-fame .hof-winner-score span",
+        "#challenges .dr-empty--duel .dr-empty-kicker",
+        "#challenges .ch-top .kick",
+        "#challenges .ch-paddock .card-head .tag",
+        "#challenges .drh-official-active .card-head .tag",
+        "#challenges .drh-official-resolved .card-head .tag",
+        "#drawer .dr-next-target .rd-head",
+        "#onboard-modal .ob-n",
+        ".drh-radio-item .drh-radio-head",
+        ".drh-radio-intel-inline .drh-radio-head",
+        "#timing .progress-chart h4"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#challenges .dr-empty--duel>p",
+        "#challenges .dr-empty--archive>p",
+        "#onboard-modal .ob-step>span:not(.ob-n)",
+        "#drawer .dr-week",
+        "#drawer .dr-duel"
+      ]
+    },
+    {
+      "role": "body-lg",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-s",
+        "#challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child .spot-s",
+        "#challenges .ch-paddock .drh-breakthrough-panel .spot-item:nth-child(n+2) .spot-s"
+      ]
+    },
+    {
+      "role": "h2",
+      "family": "display",
+      "weight": 900,
+      "selectors": [
+        "#challenges .ch-card .ch-top h2",
+        "#challenges .ch-paddock .drh-breakthrough-panel .spot-item:first-child .spot-v"
+      ]
+    },
+    {
+      "role": "h3",
+      "family": "display",
+      "weight": 800,
+      "selectors": [
+        "#event-countdown .ec-name",
+        "#challenges .ch-paddock .drh-breakthrough-panel .spot-item:nth-child(n+2) .spot-v"
+      ]
+    },
+    {
+      "role": "stat",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#hall-of-fame .hof-registry>div:first-child b"
+      ]
+    },
+    {
+      "role": "small",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#hall-of-fame .hof-registry b:not(#hof-honor-count)",
+        "#archive .arc-row-badge em"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#event-countdown .rc-cd-l",
+        "#track-reveal .rc-registry-state",
+        "#track-reveal .rc-registry-state span",
+        "#track-reveal .rc-registry-state b",
+        "#track-reveal .rc-pre",
+        "#track-reveal .kick .sec-no",
+        "#track-reveal .section-head .kick .sec-no",
+        "#timing .lc-foot",
+        "#championship .ch-registry",
+        "#archive .arc-event-meta",
+        "#archive #arc-round",
+        "#archive #arc-date",
+        "#archive #arc-recs-wrap",
+        "#archive .arc-class-h",
+        "#archive #arc-results-count",
+        ".drh-radio-item:not(.drh-radio-waiting) .drh-radio-head>span:first-child",
+        "#challenges .ch-paddock .drh-radio-item:not(.drh-radio-waiting) .drh-radio-head>span:first-child",
+        "#challenges .ch-paddock .riv-card .riv-vs",
+        "#drawer .quest-top .mono"
+      ]
+    },
+    {
+      "role": "micro",
+      "family": "data",
+      "weight": 400,
+      "selectors": [
+        "#challenges .dr-empty--duel .dr-empty-note"
+      ]
+    },
+    {
+      "role": "body-lg",
+      "family": "body",
+      "weight": 400,
+      "selectors": [
+        "#challenges .ch-paddock-head p"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "body",
+      "weight": 600,
+      "selectors": [
+        "#drawer .quest-top b"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#drawer .dl-flow span:not([class])",
+        "#drawer .dl-values span:not([class])"
+      ]
+    },
+    {
+      "role": "label",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#archive .arc-stats>span"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "data",
+      "weight": 700,
+      "selectors": [
+        "#drawer .dl-row>span:not([class])",
+        "#drawer .rr-head>.mono"
+      ]
+    },
+    {
+      "role": "body",
+      "family": "body",
+      "weight": 600,
+      "selectors": [
+        "#drawer .rr-head>span:not(.mono)"
+      ]
+    }
+  ],
+  "note": "Explicit role mapping; unvisited dynamic states and external fonts require verification."
+}

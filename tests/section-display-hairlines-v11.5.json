@@ -1,0 +1,1179 @@
+{
+  "baseline": "v11.4",
+  "displaySizeReference": "v11.3",
+  "fixture": "Week 8 actual export, simulated fetch transport",
+  "method": "DRH Design Method v1.2 §§6.2–6.3, 7.4, 14.6",
+  "limitations": [
+    "External network blocked in local harness; fallback fonts, no live playback or gateway verification.",
+    "Computed border and pseudo-line inventory is not exhaustive for unvisited dynamic states or all background-image/gradient lines.",
+    "Exact v11.3 display-opener sizes are scoped user-requested exceptions to the §6.2 Section token; line-height and tracking use the canonical display tokens.",
+    "Timing heading on narrower viewports remains on its v11.4 Section token, since v11.3 used a compact label or hid it there.",
+    "Long headings can wrap at narrow widths instead of clipping.",
+    "Existing boundary and functional line sources are preserved; no complete separately approved hairline whitelist is present in the inspected files."
+  ],
+  "checks": [
+    {
+      "viewportWidth": 1440,
+      "restoredTitles": [
+        {
+          "selector": "#track-reveal .rc-title",
+          "v11.3": "80.64px",
+          "v11.4": "48px",
+          "v11.5": "80.64px",
+          "width": 391.84375,
+          "scrollWidth": 392,
+          "height": 177.90625
+        },
+        {
+          "selector": "#timing .section-head h2",
+          "v11.3": "89.28px",
+          "v11.4": "48px",
+          "v11.5": "89.28px",
+          "width": 773.71875,
+          "scrollWidth": 774,
+          "height": 157.125
+        },
+        {
+          "selector": "#challenges .ch-card .ch-top h2",
+          "v11.3": "89.28px",
+          "v11.4": "48px",
+          "v11.5": "89.28px",
+          "width": 887.6875,
+          "scrollWidth": 888,
+          "height": 157.125
+        },
+        {
+          "selector": "#championship .tf-display",
+          "v11.3": "112.32px",
+          "v11.4": "48px",
+          "v11.5": "112.32px",
+          "width": 887.6875,
+          "scrollWidth": 888,
+          "height": 98.828125
+        },
+        {
+          "selector": "#archive .arc-opener h2",
+          "v11.3": "112.32px",
+          "v11.4": "48px",
+          "v11.5": "112.32px",
+          "width": 887.6875,
+          "scrollWidth": 888,
+          "height": 98.828125
+        },
+        {
+          "selector": "#hall-of-fame .hof-opener h2",
+          "v11.3": "115.2px",
+          "v11.4": "48px",
+          "v11.5": "115.2px",
+          "width": 1343.53125,
+          "scrollWidth": 1344,
+          "height": 101.375
+        }
+      ],
+      "lineSourcesBefore": 74,
+      "lineSourcesAfter": 67,
+      "removedLineSources": [
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "ch-top",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "1343.53px",
+          "ph": "141px",
+          "width": 1343.53125,
+          "height": 141,
+          "y": 3305.578125
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1) > div.sh-left:nth-child(1) > div.kick:nth-child(2)::before",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "kick",
+          "p": "::before",
+          "b": {},
+          "pseudoLine": true,
+          "bg": "rgb(34, 211, 238)",
+          "pw": "32px",
+          "ph": "2px",
+          "width": 89.953125,
+          "height": 16,
+          "y": 3305.578125
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.drh-official-pair:nth-child(4) > div.card.drh-official-active:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "619.766px",
+          "ph": "64px",
+          "width": 619.765625,
+          "height": 64,
+          "y": 3510.578125
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.card.drh-breakthrough-panel:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "rgba(10, 10, 15, 0.2)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "403.344px",
+          "ph": "101px",
+          "width": 403.34375,
+          "height": 101,
+          "y": 4117.578125
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.drh-rivalry-column:nth-child(2) > div.card.drh-rivalry-panel:nth-child(2) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.72 0.075 165 / 0.34)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "574.312px",
+          "ph": "72px",
+          "width": 574.3125,
+          "height": 72,
+          "y": 4117.578125
+        },
+        {
+          "key": "#timing > div.section-head:nth-child(3)",
+          "section": "timing",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "1343.53px",
+          "ph": "149px",
+          "width": 1343.53125,
+          "height": 149,
+          "y": 2016.578125
+        },
+        {
+          "key": "#track-reveal > div.section-head.rc-registry-head:nth-child(3)",
+          "section": "track-reveal",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head rc-registry-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "1343.53px",
+          "ph": "64px",
+          "width": 1343.53125,
+          "height": 64,
+          "y": 1221.15625
+        }
+      ],
+      "newLineSources": [],
+      "documentScrollWidth": 1440
+    },
+    {
+      "viewportWidth": 1024,
+      "restoredTitles": [
+        {
+          "selector": "#track-reveal .rc-title",
+          "v11.3": "57.344px",
+          "v11.4": "40.96px",
+          "v11.5": "57.344px",
+          "width": 480.8125,
+          "scrollWidth": 481,
+          "height": 86.453125
+        },
+        {
+          "selector": "#challenges .ch-card .ch-top h2",
+          "v11.3": "71.68px",
+          "v11.4": "40.96px",
+          "v11.5": "71.68px",
+          "width": 928,
+          "scrollWidth": 928,
+          "height": 63.078125
+        },
+        {
+          "selector": "#championship .tf-display",
+          "v11.3": "79.872px",
+          "v11.4": "40.96px",
+          "v11.5": "79.872px",
+          "width": 960,
+          "scrollWidth": 960,
+          "height": 70.28125
+        },
+        {
+          "selector": "#archive .arc-opener h2",
+          "v11.3": "79.872px",
+          "v11.4": "40.96px",
+          "v11.5": "79.872px",
+          "width": 960,
+          "scrollWidth": 960,
+          "height": 70.28125
+        },
+        {
+          "selector": "#hall-of-fame .hof-opener h2",
+          "v11.3": "81.92px",
+          "v11.4": "40.96px",
+          "v11.5": "81.92px",
+          "width": 960,
+          "scrollWidth": 960,
+          "height": 72.078125
+        }
+      ],
+      "lineSourcesBefore": 74,
+      "lineSourcesAfter": 66,
+      "removedLineSources": [
+        {
+          "key": "#archive > div.arc-browser:nth-child(2) > div.arc-index:nth-child(1)",
+          "section": "archive",
+          "tag": "DIV",
+          "id": "",
+          "cls": "arc-index",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "960px",
+          "ph": "291.359px",
+          "width": 960,
+          "height": 291.359375,
+          "y": 7283.1875
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "ch-top",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "960px",
+          "ph": "133.953px",
+          "width": 960,
+          "height": 133.953125,
+          "y": 3430.65625
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1) > div.sh-left:nth-child(1) > div.kick:nth-child(2)::before",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "kick",
+          "p": "::before",
+          "b": {},
+          "pseudoLine": true,
+          "bg": "rgb(34, 211, 238)",
+          "pw": "32px",
+          "ph": "2px",
+          "width": 234.625,
+          "height": 16,
+          "y": 3430.65625
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.drh-official-pair:nth-child(4) > div.card.drh-official-active:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "520px",
+          "ph": "64px",
+          "width": 520,
+          "height": 64,
+          "y": 3776.609375
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.card.drh-breakthrough-panel:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "rgba(10, 10, 15, 0.2)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "960px",
+          "ph": "72px",
+          "width": 960,
+          "height": 72,
+          "y": 4417.609375
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.drh-rivalry-column:nth-child(2) > div.card.drh-rivalry-panel:nth-child(2) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.72 0.075 165 / 0.34)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "960px",
+          "ph": "72px",
+          "width": 960,
+          "height": 72,
+          "y": 4914.5625
+        },
+        {
+          "key": "#timing > div.section-head:nth-child(3)",
+          "section": "timing",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "960px",
+          "ph": "57.9531px",
+          "width": 960,
+          "height": 57.953125,
+          "y": 2233.703125
+        },
+        {
+          "key": "#track-reveal > div.section-head.rc-registry-head:nth-child(3)",
+          "section": "track-reveal",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head rc-registry-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "960px",
+          "ph": "101px",
+          "width": 960,
+          "height": 101,
+          "y": 1111.328125
+        }
+      ],
+      "newLineSources": [],
+      "documentScrollWidth": 1024
+    },
+    {
+      "viewportWidth": 768,
+      "restoredTitles": [
+        {
+          "selector": "#track-reveal .rc-title",
+          "v11.3": "48px",
+          "v11.4": "30.72px",
+          "v11.5": "48px",
+          "width": 402.578125,
+          "scrollWidth": 403,
+          "height": 78.234375
+        },
+        {
+          "selector": "#challenges .ch-card .ch-top h2",
+          "v11.3": "53.76px",
+          "v11.4": "30.72px",
+          "v11.5": "53.76px",
+          "width": 688,
+          "scrollWidth": 688,
+          "height": 47.3125
+        },
+        {
+          "selector": "#championship .tf-display",
+          "v11.3": "64px",
+          "v11.4": "30.72px",
+          "v11.5": "64px",
+          "width": 720,
+          "scrollWidth": 720,
+          "height": 56.3125
+        },
+        {
+          "selector": "#archive .arc-opener h2",
+          "v11.3": "64px",
+          "v11.4": "30.72px",
+          "v11.5": "64px",
+          "width": 720,
+          "scrollWidth": 720,
+          "height": 56.3125
+        },
+        {
+          "selector": "#hall-of-fame .hof-opener h2",
+          "v11.3": "64px",
+          "v11.4": "30.72px",
+          "v11.5": "64px",
+          "width": 720,
+          "scrollWidth": 720,
+          "height": 56.3125
+        }
+      ],
+      "lineSourcesBefore": 72,
+      "lineSourcesAfter": 64,
+      "removedLineSources": [
+        {
+          "key": "#archive > div.arc-browser:nth-child(2) > div.arc-index:nth-child(1)",
+          "section": "archive",
+          "tag": "DIV",
+          "id": "",
+          "cls": "arc-index",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "720px",
+          "ph": "260.766px",
+          "width": 720,
+          "height": 260.765625,
+          "y": 7963.578125
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "ch-top",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "720px",
+          "ph": "123.719px",
+          "width": 720,
+          "height": 123.71875,
+          "y": 4112.421875
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1) > div.sh-left:nth-child(1) > div.kick:nth-child(2)::before",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "kick",
+          "p": "::before",
+          "b": {},
+          "pseudoLine": true,
+          "bg": "rgb(34, 211, 238)",
+          "pw": "32px",
+          "ph": "2px",
+          "width": 234.625,
+          "height": 16,
+          "y": 4112.421875
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.drh-official-pair:nth-child(4) > div.card.drh-official-active:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "720px",
+          "ph": "64px",
+          "width": 720,
+          "height": 64,
+          "y": 4473.140625
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.card.drh-breakthrough-panel:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "rgba(10, 10, 15, 0.2)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "720px",
+          "ph": "72px",
+          "width": 720,
+          "height": 72,
+          "y": 5137.140625
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.drh-rivalry-column:nth-child(2) > div.card.drh-rivalry-panel:nth-child(2) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.72 0.075 165 / 0.34)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "720px",
+          "ph": "72px",
+          "width": 720,
+          "height": 72,
+          "y": 5648.859375
+        },
+        {
+          "key": "#timing > div.section-head:nth-child(3)",
+          "section": "timing",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "720px",
+          "ph": "47.7188px",
+          "width": 720,
+          "height": 47.71875,
+          "y": 2649.703125
+        },
+        {
+          "key": "#track-reveal > div.section-head.rc-registry-head:nth-child(3)",
+          "section": "track-reveal",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head rc-registry-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "720px",
+          "ph": "64px",
+          "width": 720,
+          "height": 64,
+          "y": 1489.984375
+        }
+      ],
+      "newLineSources": [],
+      "documentScrollWidth": 768
+    },
+    {
+      "viewportWidth": 390,
+      "restoredTitles": [
+        {
+          "selector": "#track-reveal .rc-title",
+          "v11.3": "48px",
+          "v11.4": "28px",
+          "v11.5": "48px",
+          "width": 350,
+          "scrollWidth": 350,
+          "height": 112.46875
+        },
+        {
+          "selector": "#challenges .ch-card .ch-top h2",
+          "v11.3": "50.7px",
+          "v11.4": "28px",
+          "v11.5": "50.7px",
+          "width": 350,
+          "scrollWidth": 350,
+          "height": 89.21875
+        },
+        {
+          "selector": "#championship .tf-display",
+          "v11.3": "42.9px",
+          "v11.4": "28px",
+          "v11.5": "42.9px",
+          "width": 350,
+          "scrollWidth": 350,
+          "height": 37.75
+        },
+        {
+          "selector": "#archive .arc-opener h2",
+          "v11.3": "46.8px",
+          "v11.4": "28px",
+          "v11.5": "46.8px",
+          "width": 350,
+          "scrollWidth": 350,
+          "height": 41.171875
+        },
+        {
+          "selector": "#hall-of-fame .hof-opener h2",
+          "v11.3": "50.7px",
+          "v11.4": "28px",
+          "v11.5": "50.7px",
+          "width": 350,
+          "scrollWidth": 350,
+          "height": 89.21875
+        }
+      ],
+      "lineSourcesBefore": 73,
+      "lineSourcesAfter": 64,
+      "removedLineSources": [
+        {
+          "key": "#archive > div.arc-browser:nth-child(2) > div.arc-index:nth-child(1)",
+          "section": "archive",
+          "tag": "DIV",
+          "id": "",
+          "cls": "arc-index",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "350px",
+          "ph": "248px",
+          "width": 350,
+          "height": 248,
+          "y": 8494.9375
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "ch-top",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "350px",
+          "ph": "145px",
+          "width": 350,
+          "height": 145,
+          "y": 4403.75
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1) > div.sh-left:nth-child(1) > div.kick:nth-child(2)::before",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "kick",
+          "p": "::before",
+          "b": {},
+          "pseudoLine": true,
+          "bg": "rgb(34, 211, 238)",
+          "pw": "32px",
+          "ph": "2px",
+          "width": 234.625,
+          "height": 16,
+          "y": 4403.75
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.drh-official-pair:nth-child(4) > div.card.drh-official-active:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "350px",
+          "ph": "64px",
+          "width": 350,
+          "height": 64,
+          "y": 4822.75
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.card.drh-breakthrough-panel:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "rgba(10, 10, 15, 0.2)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "350px",
+          "ph": "93px",
+          "width": 350,
+          "height": 93,
+          "y": 5371.75
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.drh-rivalry-column:nth-child(2) > div.card.drh-rivalry-panel:nth-child(2) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.72 0.075 165 / 0.34)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "350px",
+          "ph": "93px",
+          "width": 350,
+          "height": 93,
+          "y": 6158.75
+        },
+        {
+          "key": "#hall-of-fame > div.hof-opener:nth-child(1) > div.hof-registry.mono:nth-child(4) > div:nth-child(3)",
+          "section": "hall-of-fame",
+          "tag": "DIV",
+          "id": "",
+          "cls": "",
+          "p": null,
+          "b": {
+            "Top": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "171.625px",
+          "ph": "72px",
+          "width": 171.625,
+          "height": 72,
+          "y": 10081.328125
+        },
+        {
+          "key": "#timing > div.section-head:nth-child(3)",
+          "section": "timing",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "350px",
+          "ph": "29px",
+          "width": 350,
+          "height": 29,
+          "y": 2530.75
+        },
+        {
+          "key": "#track-reveal > div.section-head.rc-registry-head:nth-child(3)",
+          "section": "track-reveal",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head rc-registry-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "350px",
+          "ph": "64px",
+          "width": 350,
+          "height": 64,
+          "y": 1391.75
+        }
+      ],
+      "newLineSources": [],
+      "documentScrollWidth": 390
+    },
+    {
+      "viewportWidth": 320,
+      "restoredTitles": [
+        {
+          "selector": "#track-reveal .rc-title",
+          "v11.3": "48px",
+          "v11.4": "28px",
+          "v11.5": "48px",
+          "width": 280,
+          "scrollWidth": 280,
+          "height": 112.46875
+        },
+        {
+          "selector": "#challenges .ch-card .ch-top h2",
+          "v11.3": "44px",
+          "v11.4": "28px",
+          "v11.5": "44px",
+          "width": 280,
+          "scrollWidth": 280,
+          "height": 116.15625
+        },
+        {
+          "selector": "#championship .tf-display",
+          "v11.3": "40px",
+          "v11.4": "28px",
+          "v11.5": "40px",
+          "width": 280,
+          "scrollWidth": 280,
+          "height": 70.375
+        },
+        {
+          "selector": "#archive .arc-opener h2",
+          "v11.3": "44px",
+          "v11.4": "28px",
+          "v11.5": "44px",
+          "width": 280,
+          "scrollWidth": 280,
+          "height": 77.4375
+        },
+        {
+          "selector": "#hall-of-fame .hof-opener h2",
+          "v11.3": "48px",
+          "v11.4": "28px",
+          "v11.5": "48px",
+          "width": 280,
+          "scrollWidth": 280,
+          "height": 84.46875
+        }
+      ],
+      "lineSourcesBefore": 73,
+      "lineSourcesAfter": 64,
+      "removedLineSources": [
+        {
+          "key": "#archive > div.arc-browser:nth-child(2) > div.arc-index:nth-child(1)",
+          "section": "archive",
+          "tag": "DIV",
+          "id": "",
+          "cls": "arc-index",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "280px",
+          "ph": "248px",
+          "width": 280,
+          "height": 248,
+          "y": 9141.078125
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "ch-top",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "280px",
+          "ph": "173px",
+          "width": 280,
+          "height": 173,
+          "y": 4783.484375
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.ch-top:nth-child(1) > div.sh-left:nth-child(1) > div.kick:nth-child(2)::before",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "kick",
+          "p": "::before",
+          "b": {},
+          "pseudoLine": true,
+          "bg": "rgb(34, 211, 238)",
+          "pw": "32px",
+          "ph": "2px",
+          "width": 234.625,
+          "height": 16,
+          "y": 4783.484375
+        },
+        {
+          "key": "#challenges > div.card.ch-card:nth-child(2) > div.drh-official-pair:nth-child(4) > div.card.drh-official-active:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "280px",
+          "ph": "89px",
+          "width": 280,
+          "height": 89,
+          "y": 5296.484375
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.card.drh-breakthrough-panel:nth-child(1) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "rgba(10, 10, 15, 0.2)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "280px",
+          "ph": "93px",
+          "width": 280,
+          "height": 93,
+          "y": 5870.484375
+        },
+        {
+          "key": "#challenges > div.ch-paddock:nth-child(3) > div.drh-paddock-pair:nth-child(3) > div.drh-rivalry-column:nth-child(2) > div.card.drh-rivalry-panel:nth-child(2) > div.card-head:nth-child(1)",
+          "section": "challenges",
+          "tag": "DIV",
+          "id": "",
+          "cls": "card-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.72 0.075 165 / 0.34)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgb(13, 13, 19)",
+          "pw": "280px",
+          "ph": "93px",
+          "width": 280,
+          "height": 93,
+          "y": 6748.484375
+        },
+        {
+          "key": "#hall-of-fame > div.hof-opener:nth-child(1) > div.hof-registry.mono:nth-child(4) > div:nth-child(3)",
+          "section": "hall-of-fame",
+          "tag": "DIV",
+          "id": "",
+          "cls": "",
+          "p": null,
+          "b": {
+            "Top": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "171.625px",
+          "ph": "72px",
+          "width": 171.625,
+          "height": 72,
+          "y": 10865.46875
+        },
+        {
+          "key": "#timing > div.section-head:nth-child(3)",
+          "section": "timing",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "280px",
+          "ph": "29px",
+          "width": 280,
+          "height": 29,
+          "y": 2529.484375
+        },
+        {
+          "key": "#track-reveal > div.section-head.rc-registry-head:nth-child(3)",
+          "section": "track-reveal",
+          "tag": "DIV",
+          "id": "",
+          "cls": "section-head rc-registry-head",
+          "p": null,
+          "b": {
+            "Bottom": [
+              "1px",
+              "oklch(0.31 0.055 255 / 0.72)",
+              "solid"
+            ]
+          },
+          "pseudoLine": false,
+          "bg": "rgba(0, 0, 0, 0)",
+          "pw": "280px",
+          "ph": "64px",
+          "width": 280,
+          "height": 64,
+          "y": 1340.484375
+        }
+      ],
+      "newLineSources": [],
+      "documentScrollWidth": 320
+    }
+  ],
+  "normalMotion": 91,
+  "reducedMotion": 91
+}

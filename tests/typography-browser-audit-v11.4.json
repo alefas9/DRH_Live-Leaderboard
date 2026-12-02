@@ -1,0 +1,162 @@
+[
+  {
+    "width": 1440,
+    "state": "current",
+    "total": 376,
+    "matched": 376,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1440,
+    "state": "season",
+    "total": 362,
+    "matched": 362,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1440,
+    "state": "progression",
+    "total": 318,
+    "matched": 318,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1440,
+    "state": "drawer",
+    "total": 445,
+    "matched": 445,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1440,
+    "state": "onboard",
+    "total": 388,
+    "matched": 388,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1024,
+    "state": "current",
+    "total": 364,
+    "matched": 364,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1024,
+    "state": "season",
+    "total": 350,
+    "matched": 350,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1024,
+    "state": "progression",
+    "total": 306,
+    "matched": 306,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1024,
+    "state": "drawer",
+    "total": 433,
+    "matched": 433,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 1024,
+    "state": "onboard",
+    "total": 376,
+    "matched": 376,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 390,
+    "state": "current",
+    "total": 332,
+    "matched": 332,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 390,
+    "state": "season",
+    "total": 338,
+    "matched": 338,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 390,
+    "state": "progression",
+    "total": 290,
+    "matched": 290,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 390,
+    "state": "drawer",
+    "total": 401,
+    "matched": 401,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 390,
+    "state": "onboard",
+    "total": 344,
+    "matched": 344,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 320,
+    "state": "current",
+    "total": 332,
+    "matched": 332,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 320,
+    "state": "season",
+    "total": 338,
+    "matched": 338,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 320,
+    "state": "progression",
+    "total": 290,
+    "matched": 290,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 320,
+    "state": "drawer",
+    "total": 401,
+    "matched": 401,
+    "unmapped": [],
+    "mismatched": []
+  },
+  {
+    "width": 320,
+    "state": "onboard",
+    "total": 344,
+    "matched": 344,
+    "unmapped": [],
+    "mismatched": []
+  }
+]
