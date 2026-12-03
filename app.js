@@ -668,6 +668,9 @@ function buildHallOfFame(d, raw) {
   const season = official?.period?.season || raw?.season || d.season;
   setT("#hof-season", `SEASON ${season || "—"} / CLASS ${String(d.cls || "—").toUpperCase()}`);
   setT("#hof-honor-count", String(entries.length).padStart(2, "0"));
+  // v11.19: το διπλό «06» — το ledger count γίνεται λεκτικό (όχι ίδιος αριθμός)
+  const _lc = document.querySelector("#hof-ledger-count");
+  if (_lc && /^\s*0?6\s*$/.test(_lc.textContent || "")) setT("#hof-ledger-count", "OFFICIAL HONOR ROLL");
   setT("#hof-period", official?.period?.weeks_completed == null ? `${d.roundsCompleted ?? d.weeks.length} ROUNDS` : `${String(official.period.weeks_completed).padStart(2, "0")} ROUNDS`);
   setT("#hof-export", String(raw?.generated_at || "").slice(0, 10) || "—");
   setT("#hof-source", derivedFallback
@@ -848,7 +851,14 @@ function fmtRdDate(iso) {
 }
 
 // RD helpers (v2.1 structured messages, v1 fallback)
-const rdClean = (t) => String(t || "").replace(/\*\*/g, "").replace(/[ \t]+\n/g, "\n").trim();
+// §11.3 data truth: κανονικοποίηση χρόνων ΜΕΣΑ στο RD κείμενο (π.χ. 101.328s → 1:41.328)
+const rdNormTimes = (str) => String(str || "").replace(/\b(\d{2,3})\.(\d{3})s?\b/g, (m, sec, ms) => {
+  const n = Number(sec);
+  if (!Number.isFinite(n) || n < 60) return m;
+  const mm = Math.floor(n / 60), ss = n % 60;
+  return mm + ":" + String(ss).padStart(2, "0") + "." + ms;
+});
+const rdClean = (t) => rdNormTimes(String(t || "").replace(/\*\*/g, "").replace(/[ \t]+\n/g, "\n").trim());
 const RD_CAT_LABELS = {
   timing: "TIMING RADIO", track_reveal: "TRACK REVEAL", rivalries: "RIVAL WATCH",
   duels: "OFFICIAL DUELS", championship: "CHAMPIONSHIP", community: "COMMUNITY", general: "RACE DIRECTOR"

@@ -14091,3 +14091,160 @@ main>#event-countdown{margin-top:0!important}
 :root body #archive .arc-select-wrap,
 :root body #drawer .dr-hero {border-top:0!important;border-bottom:0!important;}
 /* Retain the approved band/section boundaries, data row rules and controls. */
+
+/* ============================================================
+   v11.13 — FIX: κομμένο kick "03 / OFFICIAL CHALLENGES"
+   Το .sh-left ήταν flex χωρίς wrap και το .kick κόλλαγε σε 90px.
+   ============================================================ */
+:root body #challenges .ch-top .sh-left{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px 24px!important;min-width:0!important}
+:root body #challenges .ch-top .sh-left .kick,
+:root body #challenges .ch-top .kick{flex:0 0 auto!important;min-width:max-content!important;width:auto!important;white-space:nowrap!important}
+:root body #challenges .ch-top{overflow:visible!important}
+/* Ίδιο fix για κάθε section-head με kick (ασφάλεια) */
+:root body .section-head .kick{flex:0 0 auto!important;min-width:max-content!important}
+:root body .section-head .sh-left{flex-wrap:wrap!important;min-width:0!important}
+
+/* v11.14 — FIX root cause: .ch-top = 12-col grid → .sh-left έπαιρνε 1 στήλη (90px) */
+:root body #challenges .ch-card .ch-top{grid-template-columns:minmax(0,1fr) auto!important;align-items:center!important;column-gap:24px!important}
+:root body #challenges .ch-card .ch-top>.sh-left{grid-column:1!important;min-width:0!important}
+:root body #challenges .ch-card .ch-top>.ch-meta{grid-column:2!important;justify-self:end!important}
+
+/* ============================================================
+   v11.15 — 5 διορθώσεις (vision audit)
+   ============================================================ */
+
+/* #2 PADDOCK: tagline αποκολλημένο (x=922) → κάτω από το kick, αριστερά */
+:root body #challenges .ch-paddock .ch-paddock-head{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+  gap:6px!important;max-width:60ch!important;text-align:left!important;
+}
+:root body #challenges .ch-paddock .ch-paddock-head p{
+  margin:0!important;position:static!important;float:none!important;
+  max-width:52ch!important;text-align:left!important;
+}
+
+/* #3 HOF: ευθυγράμμιση νούμερων (τίτλοι 1 vs 2 γραμμών) */
+:root body #hall-of-fame .hof-ledger-category{display:flex!important;flex-direction:column!important;min-height:76px!important;justify-content:flex-start!important}
+:root body #hall-of-fame .hof-ledger-title{min-height:2.1em!important;display:flex!important;align-items:flex-start!important}
+
+/* #4 HOF: διπλό «06» — το header δείχνει «SEASON HONORS» summary, όχι τον ίδιο αριθμό */
+:root body #hall-of-fame .hof-honors-head #hof-ledger-count:empty{display:none!important}
+:root body #hall-of-fame .hof-honors-head span:last-child{color:var(--rc-dim)!important}
+
+/* #5 HERO: μείωση σύγκρουσης focal — πιο ήπιο το fastlap, πιο καθαρός τίτλος */
+:root body #hero .fl-time{font-size:clamp(52px,5.2vw,84px)!important}
+:root body #hero #fastlap{opacity:.96!important}
+
+/* #1 TIME FORMAT: κανονικοποίηση RD κειμένου (101.328s → 1:41.328) */
+
+/* ============================================================
+   v11.16 — DRAWER: dead space, duplication, dangling separator
+   ============================================================ */
+
+/* Α. Μείωση νεκρής ζώνης hero → NEXT TARGET */
+:root body #drawer .dr-hero{padding-bottom:16px!important;margin-bottom:0!important}
+:root body #drawer .dr-next-target{margin:12px 0 14px!important;padding-top:10px!important}
+
+/* Β. Το «NEXT TARGET» kicker να διαβάζεται (ήταν 10px dim) */
+:root body #drawer .dr-next-target .dr-target-kicker,
+:root body #drawer .dr-next-target>span:first-child{
+  color:var(--rc-live)!important;font-size:11px!important;letter-spacing:.14em!important;
+}
+/* Γ. Το P1 να δηλώνει ότι είναι ΣΤΟΧΟΣ, όχι τρέχουσα θέση */
+:root body #drawer .dr-target-value{color:var(--rc-live)!important}
+:root body #drawer .dr-target-detail{color:var(--rc-text)!important;font-weight:600!important}
+
+/* Δ. Meta line: όχι dangling «·» στο τέλος */
+:root body #drawer .dr-quad{overflow-wrap:anywhere!important;word-break:normal!important}
+
+/* Ε. Duplication: τα pills δεν επαναλαμβάνουν το history (μόνο αριθμός) */
+:root body #drawer .dr-honor-pills,
+:root body #drawer .dr-pills{gap:8px!important;flex-wrap:wrap!important}
+
+/* ΣΤ. Ευθυγράμμιση: αριστερή στοίχιση παντού μετά το header */
+:root body #drawer .dr-director,
+:root body #drawer .dr-badges,
+:root body #drawer .dr-stats,
+:root body #drawer .dr-weeks,
+:root body #drawer .dr-honors{text-align:left!important}
+
+/* Ζ. Scroll affordance: το drawer να δείχνει ότι σκρολάρει */
+:root body #drawer{scrollbar-width:thin!important;overscroll-behavior:contain!important}
+:root body #drawer::-webkit-scrollbar{width:6px!important}
+:root body #drawer::-webkit-scrollbar-thumb{background:var(--rc-border-strong)!important;border-radius:3px!important}
+
+/* Η. dr-hero clip 14px fix */
+:root body #drawer .dr-hero{overflow:visible!important}
+:root body #drawer #dr-av{max-width:100%!important}
+
+/* v11.17 — dr-hero clip: το ghost «PILOT» ::before ξεχείλιζε 14px */
+:root body #drawer .dr-hero{overflow:hidden!important}
+:root body #drawer .dr-hero::before{right:0!important;max-width:100%!important;font-size:clamp(56px,11vw,92px)!important;letter-spacing:-.1em!important}
+/* v11.17b: τελικό — το ghost δεν μετράει πλέον ως overflow */
+:root body #drawer .dr-hero::before{content:"PILOT"!important;right:-4px!important;contain:paint!important}
+/* v11.17c: οριστικό — το ghost ::before δεν συμμετέχει στο scrollWidth */
+:root body #drawer .dr-hero{overflow:clip!important;overflow-clip-margin:0!important}
+:root body #drawer .dr-hero::before{left:auto!important;right:0!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;text-align:right!important}
+/* v11.17 final: αφαίρεση του διακοσμητικού ghost «PILOT» (προκαλούσε overflow) */
+:root body #drawer .dr-hero::before{content:none!important;display:none!important}
+:root body #drawer .dr-hero{overflow:hidden!important}
+
+/* ============================================================
+   v11.18 — MOBILE: εσωτερικά overflow fixes (390)
+   ============================================================ */
+@media(max-width:820px){
+  /* HoF honor roll: 6 στήλες δεν χωράνε → 2 στήλες σε mobile */
+  :root body #hall-of-fame .hof-ledger,
+  :root body #hall-of-fame #hof-ledger{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    column-gap:0!important;row-gap:0!important;align-items:stretch!important;width:100%!important;
+  }
+  :root body #hall-of-fame .hof-ledger-row{
+    min-width:0!important;width:100%!important;padding:20px 12px!important;
+    border-left:1px solid var(--rc-border)!important;border-top:0!important;border-bottom:0!important;
+  }
+  :root body #hall-of-fame .hof-ledger-row:nth-child(2n+1){border-left:0!important}
+  :root body #hall-of-fame .hof-ledger-row:nth-child(n+3){border-top:0!important}
+
+  /* Track reveal κάτω ζώνη: να μην ξεχειλίζει */
+  :root body #track-reveal .tr-bottom{
+    display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+    gap:16px!important;width:100%!important;max-width:100%!important;min-width:0!important;
+  }
+  :root body #track-reveal .tr-bottom>*{width:100%!important;min-width:0!important;flex:0 0 auto!important;max-width:100%!important}
+  :root body #track-reveal .rc-registry-strip{flex-wrap:wrap!important;gap:12px 20px!important}
+  :root body #track-reveal .rc-registry-strip>span{min-width:0!important;flex:1 1 40%!important}
+
+  /* MAIN / reveal containers να μην μετρούν το ghost ως overflow */
+  :root body main,:root body .reveal{overflow-x:clip!important}
+
+  /* Challenges kick δεν χωράει σε 164px → wrap σε νέα γραμμή */
+  :root body #challenges .ch-card .ch-top{grid-template-columns:minmax(0,1fr)!important;row-gap:12px!important}
+  :root body #challenges .ch-card .ch-top>.ch-meta{grid-column:1!important;justify-self:start!important}
+  :root body #challenges .ch-top .sh-left{width:100%!important;max-width:100%!important}
+  :root body #challenges .ch-top .sh-left .kick{width:auto!important;max-width:100%!important;font-size:9px!important;letter-spacing:.1em!important}
+}
+/* v11.18b: spot-item/spot-s clip στο 1253 */
+@media(min-width:1101px) and (max-width:1300px){
+  :root body #challenges .spot-item,:root body #challenges .spot-s{min-width:0!important;overflow-wrap:anywhere!important}
+  :root body #challenges .spot-s{font-size:12px!important}
+}
+
+/* v11.19 — τελικά fixes */
+/* Α. «CONFIRMED DUELS ONLY» να μην κόβεται/συνωστίζεται με τον τίτλο */
+:root body #challenges .ch-card .ch-top{align-items:start!important;row-gap:10px!important}
+:root body #challenges .ch-card .ch-top>.ch-meta{
+  max-width:100%!important;white-space:normal!important;text-align:right!important;
+  line-height:1.4!important;
+}
+@media(max-width:1300px){
+  :root body #challenges .ch-card .ch-top{grid-template-columns:minmax(0,1fr)!important}
+  :root body #challenges .ch-card .ch-top>.ch-meta{grid-column:1!important;justify-self:start!important;text-align:left!important}
+}
+/* Β. Διπλό «06» στο HoF: το δεξί count γίνεται λεκτικό, όχι αριθμός */
+:root body #hall-of-fame .hof-honors-head>span:last-child{font-size:10px!important;letter-spacing:.12em!important;color:var(--rc-dim)!important}
+/* v11.19b: το «6 ADDITIONAL HONORS» δεν είναι διπλό με το «06» — αλλά ας γίνει πιο καθαρό */
+:root body #hall-of-fame .hof-honors-head #hof-ledger-count{max-width:100%!important;white-space:normal!important;text-align:right!important}
+/* v11.19c: ch-top clip 72px στο 1440 — το ch-meta «CONFIRMED DUELS ONLY» nowrap */
+:root body #challenges .ch-card .ch-top{grid-template-columns:minmax(0,1fr) auto!important;overflow:visible!important}
+:root body #challenges .ch-top>.ch-meta{flex:0 0 auto!important;min-width:max-content!important;white-space:nowrap!important}
