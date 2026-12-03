@@ -1122,27 +1122,24 @@ function buildDuels(raw, d) {
     html += `<div class="duel-sep">🏁 ΟΛΟΚΛΗΡΩΜΕΝΑ</div>`;
     html += resShow.map(p => {
       const w = p.winner || duelWinner(p);
-      const noA = p.best_time_a == null, noB = p.best_time_b == null;
-      const walkover = w && (noA || noB);
-      const noFlight = t => t == null
-        ? `<span class="duel-no-flight">ΔΕΝ ΞΑΝΑΠΕΤΑΞΕ</span>`
-        : fmtTime(t);
-      return `
-      <div class="duel done">
-        <div class="who">
-          ${avHtml(p.pilot_a)}
-          <div class="n${w === p.pilot_a ? " w" : ""}"><span class="nm" data-pilot="${esc(p.pilot_a)}">${esc(p.pilot_a)}</span></div>
-          <div class="s">${noFlight(p.best_time_a)}</div>
-        </div>
-        <div class="mid">
-          <div class="score"><b>${p.best_time_a != null ? fmtTime(p.best_time_a) : "—"}</b><span class="d">—</span><b>${p.best_time_b != null ? fmtTime(p.best_time_b) : "—"}</b></div>
-          <div class="duel-track">${w ? "🏆 " + esc(w) + (walkover ? " · δεν ξαναπέταξε ο άλλος" : "") : (noA && noB ? "χωρίς πτήση — άκυρο" : "άκυρο")}</div>
-        </div>
-        <div class="who">
-          ${avHtml(p.pilot_b)}
-          <div class="n${w === p.pilot_b ? " w" : ""}"><span class="nm" data-pilot="${esc(p.pilot_b)}">${esc(p.pilot_b)}</span></div>
-          <div class="s">${noFlight(p.best_time_b)}</div>
-        </div>
+      const ta = lapNumber(p.best_time_a), tb = lapNumber(p.best_time_b);
+      const hasA = Number.isFinite(ta), hasB = Number.isFinite(tb);
+      const gapMs = hasA && hasB ? Math.abs(Math.round(ta * 1000) - Math.round(tb * 1000)) : null;
+      const metric = gapMs === null ? "—" : fmtGap(gapMs / 1000);
+      const walkover = w && (!hasA || !hasB);
+      const identity = (pilot, side) => `<div class="duel-b-pilot duel-b-${side}">
+        ${avHtml(pilot)}
+        <button type="button" class="nm duel-b-name${w === pilot ? " is-winner" : ""}" data-pilot="${esc(pilot)}">${esc(pilot)}</button>
+      </div>`;
+      const time = (value, valid, side, pilot) => `<div class="duel-b-time duel-b-time-${side}" aria-label="Χρόνος ${esc(pilot)}">
+        <span class="duel-b-label">TIME</span><span class="duel-b-value">${valid ? fmtTime(value) : "—"}</span>
+        ${valid ? "" : '<span class="duel-b-missing">Δεν ξαναπέταξε</span>'}
+      </div>`;
+      return `<div class="duel done drh-duel-b${gapMs !== null ? " duel-b-has-gap" : ""}${metric.length > 7 ? " duel-b-long-gap" : ""}">
+        ${identity(p.pilot_a, "a")}${time(ta, hasA, "a", p.pilot_a)}
+        <div class="duel-b-focal"><span class="duel-b-label">${gapMs === null ? "RESULT" : "GAP"}</span><span class="duel-b-metric">${esc(metric)}</span></div>
+        ${identity(p.pilot_b, "b")}${time(tb, hasB, "b", p.pilot_b)}
+        <div class="duel-b-meta">${p.track ? `<span>${esc(p.track)}</span>` : ""}<span>${w ? "🏆 " + esc(w) + (walkover ? " · δεν ξαναπέταξε ο άλλος" : "") : (!hasA && !hasB ? "χωρίς πτήση — άκυρο" : "άκυρο")}</span></div>
       </div>`;
     }).join("");
   }
