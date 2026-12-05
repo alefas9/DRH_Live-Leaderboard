@@ -250,6 +250,7 @@
 </div>
 <h2 class="tf-display">CHAMPIONSHIP<span>.</span></h2>
 <h3 class="tf-h">ΔΥΟ ΠΙΛΟΤΟΙ. ΕΝΑΣ ΤΙΤΛΟΣ.</h3>
+<button type="button" class="drh-points-open" id="points-open" aria-haspopup="dialog" aria-controls="points-dialog">HOW POINTS WORK <span aria-hidden="true">↗</span></button>
 </div>
 <div class="card tf-card">
 <div class="championship-artifact" id="championship-artifact">
@@ -346,7 +347,7 @@
 <div class="hof-honors-head mono"><span>SEASON HONOR ROLL</span><span id="hof-ledger-count">AWAITING OFFICIAL RECORD</span></div>
 <div class="hof-ledger" id="hof-ledger"><div class="hof-loading"><span class="mono">RACE CONTROL / LEGACY</span><b>LOADING OFFICIAL HONORS</b></div></div>
 </section>
-<footer class="hof-foot mono" id="hof-foot"><span id="hof-source">SOURCE: VELOCIDRONE BOT / OFFICIAL HALL OF FAME</span></footer>
+<footer class="hof-foot mono" id="hof-foot"><span id="hof-source">SOURCE: RACE DIRECTOR / OFFICIAL HALL OF FAME</span></footer>
 </section>
 </main>
 <!-- ======================= DRAWER / OVERLAY ======================= -->
@@ -386,27 +387,31 @@
 <div class="ob-card">
 <div class="ob-head">
 <div>
-<div class="ob-k">RACE DIRECTOR BRIEFING</div>
-<div class="ob-t" id="ob-title">Μπες στο DRH Grid</div>
+<div class="ob-k">DRH / PILOT ENTRY</div>
+<div class="ob-t" id="ob-title">Η συμμετοχή σου ξεκινά εδώ</div>
 </div>
 <button aria-label="Close" class="dr-close" id="onboard-close" type="button">✕</button>
 </div>
-<div class="ob-step"><span class="ob-n">1</span><span>Έλα στην κοινότητα DRH και δείξε μας πόσο γρήγορα μπορείς να περνάς ανάμεσα από τις πύλες. Ζήτησε από τους διοργανωτές τον ενεργό σύνδεσμο συμμετοχής.</span></div>
-<div class="ob-step"><span class="ob-n">2</span><span>Στο Velocidrone ενεργοποίησε <b>Options → Main Settings → Auto Leaderboard Upload</b>.</span></div>
-<div class="ob-step"><span class="ob-n">3</span><span>Πέταξε στο ενεργό εβδομαδιαίο track — ο χρόνος σου καταγράφεται αυτόματα.</span></div>
+<div class="ob-step ob-join-step"><span class="ob-n">1</span><div class="ob-join-main"><b>Ζήτησε πρόσκληση στο Discord</b><p class="ob-notice">Η πρόσκληση αποστέλλεται μετά την έγκριση των Admins. Βεβαιώσου ότι μπορούν να επικοινωνήσουν μαζί σου στο Discord.</p>
+<form id="drh-join-form"><label for="drh-join-username">DISCORD USERNAME</label><input id="drh-join-username" name="username" type="text" placeholder="Το Discord username σου" required minlength="2" maxlength="32" pattern="[a-z0-9_.]{2,32}" autocapitalize="none" spellcheck="false" autocomplete="off"><div id="drh-join-captcha"></div><button id="drh-join-submit" type="submit" disabled>ΑΙΤΗΜΑ ΠΡΟΣΚΛΗΣΗΣ</button><p id="drh-join-status" role="status" aria-live="polite"></p></form></div></div>
+<div id="ob-instructions" aria-live="polite"><p class="ob-notice">Οι επίσημες οδηγίες συμμετοχής δεν είναι διαθέσιμες από τον Race Director ακόμη. Ζήτησε πληροφορίες από τους διοργανωτές.</p></div>
 <div class="ob-foot">
 <a href="https://www.velocidrone.com/" rel="noopener" target="_blank">Velocidrone ↗</a>
 <a href="#timing" id="onboard-live">Δες το leaderboard ↓</a>
 </div>
 </div>
 </div>
+<dialog id="points-dialog" aria-labelledby="points-title">
+<div class="points-head"><div><div class="points-kick">DRH / CHAMPIONSHIP REGULATIONS</div><h2 id="points-title">HOW POINTS <span>WORK.</span></h2></div><button type="button" class="dr-close" id="points-close" aria-label="Κλείσιμο">✕</button></div>
+<div id="points-content" aria-live="polite"><p>Αναμονή επίσημων κανόνων βαθμολόγησης από τον Race Director.</p></div>
+</dialog>
 <div id="toast"><span id="toast-ic">✓</span><span id="toast-tx"></span></div>
 <section class="band" style="background-image:url(showdown.webp)">
 <div class="band-in">
 <div class="band-kick">DRH // YOUR MOVE</div>
 <div class="band-title">Ο ΕΠΟΜΕΝΟΣ ΤΙΤΛΟΣ <em>ΜΠΟΡΕΙ ΝΑ ΕΙΝΑΙ ΔΙΚΟΣ ΣΟΥ.</em></div>
 <div class="band-sub">Κάθε Σάββατο, νέα πίστα, νέες χρονομετρήσεις. Οι ταχύτεροι πιλότοι sim της Ελλάδας πετούν εδώ.</div>
-<button class="band-cta" onclick="document.getElementById('onboard-open')&&document.getElementById('onboard-open').click()">ΔΗΛΩΣΕ ΣΥΜΜΕΤΟΧΗ <span>→</span></button>
+<button class="band-cta" id="onboard-band-open" type="button" aria-haspopup="dialog" aria-controls="onboard-modal">ΠΩΣ ΣΥΜΜΕΤΕΧΩ <span>→</span></button>
 </div>
 </section>
 <footer>
@@ -429,6 +434,7 @@
 <script src="data.js"></script>
 <script src="artifact-integration.js"></script>
 <script src="app.js"></script>
+<script src="join-request.js" defer></script>
 <script src="broadcast-motion.js" defer></script>
 <script src="spotlight.js"></script>
 <script src="sg-drag.js" defer></script>

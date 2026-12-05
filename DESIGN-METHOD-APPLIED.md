@@ -168,3 +168,19 @@ Baseline: DRH-Race-Control-Deploy-v11.11.zip. Method source: the original, uncha
 - RELEASE: Source syntax and ZIP integrity checked; production package changes limited to `app.js`, `styles.css`, this applied-method log and QA evidence. Current live feed, actual Vercel browser environment, real fonts, video playback, all possible dynamic states and grayscale/alternate-accent visual checks remain NOT TESTED. No final §16 score or production pass claimed. Final state is a preview candidate.
 
 Evidence: `tests/release-qa-v11.12-normal.json`, `tests/release-qa-v11.12-reduce.json`, `tests/v11.12-targeted-final.log`, `tests/v11.12-audit-typography-results.json`, `tests/typography-browser-audit-v11.12.json`, `tests/v11.12-audit.py`. Earlier pre-refinement audit kept separately; do not confuse it with final evidence.
+
+## v11.14 — Official scoring and participation guidance
+Base: user-supplied v11.13 (including its editorial overrides); no restoration of older CSS. Design Method v1.2 and approved avatar override unchanged.
+- WORLD: official championship rules / pilot entry briefing.
+- TRUTH: Bot owns both optional versioned fields `championship_rules` and `participation_guidance`. No hardcoded table, rule engine, simulated registration, or invented Discord link. Missing/invalid fields show an explicit unavailable state; cached/unverified data is labelled. `points_table()` is the same configured function used for awards. Tiebreak metadata describes `season_sort_key()`; onboarding copy is based on the Bot README weekly workflow.
+- FOCUS/FORMULA: championship button opens a document-opener modal with an index grid for the scoring table; onboarding keeps the existing modal with numbered web sequence. No new main page section. Footer CTA now reads ΠΩΣ ΣΥΜΜΕΤΕΧΩ because the action explains entry rather than submitting a registration. Hero CTA retained.
+- MATERIAL: scoped existing typography/surface tokens; yellow for championship, cyan for onboarding; 44px targets, no new decorative hairlines; no changes to pre-existing global typography rules. Native scoring dialog chosen for modal focus and Escape behavior; existing onboarding modal retained.
+- SCALE/STRESS: Chromium inline local HTML/CSS/JS tests at 320, 390, 1440px with old snapshot and injected official-payload fixture, actual scoring/footer button clicks, Escape, close, focus return, escaped text, table contents and dialog horizontal overflow. No runtime JS errors in targeted tests. Python syntax, default/custom table checks, empty-state exporter integration passed. Browser navigation on local HTTP was blocked; tests used inline documents, external network disabled, so not a complete browser/production regression.
+- RELEASE: preview candidate only. Apply companion Bot patch first and publish new export; verify gateway passes both fields unchanged, then deploy website. Live fonts, video, real feed, full regression and scorecard not certified. Do not copy test fixtures into production data.
+
+## v11.15 — Pilot entry request
+- WORLD: request private community invitation, not race registration or automatic membership.
+- TRUTH: actual delivery acknowledgement, no fabricated success or invite; official racing guidance remains source-driven.
+- FOCUS/FORMULA: existing onboarding modal, first step username + CAPTCHA + CTA.
+- MATERIAL: existing type/color tokens, no global changes; previous two background gradients preserved.
+- SCALE/STRESS/RELEASE: server branch tests with mocked external services and JS syntax pass; real browser, mobile CAPTCHA, permissions, rate limit and live delivery not yet verified. Preview only until verified. Admin review manual.

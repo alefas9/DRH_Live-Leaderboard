@@ -674,8 +674,8 @@ function buildHallOfFame(d, raw) {
   setT("#hof-period", official?.period?.weeks_completed == null ? `${d.roundsCompleted ?? d.weeks.length} ROUNDS` : `${String(official.period.weeks_completed).padStart(2, "0")} ROUNDS`);
   setT("#hof-export", String(raw?.generated_at || "").slice(0, 10) || "—");
   setT("#hof-source", derivedFallback
-    ? `SOURCE: VELOCIDRONE BOT / DERIVED SEASON SNAPSHOT / ${entries.length} HONOR`
-    : `SOURCE: VELOCIDRONE BOT / OFFICIAL HALL OF FAME / ${entries.length} HONORS`);
+    ? `SOURCE: RACE DIRECTOR / DERIVED SEASON SNAPSHOT / ${entries.length} HONOR`
+    : `SOURCE: RACE DIRECTOR / OFFICIAL HALL OF FAME / ${entries.length} HONORS`);
 
   const feature = $("#hof-feature");
   const ledger = $("#hof-ledger");
@@ -1962,6 +1962,7 @@ function cardGlow() {
     }
     $$(".nm[data-pilot], .tf-name[data-pilot], .pod .name[data-pilot]").forEach(el => { if (!el.matches("button,a")) { el.setAttribute("role","button"); el.tabIndex = el.dataset.pilot ? 0 : -1; } });
     renderFeedHealth();
+    if ($("#points-dialog")?.open || $("#onboard-modal.on")) updateOfficialGuidance();
   }
   function renderAll() { renderSections(true); }
 
@@ -2014,6 +2015,7 @@ function cardGlow() {
     state = event.detail.state;
     if (!event.detail.dataChanged) {
       renderFeedHealth();
+      if ($("#points-dialog")?.open || $("#onboard-modal.on")) updateOfficialGuidance();
       return;
     }
     if (!state.classes.includes(activeClass)) activeClass = state.classes[0];
@@ -2061,14 +2063,33 @@ function cardGlow() {
   const drShare = $("#dr-share");
   if (drShare) drShare.addEventListener("click", shareCurrentPilot);
 
+  // Official information only: no fallback scoring table or local rule engine.
+  const pointsDialog = $("#points-dialog"), pointsOpen = $("#points-open");
+  function updateOfficialGuidance() {
+    const raw = state.data || {};
+    const status = state.feedStatus === "verified" && !state.error ? "RACE DIRECTOR / VERIFIED FEED" : "RACE DIRECTOR / CACHED OR UNVERIFIED EXPORT";
+    const rules = raw.championship_rules;
+    const table = rules?.points_table;
+    const valid = rules?.version === 1 && Array.isArray(table) && table.length > 0 && table.every(v => Number.isSafeInteger(v) && v >= 0) && typeof rules.award_rule === "string" && typeof rules.season_rule === "string" && typeof rules.outside_table_rule === "string" && Array.isArray(rules.tie_break) && rules.tie_break.length > 0 && rules.tie_break.every(v => typeof v === "string" && v.trim());
+    $("#points-content").innerHTML = valid ? `<p class="points-source">${esc(status)}</p><p>${esc(rules.award_rule)}</p><div class="points-table" role="group" aria-label="Πίνακας βαθμών">${table.map((v,i)=>`<div><span>P${i+1}</span><b>${v}</b></div>`).join("")}</div><p>${esc(rules.outside_table_rule)}</p><h3>SEASON STANDINGS</h3><p>${esc(rules.season_rule)}</p><h3>TIEBREAK RULES</h3><ol>${rules.tie_break.map(v=>`<li>${esc(v)}</li>`).join("")}</ol>` : `<p>Οι επίσημοι κανόνες βαθμολόγησης δεν έχουν δημοσιευτεί ακόμη στο διαθέσιμο export του Race Director.</p>`;
+    const entry = raw.participation_guidance;
+    const steps = entry?.steps;
+    $("#ob-instructions").innerHTML = entry?.version === 1 && Array.isArray(steps) && steps.length && steps.every(v=>v && typeof v.title === "string" && typeof v.text === "string") ? `<p class="ob-notice">${esc(status)}</p>${steps.map((v,i)=>`<div class="ob-step"><span class="ob-n">${i+2}</span><span><b>${esc(v.title.replace(/\bBot\b/gi,"Race Director"))}</b><span class="ob-step-copy">${esc(v.text.replace(/\bBot\b/gi,"Race Director"))}</span></span></div>`).join("")}` : `<p class="ob-notice">Οι επίσημες οδηγίες συμμετοχής δεν είναι διαθέσιμες από τον Race Director ακόμη. Ζήτησε πληροφορίες από τους διοργανωτές.</p>`;
+  }
+  pointsOpen.addEventListener("click", () => { updateOfficialGuidance(); pointsDialog.showModal(); $("#points-close").focus(); });
+  $("#points-close").addEventListener("click", () => pointsDialog.close());
+  pointsDialog.addEventListener("close", () => pointsOpen.focus());
+  pointsDialog.addEventListener("click", e => { if(e.target === pointsDialog) { const r=pointsDialog.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) pointsDialog.close(); } });
+  $("#onboard-band-open").addEventListener("click", () => { updateOfficialGuidance(); openOnboarding(); });
   // onboarding modal
   const obOpen = $("#onboard-open"), obClose = $("#onboard-close"), obModal = $("#onboard-modal"), obLive = $("#onboard-live");
-  if (obOpen) obOpen.addEventListener("click", openOnboarding);
+  if (obOpen) obOpen.addEventListener("click", () => { updateOfficialGuidance(); openOnboarding(); });
   if (obClose) obClose.addEventListener("click", closeOnboarding);
   if (obModal) obModal.addEventListener("click", e => { if (e.target === obModal) closeOnboarding(); });
   if (obLive) obLive.addEventListener("click", closeOnboarding);
 
   addEventListener("keydown", e => {
+    if (pointsDialog.open) return;
     const modal = $("#onboard-modal.on") || $("#drawer.on");
     if (e.key === "Escape") { if ($("#onboard-modal.on")) closeOnboarding(); else closeDrawer(); return; }
     if (modal && e.key === "Tab") {
