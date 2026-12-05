@@ -7,7 +7,18 @@
     if(ready||busy||sent)return;busy=true;status.textContent='Φόρτωση επαλήθευσης…';
     try {
       const r=await fetch('/api/join-request',{cache:'no-store'});if(!r.ok)throw Error();const {sitekey}=await r.json();if(!sitekey)throw Error();
-      if(!window.turnstile)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.async=true;s.onload=()=>window.turnstile.ready(resolve);s.onerror=()=>{s.remove();reject(Error());};document.head.append(s);});
+      if(!window.turnstile || typeof window.turnstile.render !== 'function') await new Promise((resolve,reject)=>{
+        const script=document.createElement('script');
+        const callback='drhJoinTurnstileLoaded';
+        const cleanup=()=>{clearTimeout(timer);delete window[callback];};
+        const fail=()=>{cleanup();script.remove();reject(new Error('Turnstile load failed'));};
+        const timer=setTimeout(fail,15000);
+        window[callback]=()=>{cleanup();resolve();};
+        script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload='+callback;
+        script.async=true;
+        script.onerror=fail;
+        document.head.append(script);
+      });
       widget=window.turnstile.render('#drh-join-captcha',{sitekey,action:'drh_join',size:'flexible',callback:t=>{token=t;status.textContent='';update();},'expired-callback':()=>{token='';update();status.textContent='Η επαλήθευση έληξε. Δοκίμασε ξανά.';},'error-callback':()=>{token='';update();status.textContent='Η επαλήθευση δεν ολοκληρώθηκε. Δοκίμασε ξανά.';}});ready=true;status.textContent='';
     } catch {status.textContent='Τα αιτήματα πρόσκλησης δεν είναι διαθέσιμα αυτή τη στιγμή.';} finally {busy=false;update();}
   };
