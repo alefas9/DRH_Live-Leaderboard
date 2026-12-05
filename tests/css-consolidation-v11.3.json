@@ -1,0 +1,1464 @@
+{
+  "baseline": "v11.2",
+  "comparison_reference": "v11.1",
+  "merge": {
+    "ledger": [
+      {
+        "kind": "media",
+        "selector": "(max-width: 600px)",
+        "lines": [
+          6144,
+          6176
+        ]
+      },
+      {
+        "kind": "rule",
+        "selector": "#hero h1.hero-title,#hero .hero-title",
+        "lines": [
+          12967,
+          12969
+        ]
+      },
+      {
+        "kind": "media",
+        "selector": "(max-width:820px)",
+        "lines": [
+          13080,
+          13092
+        ]
+      },
+      {
+        "kind": "media",
+        "selector": "(max-width:820px)",
+        "lines": [
+          13331,
+          13341
+        ]
+      }
+    ],
+    "bytesBefore": 567943,
+    "bytesAfter": 567817
+  },
+  "typography_cases": [
+    {
+      "width": 320,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 600,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 600,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 600,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 720,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 720,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 720,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "14px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "21px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "15.36px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "23.04px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "15.36px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "23.04px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "12px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "18px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "15.36px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "23.04px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1180,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.57px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.355px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.7px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.55px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1180,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.57px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.355px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.7px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.55px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1180,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.57px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.355px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.7px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.55px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1181,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.5815px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.3722px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.715px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.5725px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1181,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.5815px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.3722px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.715px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.5725px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1181,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "13.5815px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "20.3722px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "17.715px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "26.5725px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1920,
+      "mode": "current",
+      "elements": 845,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1920,
+      "mode": "season",
+      "elements": 828,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1920,
+      "mode": "progression",
+      "elements": 1064,
+      "counts": {
+        "112": 0,
+        "113": 1
+      },
+      "diffs": {
+        "112": [],
+        "113": [
+          {
+            "i": 56,
+            "element": "SPAN#.drh-broadcast-mark",
+            "text": "DRH // RACE CONTROL",
+            "visible": true,
+            "property": "style",
+            "before": [
+              "16px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "24px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ],
+            "after": [
+              "20px",
+              "\"JetBrains Mono\", ui-monospace, monospace",
+              "700",
+              "normal",
+              "30px",
+              "1.2px",
+              "normal",
+              "none",
+              "normal"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": "Chromium with fallback fonts, Week 8 fixture, simulated transport; live and remote fonts not tested."
+}

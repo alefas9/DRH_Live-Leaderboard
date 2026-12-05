@@ -1,0 +1,1590 @@
+{
+  "baseline": "v11.1",
+  "removed_typography": [
+    {
+      "line": 13068,
+      "selector": "#hero h1.hero-title,#hero .hero-title",
+      "prop": "line-height",
+      "old": ".9",
+      "new": ".88",
+      "later": 13369,
+      "context": "root"
+    },
+    {
+      "line": 12810,
+      "selector": "#hero #hero-radio .rd-text",
+      "prop": "line-height",
+      "old": "1.6",
+      "new": "25px",
+      "later": 13566,
+      "context": "root"
+    },
+    {
+      "line": 12219,
+      "selector": "#hero #hero-radio .rd-text",
+      "prop": "line-height",
+      "old": "1.5",
+      "new": "25px",
+      "later": 13566,
+      "context": "root"
+    },
+    {
+      "line": 12212,
+      "selector": "#hero .fl-time",
+      "prop": "letter-spacing",
+      "old": "-.085em",
+      "new": "-.07em",
+      "later": 13373,
+      "context": "root"
+    },
+    {
+      "line": 12007,
+      "selector": "#hall-of-fame .hof-holder>.pav",
+      "prop": "font-size",
+      "old": "11px",
+      "new": "22px",
+      "later": 13248,
+      "context": "root"
+    },
+    {
+      "line": 11984,
+      "selector": "#hall-of-fame .hof-speed-name",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": "-.04em",
+      "later": 11993,
+      "context": "root"
+    },
+    {
+      "line": 11984,
+      "selector": "#hall-of-fame .hof-speed-name",
+      "prop": "font-size",
+      "old": "18px",
+      "new": "28px",
+      "later": 11993,
+      "context": "root"
+    },
+    {
+      "line": 11876,
+      "selector": "#archive .arc-row-badge",
+      "prop": "letter-spacing",
+      "old": ".05em",
+      "new": ".035em",
+      "later": 12092,
+      "context": "root"
+    },
+    {
+      "line": 11876,
+      "selector": "#archive .arc-row-badge",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 12092,
+      "context": "root"
+    },
+    {
+      "line": 11721,
+      "selector": "#championship .ch-contender--leader .ch-points b",
+      "prop": "font-size",
+      "old": "64px",
+      "new": "40px",
+      "later": 12887,
+      "context": "root"
+    },
+    {
+      "line": 11718,
+      "selector": "#championship .ch-contender--leader .ch-name",
+      "prop": "font-size",
+      "old": "44px",
+      "new": "32px",
+      "later": 12886,
+      "context": "root"
+    },
+    {
+      "line": 11579,
+      "selector": "#challenges .dr-empty--duel>p",
+      "prop": "line-height",
+      "old": "1.65",
+      "new": "1.6",
+      "later": 12297,
+      "context": "root"
+    },
+    {
+      "line": 10841,
+      "selector": "#championship .margin-card .mc-sub",
+      "prop": "line-height",
+      "old": "1.55",
+      "new": "1.6",
+      "later": 11746,
+      "context": "root"
+    },
+    {
+      "line": 10841,
+      "selector": "#championship .margin-card .mc-sub",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "16px",
+      "later": 11746,
+      "context": "root"
+    },
+    {
+      "line": 10839,
+      "selector": "#championship .margin-card .mc-n",
+      "prop": "line-height",
+      "old": ".8",
+      "new": ".75",
+      "later": 11743,
+      "context": "root"
+    },
+    {
+      "line": 10708,
+      "selector": "#event-countdown .rc-cd-d",
+      "prop": "line-height",
+      "old": "1.6",
+      "new": "1.4",
+      "later": 13453,
+      "context": "root"
+    },
+    {
+      "line": 10467,
+      "selector": "#challenges .ch-paddock .drh-breakthrough-panel .spot-item .spot-k",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10863,
+      "context": "root"
+    },
+    {
+      "line": 10456,
+      "selector": "#championship .tf-card>.kick",
+      "prop": "font-size",
+      "old": "11px",
+      "new": "10px",
+      "later": 10809,
+      "context": "root"
+    },
+    {
+      "line": 10322,
+      "selector": "footer .t,.foot-links a",
+      "prop": "letter-spacing",
+      "old": ".10em",
+      "new": ".1em",
+      "later": 10953,
+      "context": "root"
+    },
+    {
+      "line": 10322,
+      "selector": "footer .t,.foot-links a",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10953,
+      "context": "root"
+    },
+    {
+      "line": 10312,
+      "selector": ".hof-foot",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10938,
+      "context": "root"
+    },
+    {
+      "line": 10311,
+      "selector": ".hof-col .v2",
+      "prop": "font-size",
+      "old": "15px",
+      "new": "14px",
+      "later": 10937,
+      "context": "root"
+    },
+    {
+      "line": 10310,
+      "selector": ".hof-col .k",
+      "prop": "line-height",
+      "old": "1.6",
+      "new": "1.55",
+      "later": 10936,
+      "context": "root"
+    },
+    {
+      "line": 10310,
+      "selector": ".hof-col .k",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10936,
+      "context": "root"
+    },
+    {
+      "line": 10308,
+      "selector": ".hof-col .v",
+      "prop": "font-size",
+      "old": "48px",
+      "new": "56px",
+      "later": 10934,
+      "context": "root"
+    },
+    {
+      "line": 10305,
+      "selector": ".hof-sub",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "15px",
+      "later": 10931,
+      "context": "root"
+    },
+    {
+      "line": 10303,
+      "selector": ".hof-name",
+      "prop": "letter-spacing",
+      "old": "-.04em",
+      "new": "-.055em",
+      "later": 10930,
+      "context": "root"
+    },
+    {
+      "line": 10303,
+      "selector": ".hof-name",
+      "prop": "line-height",
+      "old": ".95",
+      "new": ".9",
+      "later": 10930,
+      "context": "root"
+    },
+    {
+      "line": 10303,
+      "selector": ".hof-name",
+      "prop": "font-size",
+      "old": "52px",
+      "new": "64px",
+      "later": 10930,
+      "context": "root"
+    },
+    {
+      "line": 10299,
+      "selector": ".arc-row .tm,.arc-row .pts",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "14px",
+      "later": 10921,
+      "context": "root"
+    },
+    {
+      "line": 10298,
+      "selector": ".arc-row .nm",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "15px",
+      "later": 10920,
+      "context": "root"
+    },
+    {
+      "line": 10294,
+      "selector": ".arc-class-h",
+      "prop": "letter-spacing",
+      "old": ".12em",
+      "new": ".13em",
+      "later": 10914,
+      "context": "root"
+    },
+    {
+      "line": 10294,
+      "selector": ".arc-class-h",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10914,
+      "context": "root"
+    },
+    {
+      "line": 10293,
+      "selector": ".arc-w b",
+      "prop": "font-size",
+      "old": "28px",
+      "new": "30px",
+      "later": 10913,
+      "context": "root"
+    },
+    {
+      "line": 10292,
+      "selector": ".arc-w .aw-k",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10912,
+      "context": "root"
+    },
+    {
+      "line": 10290,
+      "selector": ".arc-stats b",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "15px",
+      "later": 10910,
+      "context": "root"
+    },
+    {
+      "line": 10289,
+      "selector": ".arc-stats",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10909,
+      "context": "root"
+    },
+    {
+      "line": 10288,
+      "selector": ".arc-track",
+      "prop": "letter-spacing",
+      "old": "-.04em",
+      "new": "-.05em",
+      "later": 10908,
+      "context": "root"
+    },
+    {
+      "line": 10288,
+      "selector": ".arc-track",
+      "prop": "line-height",
+      "old": ".95",
+      "new": ".92",
+      "later": 10908,
+      "context": "root"
+    },
+    {
+      "line": 10282,
+      "selector": ".arc-lab",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10899,
+      "context": "root"
+    },
+    {
+      "line": 10276,
+      "selector": ".band-title",
+      "prop": "letter-spacing",
+      "old": "-.04em",
+      "new": "-.06em",
+      "later": 10880,
+      "context": "root"
+    },
+    {
+      "line": 10276,
+      "selector": ".band-title",
+      "prop": "line-height",
+      "old": ".98",
+      "new": ".9",
+      "later": 10880,
+      "context": "root"
+    },
+    {
+      "line": 10275,
+      "selector": ".band-kick",
+      "prop": "letter-spacing",
+      "old": ".14em",
+      "new": ".17em",
+      "later": 10879,
+      "context": "root"
+    },
+    {
+      "line": 10268,
+      "selector": ".riv-gap",
+      "prop": "font-size",
+      "old": "18px",
+      "new": "20px",
+      "later": 10872,
+      "context": "root"
+    },
+    {
+      "line": 10267,
+      "selector": ".riv-tag,.riv-opened-tag",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "10px",
+      "later": 10873,
+      "context": "root"
+    },
+    {
+      "line": 10266,
+      "selector": ".riv-side .nm",
+      "prop": "font-size",
+      "old": "15px",
+      "new": "14px",
+      "later": 10871,
+      "context": "root"
+    },
+    {
+      "line": 10235,
+      "selector": "#championship .margin-card .mc-sub",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "16px",
+      "later": 11746,
+      "context": "root"
+    },
+    {
+      "line": 10234,
+      "selector": "#championship .margin-card .mc-n",
+      "prop": "letter-spacing",
+      "old": "-.06em",
+      "new": "-.1em",
+      "later": 11743,
+      "context": "root"
+    },
+    {
+      "line": 10234,
+      "selector": "#championship .margin-card .mc-n",
+      "prop": "line-height",
+      "old": ".9",
+      "new": ".75",
+      "later": 11743,
+      "context": "root"
+    },
+    {
+      "line": 10233,
+      "selector": "#championship .margin-card .mc-t",
+      "prop": "font-size",
+      "old": "20px",
+      "new": "11px",
+      "later": 11741,
+      "context": "root"
+    },
+    {
+      "line": 10227,
+      "selector": ".tf-cap",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10833,
+      "context": "root"
+    },
+    {
+      "line": 10224,
+      "selector": ".tf-names .tf-nm",
+      "prop": "font-size",
+      "old": "22px",
+      "new": "16px",
+      "later": 10827,
+      "context": "root"
+    },
+    {
+      "line": 10215,
+      "selector": ".tf-card>.tf-h",
+      "prop": "font-size",
+      "old": "48px",
+      "new": "34px",
+      "later": 10814,
+      "context": "root"
+    },
+    {
+      "line": 10197,
+      "selector": ".lc-foot",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10782,
+      "context": "root"
+    },
+    {
+      "line": 10193,
+      "selector": ".lb-row .val,.lb-row .gtime",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "16px",
+      "later": 10779,
+      "context": "root"
+    },
+    {
+      "line": 10190,
+      "selector": ".lb-row .nm",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "16px",
+      "later": 10776,
+      "context": "root"
+    },
+    {
+      "line": 10183,
+      "selector": ".lb-head",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10770,
+      "context": "root"
+    },
+    {
+      "line": 10182,
+      "selector": ".drh-timing-context",
+      "prop": "letter-spacing",
+      "old": ".10em",
+      "new": ".13em",
+      "later": 10769,
+      "context": "root"
+    },
+    {
+      "line": 10182,
+      "selector": ".drh-timing-context",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10769,
+      "context": "root"
+    },
+    {
+      "line": 10179,
+      "selector": ".lt-tab",
+      "prop": "letter-spacing",
+      "old": ".10em",
+      "new": ".1em",
+      "later": 10767,
+      "context": "root"
+    },
+    {
+      "line": 10171,
+      "selector": ".it-k",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "10px",
+      "later": 10798,
+      "context": "root"
+    },
+    {
+      "line": 10165,
+      "selector": ".rounds-line",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10794,
+      "context": "root"
+    },
+    {
+      "line": 10156,
+      "selector": ".pod .pmeta",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "10px",
+      "later": 10787,
+      "context": "root"
+    },
+    {
+      "line": 10155,
+      "selector": ".pod .ptime",
+      "prop": "font-size",
+      "old": "30px",
+      "new": "28px",
+      "later": 10786,
+      "context": "root"
+    },
+    {
+      "line": 10154,
+      "selector": ".pod .name",
+      "prop": "font-size",
+      "old": "17px",
+      "new": "14px",
+      "later": 10785,
+      "context": "root"
+    },
+    {
+      "line": 10113,
+      "selector": ".rc-copy",
+      "prop": "line-height",
+      "old": "1.7",
+      "new": "1.65",
+      "later": 10733,
+      "context": "root"
+    },
+    {
+      "line": 10113,
+      "selector": ".rc-copy",
+      "prop": "font-size",
+      "old": "15px",
+      "new": "16px",
+      "later": 10733,
+      "context": "root"
+    },
+    {
+      "line": 10111,
+      "selector": ".rc-title",
+      "prop": "letter-spacing",
+      "old": "-.045em",
+      "new": "-.055em",
+      "later": 10731,
+      "context": "root"
+    },
+    {
+      "line": 10111,
+      "selector": ".rc-title",
+      "prop": "line-height",
+      "old": ".95",
+      "new": ".92",
+      "later": 10731,
+      "context": "root"
+    },
+    {
+      "line": 10107,
+      "selector": ".rc-pre",
+      "prop": "line-height",
+      "old": "1.6",
+      "new": "1.5",
+      "later": 10727,
+      "context": "root"
+    },
+    {
+      "line": 10107,
+      "selector": ".rc-pre",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10727,
+      "context": "root"
+    },
+    {
+      "line": 10094,
+      "selector": ".fl-name",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": "-.035em",
+      "later": 10612,
+      "context": "root"
+    },
+    {
+      "line": 10083,
+      "selector": ".hero-sub",
+      "prop": "line-height",
+      "old": "1.65",
+      "new": "1.6",
+      "later": 10591,
+      "context": "root"
+    },
+    {
+      "line": 10081,
+      "selector": "h1.hero-title,.hero-title",
+      "prop": "letter-spacing",
+      "old": "-.055em",
+      "new": "-.045em",
+      "later": 10586,
+      "context": "root"
+    },
+    {
+      "line": 10081,
+      "selector": "h1.hero-title,.hero-title",
+      "prop": "line-height",
+      "old": ".84",
+      "new": ".92",
+      "later": 10586,
+      "context": "root"
+    },
+    {
+      "line": 10078,
+      "selector": ".hero-main::before",
+      "prop": "letter-spacing",
+      "old": ".14em",
+      "new": ".18em",
+      "later": 10582,
+      "context": "root"
+    },
+    {
+      "line": 10066,
+      "selector": ".live-pill",
+      "prop": "letter-spacing",
+      "old": ".10em",
+      "new": ".1em",
+      "later": 10550,
+      "context": "root"
+    },
+    {
+      "line": 10066,
+      "selector": ".live-pill",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10550,
+      "context": "root"
+    },
+    {
+      "line": 10028,
+      "selector": ".pc-h,.card-head h3",
+      "prop": "letter-spacing",
+      "old": "-.025em",
+      "new": "-.035em",
+      "later": 10764,
+      "context": "root"
+    },
+    {
+      "line": 10028,
+      "selector": ".pc-h,.card-head h3",
+      "prop": "line-height",
+      "old": "1.05",
+      "new": "1",
+      "later": 10763,
+      "context": "root"
+    },
+    {
+      "line": 10027,
+      "selector": ".pc-h,.card-head h3",
+      "prop": "font-size",
+      "old": "24px",
+      "new": "26px",
+      "later": 10763,
+      "context": "root"
+    },
+    {
+      "line": 9455,
+      "selector": "h1.hero-title",
+      "prop": "letter-spacing",
+      "old": "0",
+      "new": ".01em",
+      "later": 9487,
+      "context": "root"
+    },
+    {
+      "line": 9322,
+      "selector": ".hero-sub",
+      "prop": "font-size",
+      "old": "17px",
+      "new": "16px",
+      "later": 10591,
+      "context": "root"
+    },
+    {
+      "line": 9312,
+      "selector": ".tag",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "9px",
+      "later": 10048,
+      "context": "root"
+    },
+    {
+      "line": 9310,
+      "selector": ".live-pill",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "11px",
+      "later": 10550,
+      "context": "root"
+    },
+    {
+      "line": 9309,
+      "selector": ".hud-tele",
+      "prop": "font-size",
+      "old": "11px",
+      "new": "9px",
+      "later": 10061,
+      "context": "root"
+    },
+    {
+      "line": 9104,
+      "selector": "h1.hero-title",
+      "prop": "letter-spacing",
+      "old": ".02em",
+      "new": ".01em",
+      "later": 9487,
+      "context": "root"
+    },
+    {
+      "line": 9104,
+      "selector": "h1.hero-title",
+      "prop": "line-height",
+      "old": ".95",
+      "new": ".92",
+      "later": 9455,
+      "context": "root"
+    },
+    {
+      "line": 9103,
+      "selector": "h1.hero-title",
+      "prop": "font-weight",
+      "old": "700",
+      "new": "900",
+      "later": 9487,
+      "context": "root"
+    },
+    {
+      "line": 9055,
+      "selector": "#championship .tf-card::after",
+      "prop": "line-height",
+      "old": "1",
+      "new": ".8",
+      "later": 9292,
+      "context": "root"
+    },
+    {
+      "line": 9054,
+      "selector": "#championship .tf-card::after",
+      "prop": "font-size",
+      "old": "110px",
+      "new": "150px",
+      "later": 9292,
+      "context": "root"
+    },
+    {
+      "line": 9014,
+      "selector": "#challenges .ch-top::after",
+      "prop": "line-height",
+      "old": "1",
+      "new": ".8",
+      "later": 9226,
+      "context": "root"
+    },
+    {
+      "line": 9013,
+      "selector": "#challenges .ch-top::after",
+      "prop": "font-size",
+      "old": "110px",
+      "new": "150px",
+      "later": 9226,
+      "context": "root"
+    },
+    {
+      "line": 8875,
+      "selector": ".section-head::after",
+      "prop": "line-height",
+      "old": "1",
+      "new": ".8",
+      "later": 9153,
+      "context": "root"
+    },
+    {
+      "line": 8874,
+      "selector": ".section-head::after",
+      "prop": "font-size",
+      "old": "96px",
+      "new": "150px",
+      "later": 9153,
+      "context": "root"
+    },
+    {
+      "line": 8760,
+      "selector": ".dr-empty",
+      "prop": "letter-spacing",
+      "old": ".12em",
+      "new": ".03em",
+      "later": 10209,
+      "context": "root"
+    },
+    {
+      "line": 8759,
+      "selector": ".dr-empty",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "10px",
+      "later": 10209,
+      "context": "root"
+    },
+    {
+      "line": 8668,
+      "selector": ".dr-h",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "10px",
+      "later": 9318,
+      "context": "root"
+    },
+    {
+      "line": 8582,
+      "selector": ".rc-btn",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".10em",
+      "later": 10125,
+      "context": "root"
+    },
+    {
+      "line": 8580,
+      "selector": ".rc-btn",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10125,
+      "context": "root"
+    },
+    {
+      "line": 8554,
+      "selector": ".rc-copy",
+      "prop": "line-height",
+      "old": "1.6",
+      "new": "1.65",
+      "later": 10733,
+      "context": "root"
+    },
+    {
+      "line": 8553,
+      "selector": ".rc-copy",
+      "prop": "font-size",
+      "old": "12.5px",
+      "new": "16px",
+      "later": 10733,
+      "context": "root"
+    },
+    {
+      "line": 8522,
+      "selector": ".hof-foot",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10938,
+      "context": "root"
+    },
+    {
+      "line": 8515,
+      "selector": ".hof-col .v2",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "14px",
+      "later": 10937,
+      "context": "root"
+    },
+    {
+      "line": 8506,
+      "selector": ".hof-col .k",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10936,
+      "context": "root"
+    },
+    {
+      "line": 8491,
+      "selector": ".hof-sub",
+      "prop": "font-size",
+      "old": "11.5px",
+      "new": "15px",
+      "later": 10931,
+      "context": "root"
+    },
+    {
+      "line": 8485,
+      "selector": ".hof-name",
+      "prop": "letter-spacing",
+      "old": "-.03em",
+      "new": "-.055em",
+      "later": 10930,
+      "context": "root"
+    },
+    {
+      "line": 8479,
+      "selector": ".hof-kick",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".13em",
+      "later": 10929,
+      "context": "root"
+    },
+    {
+      "line": 8478,
+      "selector": ".hof-kick",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10929,
+      "context": "root"
+    },
+    {
+      "line": 8442,
+      "selector": ".arc-row .nm",
+      "prop": "font-size",
+      "old": "12.5px",
+      "new": "15px",
+      "later": 10920,
+      "context": "root"
+    },
+    {
+      "line": 8423,
+      "selector": ".arc-stats b",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "15px",
+      "later": 10910,
+      "context": "root"
+    },
+    {
+      "line": 8410,
+      "selector": ".arc-track",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": "-.05em",
+      "later": 10908,
+      "context": "root"
+    },
+    {
+      "line": 8388,
+      "selector": ".arc-lab",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".12em",
+      "later": 10899,
+      "context": "root"
+    },
+    {
+      "line": 8387,
+      "selector": ".arc-lab",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10899,
+      "context": "root"
+    },
+    {
+      "line": 8369,
+      "selector": ".riv-gap",
+      "prop": "font-size",
+      "old": "14px",
+      "new": "20px",
+      "later": 10872,
+      "context": "root"
+    },
+    {
+      "line": 8296,
+      "selector": ".ribbon-line",
+      "prop": "letter-spacing",
+      "old": "-.04em",
+      "new": "-.045em",
+      "later": 10237,
+      "context": "root"
+    },
+    {
+      "line": 8259,
+      "selector": ".tf-cap",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10833,
+      "context": "root"
+    },
+    {
+      "line": 8158,
+      "selector": ".drh-radio-text",
+      "prop": "line-height",
+      "old": "1.55",
+      "new": "1.65",
+      "later": 10146,
+      "context": "root"
+    },
+    {
+      "line": 8157,
+      "selector": ".drh-radio-text",
+      "prop": "font-size",
+      "old": "12px",
+      "new": "13px",
+      "later": 10146,
+      "context": "root"
+    },
+    {
+      "line": 8148,
+      "selector": ".drh-radio-head",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".10em",
+      "later": 10145,
+      "context": "root"
+    },
+    {
+      "line": 8147,
+      "selector": ".drh-radio-head",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "9px",
+      "later": 10145,
+      "context": "root"
+    },
+    {
+      "line": 8116,
+      "selector": ".lt-tab",
+      "prop": "letter-spacing",
+      "old": ".16em",
+      "new": ".1em",
+      "later": 10767,
+      "context": "root"
+    },
+    {
+      "line": 8115,
+      "selector": ".lt-tab",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "10px",
+      "later": 10767,
+      "context": "root"
+    },
+    {
+      "line": 8101,
+      "selector": ".drh-timing-context",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".13em",
+      "later": 10769,
+      "context": "root"
+    },
+    {
+      "line": 8100,
+      "selector": ".drh-timing-context",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10769,
+      "context": "root"
+    },
+    {
+      "line": 8090,
+      "selector": ".lc-foot",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10782,
+      "context": "root"
+    },
+    {
+      "line": 8068,
+      "selector": ".lb-award",
+      "prop": "letter-spacing",
+      "old": ".12em",
+      "new": ".06em",
+      "later": 10196,
+      "context": "root"
+    },
+    {
+      "line": 8067,
+      "selector": ".lb-award",
+      "prop": "font-size",
+      "old": "7px",
+      "new": "8px",
+      "later": 10196,
+      "context": "root"
+    },
+    {
+      "line": 8043,
+      "selector": ".lb-row .qd",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "9px",
+      "later": 10191,
+      "context": "root"
+    },
+    {
+      "line": 8036,
+      "selector": ".lb-row .nm",
+      "prop": "font-size",
+      "old": "13px",
+      "new": "16px",
+      "later": 10776,
+      "context": "root"
+    },
+    {
+      "line": 8019,
+      "selector": ".lb-row .rk",
+      "prop": "font-size",
+      "old": "10px",
+      "new": "12px",
+      "later": 10775,
+      "context": "root"
+    },
+    {
+      "line": 7987,
+      "selector": ".lb-head",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "11px",
+      "later": 10770,
+      "context": "root"
+    },
+    {
+      "line": 7958,
+      "selector": ".it-k",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "10px",
+      "later": 10798,
+      "context": "root"
+    },
+    {
+      "line": 7844,
+      "selector": ".pc-kick",
+      "prop": "letter-spacing",
+      "old": ".20em",
+      "new": ".14em",
+      "later": 10761,
+      "context": "root"
+    },
+    {
+      "line": 7843,
+      "selector": ".pc-kick",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10761,
+      "context": "root"
+    },
+    {
+      "line": 7834,
+      "selector": ".tag",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".10em",
+      "later": 10048,
+      "context": "root"
+    },
+    {
+      "line": 7833,
+      "selector": ".tag",
+      "prop": "font-size",
+      "old": "7.5px",
+      "new": "9px",
+      "later": 10048,
+      "context": "root"
+    },
+    {
+      "line": 7760,
+      "selector": ".section-head h2,\n.sh-left h2",
+      "prop": "line-height",
+      "old": ".94",
+      "new": ".92",
+      "later": 8888,
+      "context": "root"
+    },
+    {
+      "line": 7738,
+      "selector": ".kick",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "10px",
+      "later": 9311,
+      "context": "root"
+    },
+    {
+      "line": 7587,
+      "selector": ".hero-cta",
+      "prop": "letter-spacing",
+      "old": ".20em",
+      "new": ".1em",
+      "later": 10598,
+      "context": "root"
+    },
+    {
+      "line": 7585,
+      "selector": ".hero-cta",
+      "prop": "font-size",
+      "old": "9px",
+      "new": "11px",
+      "later": 10598,
+      "context": "root"
+    },
+    {
+      "line": 7574,
+      "selector": ".hero-sub",
+      "prop": "line-height",
+      "old": "1.7",
+      "new": "1.6",
+      "later": 10591,
+      "context": "root"
+    },
+    {
+      "line": 7544,
+      "selector": "h1.hero-title,\n.hero-title",
+      "prop": "line-height",
+      "old": ".86",
+      "new": ".84",
+      "later": 8917,
+      "context": "root"
+    },
+    {
+      "line": 7543,
+      "selector": "h1.hero-title,\n.hero-title",
+      "prop": "letter-spacing",
+      "old": "-.045em",
+      "new": "-.03em",
+      "later": 8918,
+      "context": "root"
+    },
+    {
+      "line": 7502,
+      "selector": ".live-pill",
+      "prop": "letter-spacing",
+      "old": ".18em",
+      "new": ".1em",
+      "later": 10550,
+      "context": "root"
+    },
+    {
+      "line": 7501,
+      "selector": ".live-pill",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "11px",
+      "later": 10550,
+      "context": "root"
+    },
+    {
+      "line": 7462,
+      "selector": ".hud-tele",
+      "prop": "letter-spacing",
+      "old": ".20em",
+      "new": ".10em",
+      "later": 10061,
+      "context": "root"
+    },
+    {
+      "line": 7461,
+      "selector": ".hud-tele",
+      "prop": "font-size",
+      "old": "8px",
+      "new": "9px",
+      "later": 10061,
+      "context": "root"
+    },
+    {
+      "line": 6727,
+      "selector": "h1.hero-title,\n.hero-title",
+      "prop": "letter-spacing",
+      "old": "-.035em",
+      "new": "-.03em",
+      "later": 8918,
+      "context": "root"
+    },
+    {
+      "line": 6726,
+      "selector": "h1.hero-title,\n.hero-title",
+      "prop": "line-height",
+      "old": ".8",
+      "new": ".84",
+      "later": 8917,
+      "context": "root"
+    },
+    {
+      "line": 3277,
+      "selector": ".riv-vs",
+      "prop": "letter-spacing",
+      "old": "-.05em",
+      "new": ".2em",
+      "later": 8365,
+      "context": "root"
+    },
+    {
+      "line": 3152,
+      "selector": ".fl-time",
+      "prop": "font-weight",
+      "old": "900",
+      "new": "700",
+      "later": 7650,
+      "context": "root"
+    },
+    {
+      "line": 2401,
+      "selector": ".tf-nm",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": ".01em",
+      "later": 8252,
+      "context": "root"
+    },
+    {
+      "line": 2385,
+      "selector": ".tf-vs2",
+      "prop": "letter-spacing",
+      "old": "-.05em",
+      "new": "-.02em",
+      "later": 8242,
+      "context": "root"
+    },
+    {
+      "line": 2339,
+      "selector": ".tf-ghost",
+      "prop": "letter-spacing",
+      "old": "-.03em",
+      "new": "-.05em",
+      "later": 8218,
+      "context": "root"
+    },
+    {
+      "line": 2123,
+      "selector": ".intel-ghost",
+      "prop": "letter-spacing",
+      "old": "-.04em",
+      "new": "-.05em",
+      "later": 7976,
+      "context": "root"
+    },
+    {
+      "line": 1920,
+      "selector": ".rc-ghost",
+      "prop": "letter-spacing",
+      "old": "-.05em",
+      "new": "-.06em",
+      "later": 8538,
+      "context": "root"
+    },
+    {
+      "line": 1896,
+      "selector": ".ph-meta",
+      "prop": "letter-spacing",
+      "old": ".22em",
+      "new": ".18em",
+      "later": 7726,
+      "context": "root"
+    },
+    {
+      "line": 1883,
+      "selector": ".ph-kick",
+      "prop": "letter-spacing",
+      "old": ".24em",
+      "new": ".22em",
+      "later": 7712,
+      "context": "root"
+    },
+    {
+      "line": 1860,
+      "selector": ".fl-meta",
+      "prop": "letter-spacing",
+      "old": ".12em",
+      "new": ".16em",
+      "later": 7658,
+      "context": "root"
+    },
+    {
+      "line": 1850,
+      "selector": ".fl-time small",
+      "prop": "font-size",
+      "old": ".32em",
+      "new": ".4em",
+      "later": 7655,
+      "context": "root"
+    },
+    {
+      "line": 1845,
+      "selector": ".fl-name",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": "-.01em",
+      "later": 7647,
+      "context": "root"
+    },
+    {
+      "line": 1839,
+      "selector": ".fl-kick",
+      "prop": "letter-spacing",
+      "old": ".12em",
+      "new": ".20em",
+      "later": 7642,
+      "context": "root"
+    },
+    {
+      "line": 1760,
+      "selector": ".rd-top",
+      "prop": "letter-spacing",
+      "old": ".16em",
+      "new": ".18em",
+      "later": 7608,
+      "context": "root"
+    },
+    {
+      "line": 1575,
+      "selector": ".sec-no",
+      "prop": "letter-spacing",
+      "old": ".08em",
+      "new": ".1em",
+      "later": 7753,
+      "context": "root"
+    },
+    {
+      "line": 1024,
+      "selector": ".spot-v",
+      "prop": "letter-spacing",
+      "old": "-.02em",
+      "new": "-.01em",
+      "later": 8330,
+      "context": "root"
+    }
+  ],
+  "adjacent_merges": {
+    "counts": {
+      "rules": 0,
+      "media": 2,
+      "decls": 0
+    },
+    "ledger": [
+      {
+        "type": "media",
+        "line": 4546,
+        "selector": "(max-width:720px)"
+      },
+      {
+        "type": "media",
+        "line": 12536,
+        "selector": "(min-width:1181px)"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "image": "hero-1024.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "hero-1440.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "hero-320.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "hero-390.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "progression-1024.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "progression-1440.png",
+      "identical": false,
+      "diff_bbox": [
+        48,
+        91,
+        437,
+        663
+      ]
+    },
+    {
+      "image": "progression-320.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "progression-390.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "title-fight-1024.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "title-fight-1440.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "title-fight-320.png",
+      "identical": true,
+      "diff_bbox": null
+    },
+    {
+      "image": "title-fight-390.png",
+      "identical": true,
+      "diff_bbox": null
+    }
+  ],
+  "computed_geometry_typography_records_identical": 1218,
+  "css_before_bytes": 572821,
+  "css_after_bytes": 567943,
+  "fixture": "Week 8; simulated transport; fixed timestamp",
+  "live": "NOT TESTED"
+}

@@ -4,116 +4,26 @@
 // discovered dynamically from the payload. New classes appear automatically
 // as soon as the bot exports them — no frontend change needed.
 
-const FALLBACK = {
-  generated_at: "2026-11-02T20:30:02.965744",
-  season: 2026,
-  current_track: "SimRushWeek-5",
-  current_leaderboard: {
-    "5inch": [
-      { pilot: "DedalosFPV", time: 39.183, quad: "Bahamut" },
-      { pilot: "tomahok", time: 52.293, quad: "Five33 Switchback" },
-      { pilot: "Agorastos", time: 68.537, quad: "Carbix Zero" },
-      { pilot: "Bakarim", time: 120.871, quad: "TBS Oblivion" }
-    ]
-  },
-  season_standings: {
-    "5inch": [
-      { pilot: "Exo_FPV", points: 86, wins: 2, podiums: 4, best: 38.31 },
-      { pilot: "ZOUP", points: 83, wins: 2, podiums: 4, best: 40.165 },
-      { pilot: "TettixPro", points: 57, wins: 0, podiums: 3, best: 42.241 },
-      { pilot: "DedalosFPV", points: 46, wins: 0, podiums: 0, best: 48.537 },
-      { pilot: "Cbeikos", points: 28, wins: 0, podiums: 0, best: 56.123 },
-      { pilot: "tomahok", points: 26, wins: 0, podiums: 0, best: 63.578 },
-      { pilot: "dimbazus", points: 20, wins: 0, podiums: 0, best: 65.008 },
-      { pilot: "anthunder", points: 18, wins: 0, podiums: 1, best: 38.87 },
-      { pilot: "Liapos", points: 18, wins: 0, podiums: 0, best: 70.629 },
-      { pilot: "Agorastos", points: 16, wins: 0, podiums: 0, best: 67.587 },
-      { pilot: "Torque72", points: 3, wins: 0, podiums: 0, best: 110.281 },
-      { pilot: "fpvchucky", points: 2, wins: 0, podiums: 0, best: 149.462 },
-      { pilot: "Pontikos", points: 1, wins: 0, podiums: 0, best: null },
-      { pilot: "gkfpv13", points: 0, wins: 0, podiums: 0, best: null },
-      { pilot: "Bakarim", points: 0, wins: 0, podiums: 0, best: 272.859 },
-      { pilot: "Gaston_FPV", points: 0, wins: 0, podiums: 0, best: 314.214 }
-    ]
-  },
-  history: [
-    { date: "2026-10-11T00:07:15.960303", track: "SimRush Week1", class: "5inch",
-      results: [
-        { pilot: "Exo_FPV", time: 38.31, points: 25 },
-        { pilot: "anthunder", time: 38.87, points: 18 },
-        { pilot: "ZOUP", time: 41.353, points: 15 },
-        { pilot: "TettixPro", time: 44.709, points: 12 },
-        { pilot: "DedalosFPV", time: 50.564, points: 10 },
-        { pilot: "tomahok", time: 66.467, points: 8 },
-        { pilot: "Liapos", time: 70.629, points: 6 },
-        { pilot: "dimbazus", time: 71.886, points: 4 },
-        { pilot: "Agorastos", time: 77.166, points: 2 },
-        { pilot: "fpvchucky", time: 160.283, points: 1 }
-      ],
-      winner: "Exo_FPV", best_time: 38.31, pilots_count: 10, records_broken: 67,
-      quads: { Exo_FPV: "Bahamut", anthunder: "Bahamut", ZOUP: "Five33 Switchback", TettixPro: "Bahamut", DedalosFPV: "Bahamut", tomahok: "Five33 Switchback", Liapos: "Bahamut", dimbazus: "SniperX", Agorastos: "Bahamut", fpvchucky: "Bahamut" } },
-    { date: "2026-10-17T20:41:59.014846", track: "SimRushWeek2", class: "5inch",
-      results: [
-        { pilot: "ZOUP", time: 78.055, points: 25 },
-        { pilot: "Exo_FPV", time: 78.546, points: 18 },
-        { pilot: "TettixPro", time: 85.841, points: 15 },
-        { pilot: "DedalosFPV", time: 102.158, points: 12 },
-        { pilot: "tomahok", time: 128.807, points: 10 },
-        { pilot: "Cbeikos", time: 132.451, points: 8 },
-        { pilot: "Agorastos", time: 134.332, points: 6 },
-        { pilot: "Liapos", time: 140.24, points: 4 },
-        { pilot: "dimbazus", time: 141.878, points: 2 },
-        { pilot: "fpvchucky", time: 377.356, points: 1 }
-      ],
-      winner: "ZOUP", best_time: 78.055, pilots_count: 10, records_broken: 87,
-      quads: { ZOUP: "Bahamut", Exo_FPV: "Bahamut", TettixPro: "Five33 Switchback", DedalosFPV: "Bahamut", tomahok: "Five33 Switchback", Cbeikos: "Five33 Switchback", Agorastos: "BetaFPV 75x", Liapos: "Bahamut", dimbazus: "Bahamut", fpvchucky: "Bahamut" } },
-    { date: "2026-10-24T18:06:02.064241", track: "SimRushWeek3", class: "5inch",
-      results: [
-        { pilot: "Exo_FPV", time: 39.312, points: 25 },
-        { pilot: "ZOUP", time: 40.165, points: 18 },
-        { pilot: "TettixPro", time: 42.241, points: 15 },
-        { pilot: "DedalosFPV", time: 48.537, points: 12 },
-        { pilot: "Cbeikos", time: 56.123, points: 10 },
-        { pilot: "tomahok", time: 63.578, points: 8 },
-        { pilot: "dimbazus", time: 65.008, points: 6 },
-        { pilot: "Agorastos", time: 67.587, points: 4 },
-        { pilot: "Liapos", time: 73.075, points: 2 },
-        { pilot: "Torque72", time: 110.281, points: 1 }
-      ],
-      winner: "Exo_FPV", best_time: 39.312, pilots_count: 13, records_broken: 71,
-      quads: { Exo_FPV: "Bahamut", ZOUP: "Bahamut", TettixPro: "Carbix Zero", DedalosFPV: "Bahamut", Cbeikos: "Five33 Switchback", tomahok: "Five33 Switchback", dimbazus: "Bahamut", Agorastos: "Carbix Zero", Liapos: "Bahamut", Torque72: "Five33 Switchback", gkfpv13: null, fpvchucky: "Carbix Zero", Bakarim: "TBS Oblivion" } },
-    { date: "2026-10-31T18:06:03.392199", track: "SimRushWeek-4", class: "5inch",
-      results: [
-        { pilot: "ZOUP", time: 76.192, points: 25 },
-        { pilot: "Exo_FPV", time: 77.595, points: 18 },
-        { pilot: "TettixPro", time: 90.149, points: 15 },
-        { pilot: "DedalosFPV", time: 93.657, points: 12 },
-        { pilot: "Cbeikos", time: 115.225, points: 10 },
-        { pilot: "dimbazus", time: 134.78, points: 8 },
-        { pilot: "Liapos", time: 150.967, points: 6 },
-        { pilot: "Agorastos", time: 188.394, points: 4 },
-        { pilot: "Torque72", time: 214.556, points: 2 },
-        { pilot: "Pontikos", time: 221.562, points: 1 }
-      ],
-      winner: "ZOUP", best_time: 76.192, pilots_count: 11, records_broken: 71,
-      quads: { ZOUP: "Bahamut", Exo_FPV: "Bahamut", TettixPro: "Five33 Switchback", DedalosFPV: "Bahamut", Cbeikos: "Five33 Switchback", dimbazus: "Bahamut", Liapos: "Bahamut", Agorastos: "Carbix Zero", Torque72: "Five33 Switchback", Pontikos: null, Gaston_FPV: "Five33 Switchback" } }
-  ],
-  // Το fallback είναι snapshot ΜΟΝΟ για να μη μένει άδειο το layout σε offline mode.
-  // Duels/feed/POTW δεν μπαίνουν εδώ επίτηδες: fabricated μονομαχίες σε offline
-  // προβολή θα παραπλανούσαν. Σε error state αυτά τα sections δείχνουν empty state.
-  duels: [],
-  improvements: [],
-  pilot_stats: {},
-  pilot_of_the_week: null,
-  hot_battles: []
-};
+const FALLBACK = {"trackReveal":{"youtube_id":"u55YySUno6I","youtube_url":"https://www.youtube.com/watch?v=u55YySUno6I"},"schema_version":"2.1","generated_at":"2026-11-15T09:25:02+00:00","season":2026,"current_track":"SimRushWeek7","week_no":7,"rounds_completed":6,"track_display":"Sim Rush Week 7","current_leaderboard":{"5inch":[{"pilot":"DedalosFPV","time":53.735,"quad":"Bahamut","pilot_id":"dedalosfpv"},{"pilot":"tomahok","time":73.909,"quad":"Five33 Switchback","pilot_id":"tomahok"},{"pilot":"Cbeikos","time":75.02,"quad":"Bahamut","pilot_id":"cbeikos"},{"pilot":"Agorastos","time":99.853,"quad":"Carbix Zero","pilot_id":"agorastos"}]},"season_standings":{"5inch":[{"pilot":"ZOUP","points":108,"wins":3,"podiums":5,"best":40.165,"pilot_id":"zoup"},{"pilot":"TettixPro","points":97,"wins":1,"podiums":5,"best":34.337,"pilot_id":"tettixpro"},{"pilot":"Exo_FPV","points":86,"wins":2,"podiums":4,"best":38.31,"pilot_id":"exo-fpv"},{"pilot":"DedalosFPV","points":79,"wins":0,"podiums":2,"best":38.398,"pilot_id":"dedalosfpv"},{"pilot":"Cbeikos","points":50,"wins":0,"podiums":0,"best":50.665,"pilot_id":"cbeikos"},{"pilot":"tomahok","points":48,"wins":0,"podiums":0,"best":49.423,"pilot_id":"tomahok"},{"pilot":"anthunder","points":36,"wins":0,"podiums":2,"best":37.39,"pilot_id":"anthunder"},{"pilot":"dimbazus","points":32,"wins":0,"podiums":0,"best":61.365,"pilot_id":"dimbazus"},{"pilot":"Agorastos","points":30,"wins":0,"podiums":0,"best":54.528,"pilot_id":"agorastos"},{"pilot":"Liapos","points":28,"wins":0,"podiums":0,"best":56.973,"pilot_id":"liapos"},{"pilot":"Torque72","points":5,"wins":0,"podiums":0,"best":70.324,"pilot_id":"torque72"},{"pilot":"Pontikos","points":4,"wins":0,"podiums":0,"best":79.658,"pilot_id":"pontikos"},{"pilot":"fpvchucky","points":3,"wins":0,"podiums":0,"best":104.257,"pilot_id":"fpvchucky"},{"pilot":"Bakarim","points":0,"wins":0,"podiums":0,"best":120.871,"pilot_id":"bakarim"},{"pilot":"Gaston_FPV","points":0,"wins":0,"podiums":0,"best":314.214,"pilot_id":"gaston-fpv"},{"pilot":"gkfpv13","points":0,"wins":0,"podiums":0,"best":null,"pilot_id":"gkfpv13"}]},"history":[{"date":"2026-10-11T00:07:15.960303","track":"SimRush Week1","class":"5inch","results":[{"pilot":"Exo_FPV","time":38.31,"points":25,"pilot_id":"exo-fpv"},{"pilot":"anthunder","time":38.87,"points":18,"pilot_id":"anthunder"},{"pilot":"ZOUP","time":41.353,"points":15,"pilot_id":"zoup"},{"pilot":"TettixPro","time":44.709,"points":12,"pilot_id":"tettixpro"},{"pilot":"DedalosFPV","time":50.564,"points":10,"pilot_id":"dedalosfpv"},{"pilot":"tomahok","time":66.467,"points":8,"pilot_id":"tomahok"},{"pilot":"Liapos","time":70.629,"points":6,"pilot_id":"liapos"},{"pilot":"dimbazus","time":71.886,"points":4,"pilot_id":"dimbazus"},{"pilot":"Agorastos","time":77.166,"points":2,"pilot_id":"agorastos"},{"pilot":"fpvchucky","time":160.283,"points":1,"pilot_id":"fpvchucky"}],"winner":"Exo_FPV","best_time":38.31,"pilots_count":10,"records_broken":null,"pb_events":67,"track_display":"Sim Rush Week 1","quads":{"Exo_FPV":"Bahamut","anthunder":"Bahamut","ZOUP":"Five33 Switchback","TettixPro":"Bahamut","DedalosFPV":"Bahamut","tomahok":"Five33 Switchback","Liapos":"Bahamut","dimbazus":"SniperX","Agorastos":"Bahamut","fpvchucky":"Bahamut"},"week":1,"season":2026},{"date":"2026-10-17T20:41:59.014846","track":"SimRushWeek2","class":"5inch","results":[{"pilot":"ZOUP","time":78.055,"points":25,"pilot_id":"zoup"},{"pilot":"Exo_FPV","time":78.546,"points":18,"pilot_id":"exo-fpv"},{"pilot":"TettixPro","time":85.841,"points":15,"pilot_id":"tettixpro"},{"pilot":"DedalosFPV","time":102.158,"points":12,"pilot_id":"dedalosfpv"},{"pilot":"tomahok","time":128.807,"points":10,"pilot_id":"tomahok"},{"pilot":"Cbeikos","time":132.451,"points":8,"pilot_id":"cbeikos"},{"pilot":"Agorastos","time":134.332,"points":6,"pilot_id":"agorastos"},{"pilot":"Liapos","time":140.24,"points":4,"pilot_id":"liapos"},{"pilot":"dimbazus","time":141.878,"points":2,"pilot_id":"dimbazus"},{"pilot":"fpvchucky","time":377.356,"points":1,"pilot_id":"fpvchucky"}],"winner":"ZOUP","best_time":78.055,"pilots_count":10,"records_broken":null,"pb_events":87,"track_display":"Sim Rush Week 2","quads":{"ZOUP":"Bahamut","Exo_FPV":"Bahamut","TettixPro":"Five33 Switchback","DedalosFPV":"Bahamut","tomahok":"Five33 Switchback","Cbeikos":"Five33 Switchback","Agorastos":"BetaFPV 75x","Liapos":"Bahamut","dimbazus":"Bahamut","fpvchucky":"Bahamut"},"week":2,"season":2026},{"date":"2026-10-24T18:06:02.064241","track":"SimRushWeek3","class":"5inch","results":[{"pilot":"Exo_FPV","time":39.312,"points":25,"pilot_id":"exo-fpv"},{"pilot":"ZOUP","time":40.165,"points":18,"pilot_id":"zoup"},{"pilot":"TettixPro","time":42.241,"points":15,"pilot_id":"tettixpro"},{"pilot":"DedalosFPV","time":48.537,"points":12,"pilot_id":"dedalosfpv"},{"pilot":"Cbeikos","time":56.123,"points":10,"pilot_id":"cbeikos"},{"pilot":"tomahok","time":63.578,"points":8,"pilot_id":"tomahok"},{"pilot":"dimbazus","time":65.008,"points":6,"pilot_id":"dimbazus"},{"pilot":"Agorastos","time":67.587,"points":4,"pilot_id":"agorastos"},{"pilot":"Liapos","time":73.075,"points":2,"pilot_id":"liapos"},{"pilot":"Torque72","time":110.281,"points":1,"pilot_id":"torque72"},{"pilot":"gkfpv13","time":129.287,"points":0,"pilot_id":"gkfpv13"},{"pilot":"fpvchucky","time":149.462,"points":0,"pilot_id":"fpvchucky"},{"pilot":"Bakarim","time":272.859,"points":0,"pilot_id":"bakarim"}],"winner":"Exo_FPV","best_time":39.312,"pilots_count":13,"records_broken":null,"pb_events":71,"track_display":"Sim Rush Week 3","quads":{"Exo_FPV":"Bahamut","ZOUP":"Bahamut","TettixPro":"Carbix Zero","DedalosFPV":"Bahamut","Cbeikos":"Five33 Switchback","tomahok":"Five33 Switchback","dimbazus":"Bahamut","Agorastos":"Carbix Zero","Liapos":"Bahamut","Torque72":"Five33 Switchback","fpvchucky":"Carbix Zero","Bakarim":"TBS Oblivion"},"week":3,"season":2026},{"date":"2026-10-31T18:06:03.392199","track":"SimRushWeek-4","class":"5inch","results":[{"pilot":"ZOUP","time":76.192,"points":25,"pilot_id":"zoup"},{"pilot":"Exo_FPV","time":77.595,"points":18,"pilot_id":"exo-fpv"},{"pilot":"TettixPro","time":90.149,"points":15,"pilot_id":"tettixpro"},{"pilot":"DedalosFPV","time":93.657,"points":12,"pilot_id":"dedalosfpv"},{"pilot":"Cbeikos","time":115.225,"points":10,"pilot_id":"cbeikos"},{"pilot":"dimbazus","time":134.78,"points":8,"pilot_id":"dimbazus"},{"pilot":"Liapos","time":150.967,"points":6,"pilot_id":"liapos"},{"pilot":"Agorastos","time":188.394,"points":4,"pilot_id":"agorastos"},{"pilot":"Torque72","time":214.556,"points":2,"pilot_id":"torque72"},{"pilot":"Pontikos","time":221.562,"points":1,"pilot_id":"pontikos"},{"pilot":"Gaston_FPV","time":314.214,"points":0,"pilot_id":"gaston-fpv"}],"winner":"ZOUP","best_time":76.192,"pilots_count":11,"records_broken":null,"pb_events":71,"track_display":"Sim Rush Week 4","quads":{"ZOUP":"Bahamut","Exo_FPV":"Bahamut","TettixPro":"Five33 Switchback","DedalosFPV":"Bahamut","Cbeikos":"Five33 Switchback","dimbazus":"Bahamut","Liapos":"Bahamut","Agorastos":"Carbix Zero","Torque72":"Five33 Switchback","Gaston_FPV":"Five33 Switchback"},"week":4,"season":2026},{"date":"2026-11-07T16:06:02+00:00","track":"SimRushWeek-5","class":"5inch","results":[{"pilot":"TettixPro","time":34.337,"points":25,"pilot_id":"tettixpro"},{"pilot":"anthunder","time":37.39,"points":18,"pilot_id":"anthunder"},{"pilot":"DedalosFPV","time":38.398,"points":15,"pilot_id":"dedalosfpv"},{"pilot":"tomahok","time":49.423,"points":12,"pilot_id":"tomahok"},{"pilot":"Cbeikos","time":50.665,"points":10,"pilot_id":"cbeikos"},{"pilot":"Agorastos","time":54.528,"points":8,"pilot_id":"agorastos"},{"pilot":"Liapos","time":56.973,"points":6,"pilot_id":"liapos"},{"pilot":"dimbazus","time":61.365,"points":4,"pilot_id":"dimbazus"},{"pilot":"Torque72","time":70.324,"points":2,"pilot_id":"torque72"},{"pilot":"Pontikos","time":79.658,"points":1,"pilot_id":"pontikos"},{"pilot":"fpvchucky","time":116.136,"points":0,"pilot_id":"fpvchucky"},{"pilot":"Bakarim","time":120.871,"points":0,"pilot_id":"bakarim"}],"winner":"TettixPro","best_time":34.337,"pilots_count":12,"records_broken":4,"pb_events":60,"track_display":"Sim Rush Week 5","quads":{"TettixPro":"Bahamut","anthunder":"Bahamut","DedalosFPV":"Bahamut","tomahok":"Five33 Switchback","Cbeikos":"Five33 Switchback","Agorastos":"Carbix Zero","Liapos":"Bahamut","dimbazus":"Bahamut","Torque72":"Bahamut","Pontikos":"Five33 Switchback","fpvchucky":"Carbix Zero","Bakarim":"TBS Oblivion"},"week":5,"season":2026},{"date":"2026-11-14T18:06:01.957737","track":"SimRushWeek6","class":"5inch","results":[{"pilot":"ZOUP","time":44.814,"points":25,"pilot_id":"zoup"},{"pilot":"DedalosFPV","time":47.262,"points":18,"pilot_id":"dedalosfpv"},{"pilot":"TettixPro","time":48.155,"points":15,"pilot_id":"tettixpro"},{"pilot":"Cbeikos","time":55.989,"points":12,"pilot_id":"cbeikos"},{"pilot":"tomahok","time":60.88,"points":10,"pilot_id":"tomahok"},{"pilot":"dimbazus","time":67.424,"points":8,"pilot_id":"dimbazus"},{"pilot":"Agorastos","time":68.639,"points":6,"pilot_id":"agorastos"},{"pilot":"Liapos","time":76.027,"points":4,"pilot_id":"liapos"},{"pilot":"Pontikos","time":96.044,"points":2,"pilot_id":"pontikos"},{"pilot":"fpvchucky","time":104.257,"points":1,"pilot_id":"fpvchucky"},{"pilot":"Bakarim","time":206.23,"points":0,"pilot_id":"bakarim"}],"winner":"ZOUP","best_time":44.814,"pilots_count":11,"records_broken":17,"pb_events":84,"track_display":"Sim Rush Week 6","quads":{"ZOUP":"Bahamut","DedalosFPV":"Bahamut","TettixPro":"Bahamut","Cbeikos":"Bahamut","tomahok":"Five33 Switchback","dimbazus":"Bahamut","Agorastos":"Carbix Zero","Liapos":"Bahamut","Pontikos":"Five33 Switchback","fpvchucky":"Carbix Zero","Bakarim":"TBS Oblivion"},"week":6,"season":2026}],"season_chart":{"weeks":["SimRush Week1","SimRushWeek2","SimRushWeek3","SimRushWeek-4","SimRushWeek-5","SimRushWeek6"],"series":{"Agorastos":[2,8,12,16,24,30],"Bakarim":[0,0,0,0,0,0],"Cbeikos":[0,8,18,28,38,50],"DedalosFPV":[10,22,34,46,61,79],"Exo_FPV":[25,43,68,86,86,86],"Gaston_FPV":[0,0,0,0,0,0],"Liapos":[6,10,12,18,24,28],"Pontikos":[0,0,0,1,2,4],"TettixPro":[12,27,42,57,82,97],"Torque72":[0,0,1,3,5,5],"ZOUP":[15,40,58,83,83,108],"anthunder":[18,18,18,18,36,36],"dimbazus":[4,6,12,20,24,32],"fpvchucky":[1,2,2,2,2,3],"gkfpv13":[0,0,0,0,0,0],"tomahok":[8,18,26,26,38,48]}},"insights":{"pilots":[{"pilot":"DedalosFPV","class":"5inch","pos":1,"time":53.735,"first_time":110.979,"prev_time":57.218,"improvements":7,"user_id":387184,"pos_24h":null,"pos_change_24h":null},{"pilot":"tomahok","class":"5inch","pos":2,"time":73.909,"first_time":73.909,"prev_time":null,"improvements":0,"user_id":17641,"pos_24h":null,"pos_change_24h":null},{"pilot":"Cbeikos","class":"5inch","pos":3,"time":75.02,"first_time":82.126,"prev_time":78.991,"improvements":3,"user_id":258063,"pos_24h":null,"pos_change_24h":null},{"pilot":"Agorastos","class":"5inch","pos":4,"time":99.853,"first_time":126.207,"prev_time":101.721,"improvements":4,"user_id":128161,"pos_24h":null,"pos_change_24h":null}],"hours_at_top":{"DedalosFPV":10.58},"race_to_top":[{"pilot":"DedalosFPV","improvements":7},{"pilot":"Agorastos","improvements":4},{"pilot":"Cbeikos","improvements":3}]},"duels":{"active":[],"recent_resolved":[{"id":"duel-c5def778f9de","pilot_a":"dimbazus","pilot_b":"Agorastos","pilot_a_id":"dimbazus","pilot_b_id":"agorastos","track":"SimRushWeek6","class":null,"status":"resolved","created_at":"2026-11-10T21:54:13+00:00","deadline":"2026-11-12T21:54:13+00:00","best_time_a":null,"best_time_b":76.888,"winner":"Agorastos","resolved_at":"2026-11-12T21:55:02.902069+00:00","announced_by":"race_director","related_message_id":null},{"id":"duel-493f6b62c178","pilot_a":"Exo_FPV","pilot_b":"TettixPro","pilot_a_id":"exo-fpv","pilot_b_id":"tettixpro","track":"SimRushWeek3","class":null,"status":"resolved","created_at":"2026-10-23T14:50:04.221342","deadline":"2026-10-24T14:50:04.221380","best_time_a":39.312,"best_time_b":null,"winner":"Exo_FPV","resolved_at":null,"announced_by":null,"related_message_id":null},{"id":"duel-0384a270a500","pilot_a":"Agorastos","pilot_b":"dimbazus","pilot_a_id":"agorastos","pilot_b_id":"dimbazus","track":"SimRushWeek3","class":null,"status":"resolved","created_at":"2026-10-23T14:50:02.563674","deadline":"2026-10-24T14:50:02.563713","best_time_a":null,"best_time_b":65.008,"winner":"dimbazus","resolved_at":null,"announced_by":null,"related_message_id":null}]},"improvements":[{"pilot":"Cbeikos","track":"SimRushWeek7","time":75.02,"delta":3.971,"date":"2026-11-15T08:20:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek7","time":78.991,"delta":3.135,"date":"2026-11-15T08:15:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":53.735,"delta":3.483,"date":"2026-11-15T01:45:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":57.218,"delta":3.134,"date":"2026-11-15T01:35:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek7","time":99.853,"delta":1.868,"date":"2026-11-15T00:10:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek7","time":101.721,"delta":13.556,"date":"2026-11-15T00:05:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek7","time":115.277,"delta":10.93,"date":"2026-11-14T23:55:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek7","time":126.207,"delta":null,"date":"2026-11-14T23:50:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":60.352,"delta":10.422,"date":"2026-11-14T22:55:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":70.774,"delta":8.808,"date":"2026-11-14T22:50:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":79.582,"delta":7.966,"date":"2026-11-14T22:45:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":87.548,"delta":23.431,"date":"2026-11-14T22:40:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek7","time":110.979,"delta":null,"date":"2026-11-14T22:35:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek7","time":82.126,"delta":null,"date":"2026-11-14T21:10:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":47.262,"delta":2.697,"date":"2026-11-14T16:45:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":67.424,"delta":1.67,"date":"2026-11-14T16:10:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":69.094,"delta":0.161,"date":"2026-11-14T16:00:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":69.255,"delta":2.682,"date":"2026-11-14T15:50:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":55.989,"delta":2.949,"date":"2026-11-14T15:45:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":68.639,"delta":1.492,"date":"2026-11-14T15:45:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":70.131,"delta":4.187,"date":"2026-11-14T15:15:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":58.938,"delta":3.274,"date":"2026-11-14T14:50:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":74.318,"delta":2.57,"date":"2026-11-14T12:25:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":60.88,"delta":1.792,"date":"2026-11-14T07:40:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":71.937,"delta":3.758,"date":"2026-11-14T04:40:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":75.695,"delta":1.246,"date":"2026-11-14T04:05:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek6","time":76.027,"delta":2.49,"date":"2026-11-13T23:30:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":49.959,"delta":2.384,"date":"2026-11-13T23:25:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":52.343,"delta":1.06,"date":"2026-11-13T22:55:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":62.672,"delta":2.432,"date":"2026-11-13T08:05:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":62.212,"delta":2.218,"date":"2026-11-13T04:05:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":64.43,"delta":1.117,"date":"2026-11-13T03:55:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":65.547,"delta":16.776,"date":"2026-11-13T03:45:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":82.323,"delta":20.886,"date":"2026-11-13T03:40:02+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek6","time":103.209,"delta":null,"date":"2026-11-13T03:35:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":104.257,"delta":7.338,"date":"2026-11-13T00:45:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":76.888,"delta":0.682,"date":"2026-11-12T19:40:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek6","time":78.517,"delta":9.767,"date":"2026-11-12T14:20:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek6","time":88.284,"delta":1.446,"date":"2026-11-12T14:10:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek6","time":89.73,"delta":0.098,"date":"2026-11-12T14:00:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek6","time":89.828,"delta":null,"date":"2026-11-12T13:55:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":77.57,"delta":0.59,"date":"2026-11-11T19:10:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":44.814,"delta":2.572,"date":"2026-11-11T14:20:03+00:00"},{"pilot":"TettixPro","track":"SimRushWeek6","time":48.155,"delta":3.694,"date":"2026-11-10T19:35:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":47.386,"delta":0.967,"date":"2026-11-10T17:15:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":48.353,"delta":0.292,"date":"2026-11-10T17:05:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":48.645,"delta":0.097,"date":"2026-11-10T16:50:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek6","time":51.849,"delta":6.144,"date":"2026-11-10T16:35:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek6","time":57.993,"delta":24.533,"date":"2026-11-10T16:30:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek6","time":82.526,"delta":null,"date":"2026-11-10T16:25:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":78.16,"delta":2.749,"date":"2026-11-09T19:00:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":80.909,"delta":3.124,"date":"2026-11-09T18:45:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":84.033,"delta":0.958,"date":"2026-11-09T18:40:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":84.991,"delta":7.404,"date":"2026-11-09T18:25:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek6","time":96.044,"delta":7.343,"date":"2026-11-09T17:40:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":48.742,"delta":0.306,"date":"2026-11-09T17:35:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":49.048,"delta":0.368,"date":"2026-11-09T17:30:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":49.416,"delta":0.049,"date":"2026-11-09T17:25:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":49.465,"delta":0.835,"date":"2026-11-09T17:20:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":50.3,"delta":2.244,"date":"2026-11-09T17:05:02+00:00"},{"pilot":"ZOUP","track":"SimRushWeek6","time":52.544,"delta":null,"date":"2026-11-09T16:55:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":76.941,"delta":3.038,"date":"2026-11-09T15:40:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":79.979,"delta":5.921,"date":"2026-11-09T14:30:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":85.9,"delta":4.722,"date":"2026-11-09T14:25:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":90.622,"delta":10.124,"date":"2026-11-09T14:20:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek6","time":100.746,"delta":null,"date":"2026-11-09T14:15:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":65.104,"delta":1.671,"date":"2026-11-09T06:05:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":66.775,"delta":1.865,"date":"2026-11-09T05:55:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":111.595,"delta":1.803,"date":"2026-11-08T21:55:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":113.398,"delta":0.008,"date":"2026-11-08T21:50:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":113.406,"delta":4.535,"date":"2026-11-08T21:25:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":117.941,"delta":4.613,"date":"2026-11-08T20:45:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":122.554,"delta":2.477,"date":"2026-11-08T20:40:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":68.64,"delta":4.495,"date":"2026-11-08T20:25:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":73.135,"delta":0.816,"date":"2026-11-08T20:15:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":73.951,"delta":0.749,"date":"2026-11-08T20:10:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":74.7,"delta":9.608,"date":"2026-11-08T20:05:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":84.308,"delta":42.662,"date":"2026-11-08T19:55:02+00:00"},{"pilot":"tomahok","track":"SimRushWeek6","time":126.97,"delta":null,"date":"2026-11-08T19:50:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":125.031,"delta":4.017,"date":"2026-11-08T19:30:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":129.048,"delta":14.281,"date":"2026-11-08T19:25:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":143.329,"delta":28.502,"date":"2026-11-08T19:15:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":171.831,"delta":11.976,"date":"2026-11-08T19:10:01+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek6","time":183.807,"delta":null,"date":"2026-11-08T19:05:01+00:00"},{"pilot":"Bakarim","track":"SimRushWeek6","time":206.23,"delta":34.109,"date":"2026-11-08T17:35:02+00:00"},{"pilot":"Bakarim","track":"SimRushWeek6","time":240.339,"delta":null,"date":"2026-11-08T17:30:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":53.403,"delta":4.383,"date":"2026-11-07T21:30:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":57.786,"delta":4.778,"date":"2026-11-07T20:05:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":62.564,"delta":9.04,"date":"2026-11-07T20:00:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":71.604,"delta":9.803,"date":"2026-11-07T19:55:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":81.407,"delta":33.66,"date":"2026-11-07T19:50:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek6","time":115.067,"delta":null,"date":"2026-11-07T19:45:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek6","time":103.387,"delta":15.73,"date":"2026-11-07T19:10:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek6","time":119.117,"delta":2.046,"date":"2026-11-07T18:45:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek6","time":121.163,"delta":61.342,"date":"2026-11-07T18:40:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":92.395,"delta":1.208,"date":"2026-11-07T18:35:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek6","time":182.505,"delta":null,"date":"2026-11-07T18:35:02+00:00"},{"pilot":"Agorastos","track":"SimRushWeek6","time":93.603,"delta":4.018,"date":"2026-11-07T18:30:02+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":38.398,"delta":0.785,"date":"2026-11-07T15:40:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek-5","time":79.658,"delta":6.694,"date":"2026-11-07T14:10:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek-5","time":86.352,"delta":0.935,"date":"2026-11-07T14:00:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek-5","time":87.287,"delta":6.532,"date":"2026-11-07T13:30:02+00:00"},{"pilot":"Pontikos","track":"SimRushWeek-5","time":93.819,"delta":null,"date":"2026-11-07T13:25:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek-5","time":56.973,"delta":1.161,"date":"2026-11-05T15:35:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-5","time":61.365,"delta":2.226,"date":"2026-11-05T00:55:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-5","time":63.591,"delta":4.854,"date":"2026-11-05T00:50:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-5","time":68.445,"delta":0.76,"date":"2026-11-05T00:35:02+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-5","time":69.205,"delta":null,"date":"2026-11-05T00:30:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek-5","time":116.136,"delta":3.728,"date":"2026-11-05T00:05:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek-5","time":119.864,"delta":12.353,"date":"2026-11-04T23:40:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek-5","time":132.217,"delta":3.033,"date":"2026-11-04T23:25:02+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek-5","time":135.25,"delta":null,"date":"2026-11-04T23:20:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":34.337,"delta":0.556,"date":"2026-11-04T21:20:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":34.893,"delta":1.224,"date":"2026-11-04T20:40:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":36.117,"delta":0.554,"date":"2026-11-04T20:15:02+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":36.671,"delta":1.952,"date":"2026-11-04T20:10:02+00:00"},{"pilot":"Liapos","track":"SimRushWeek-5","time":58.134,"delta":4.777,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-5","time":72.86,"delta":null,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-5","time":72.602,"delta":0.258,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-5","time":70.324,"delta":2.278,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":64.173,"delta":null,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":61.393,"delta":2.78,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":56.575,"delta":4.818,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":56.437,"delta":0.138,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":51.418,"delta":5.019,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":51.182,"delta":0.236,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":50.783,"delta":0.399,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":39.853,"delta":null,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-5","time":38.623,"delta":1.23,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRushWeek-5","time":49.423,"delta":2.87,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"anthunder","track":"SimRushWeek-5","time":63.988,"delta":null,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"anthunder","track":"SimRushWeek-5","time":38.592,"delta":25.396,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"anthunder","track":"SimRushWeek-5","time":38.096,"delta":0.496,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"anthunder","track":"SimRushWeek-5","time":37.39,"delta":0.706,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-5","time":50.665,"delta":0.118,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":56.738,"delta":1.185,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":54.528,"delta":2.21,"date":"2026-11-03T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":61.894,"delta":4.882,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":58.703,"delta":3.191,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":56.759,"delta":1.944,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":64.615,"delta":3.001,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Pontikos","track":"SimRush-Week5","time":94.192,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Pontikos","track":"SimRush-Week5","time":89.389,"delta":4.803,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Pontikos","track":"SimRush-Week5","time":86.118,"delta":3.271,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":63.878,"delta":0.737,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Pontikos","track":"SimRush-Week5","time":79.125,"delta":6.993,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":62.629,"delta":1.249,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":60.142,"delta":2.487,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRushWeek-5","time":126.726,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRushWeek-5","time":124.883,"delta":1.843,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRushWeek-5","time":57.844,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRushWeek-5","time":52.293,"delta":5.551,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":79.509,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":65.226,"delta":14.283,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRushWeek-5","time":122.189,"delta":2.694,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":47.925,"delta":17.301,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRushWeek-5","time":120.871,"delta":1.318,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":40.455,"delta":7.47,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-5","time":39.183,"delta":1.272,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":78.831,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":68.537,"delta":10.294,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":62.687,"delta":5.85,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":62.622,"delta":0.065,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":62.604,"delta":0.018,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":61.167,"delta":1.437,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":60.411,"delta":0.756,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-5","time":57.923,"delta":2.488,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek-5","time":65.848,"delta":null,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek-5","time":62.911,"delta":2.937,"date":"2026-11-02T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":78.006,"delta":null,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":58.118,"delta":19.888,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":50.916,"delta":7.202,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":49.622,"delta":1.294,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":46.45,"delta":3.172,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":44.394,"delta":2.056,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":42.776,"delta":1.618,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":41.047,"delta":1.729,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRush-Week5","time":143.136,"delta":2.163,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRush-Week5","time":37.279,"delta":2.504,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRush-Week5","time":142.241,"delta":null,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRush-Week5","time":63.526,"delta":78.715,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"tomahok","track":"SimRush-Week5","time":60.855,"delta":2.671,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":83.104,"delta":null,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":73.5,"delta":9.604,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRush-Week5","time":67.616,"delta":5.884,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRush-Week5","time":67.646,"delta":null,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":40.209,"delta":0.838,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRush-Week5","time":37.517,"delta":2.692,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRush-Week5","time":62.545,"delta":5.101,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":126.649,"delta":null,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":74.724,"delta":51.925,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":69.19,"delta":5.534,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRush-Week5","time":66.776,"delta":2.414,"date":"2026-11-01T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRush-Week5","time":81.201,"delta":null,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRush-Week5","time":145.299,"delta":null,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRush-Week5","time":52.864,"delta":null,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRush-Week5","time":78.915,"delta":2.286,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRush-Week5","time":39.86,"delta":13.004,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRush-Week5","time":39.783,"delta":0.077,"date":"2026-10-31T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":192.57,"delta":7.505,"date":"2026-10-30T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":188.394,"delta":4.176,"date":"2026-10-30T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":76.192,"delta":0.084,"date":"2026-10-30T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":93.657,"delta":3.496,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":289.167,"delta":null,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":268.545,"delta":20.622,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":264.611,"delta":3.934,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":245.132,"delta":19.479,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":222.813,"delta":22.319,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek-4","time":200.075,"delta":22.738,"date":"2026-10-29T00:00:00+00:00"},{"pilot":"Gaston_FPV","track":"SimRushWeek-4","time":423.316,"delta":null,"date":"2026-10-28T00:00:00+00:00"},{"pilot":"Gaston_FPV","track":"SimRushWeek-4","time":413.692,"delta":9.624,"date":"2026-10-28T00:00:00+00:00"},{"pilot":"Gaston_FPV","track":"SimRushWeek-4","time":372.476,"delta":41.216,"date":"2026-10-28T00:00:00+00:00"},{"pilot":"Gaston_FPV","track":"SimRushWeek-4","time":318.935,"delta":53.541,"date":"2026-10-28T00:00:00+00:00"},{"pilot":"Gaston_FPV","track":"SimRushWeek-4","time":314.214,"delta":4.721,"date":"2026-10-28T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":239.327,"delta":0.159,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":218.621,"delta":20.706,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":214.556,"delta":4.065,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":138.769,"delta":4.617,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":97.153,"delta":4.795,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":134.78,"delta":3.989,"date":"2026-10-27T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":120.021,"delta":3.276,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":116.869,"delta":3.152,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":84.187,"delta":1.14,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":82.198,"delta":1.989,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":82.191,"delta":0.007,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":297.671,"delta":null,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":266.231,"delta":31.44,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek-4","time":239.486,"delta":26.745,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":77.986,"delta":4.205,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":76.276,"delta":1.71,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":110.5,"delta":6.369,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":101.948,"delta":8.552,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":122.972,"delta":0.333,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":116.27,"delta":6.702,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":115.225,"delta":1.045,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek-4","time":150.967,"delta":2.185,"date":"2026-10-26T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":293.952,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":206.298,"delta":87.654,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":170.475,"delta":35.823,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":141.835,"delta":28.64,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":130.852,"delta":10.983,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":130.844,"delta":0.008,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":120.875,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":95.538,"delta":25.337,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-4","time":112.081,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":124.665,"delta":6.179,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-4","time":103.202,"delta":8.879,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":241.153,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-4","time":99.296,"delta":3.906,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":212.237,"delta":28.916,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":89.978,"delta":5.56,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":210.42,"delta":1.817,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":190.177,"delta":20.243,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":177.71,"delta":12.467,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":164.272,"delta":13.438,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":156.768,"delta":7.504,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Cbeikos","track":"SimRushWeek-4","time":123.305,"delta":1.36,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"TettixPro","track":"SimRushWeek-4","time":90.149,"delta":9.147,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Exo_FPV","track":"SimRushWeek-4","time":83.778,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Exo_FPV","track":"SimRushWeek-4","time":77.595,"delta":6.183,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek-4","time":143.386,"delta":13.382,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":85.938,"delta":4.04,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":214.109,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":158.381,"delta":55.728,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":154.593,"delta":3.788,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":130.528,"delta":24.065,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"DedalosFPV","track":"SimRushWeek-4","time":123.297,"delta":7.231,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek-4","time":85.327,"delta":0.611,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek-4","time":156.759,"delta":null,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek-4","time":153.152,"delta":3.607,"date":"2026-10-25T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek3","time":40.165,"delta":0.208,"date":"2026-10-24T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek3","time":121.773,"delta":null,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"Torque72","track":"SimRushWeek3","time":110.281,"delta":11.492,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"Exo_FPV","track":"SimRushWeek3","time":39.312,"delta":1.285,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":68.305,"delta":0.887,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek3","time":74.943,"delta":null,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"Liapos","track":"SimRushWeek3","time":73.075,"delta":1.868,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":65.633,"delta":2.672,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":65.008,"delta":0.625,"date":"2026-10-23T00:00:00+00:00"},{"pilot":"ZOUP","track":"SimRushWeek3","time":40.373,"delta":1.508,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":74.916,"delta":2.497,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":74.122,"delta":0.794,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":73.94,"delta":0.182,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":73.367,"delta":0.573,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":72.637,"delta":0.73,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":72.154,"delta":0.483,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":70.691,"delta":1.463,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":268.799,"delta":null,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":190.575,"delta":78.224,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":69.459,"delta":1.232,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":189.875,"delta":0.7,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":176.076,"delta":13.799,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":174.768,"delta":1.308,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":159.105,"delta":15.663,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":156.532,"delta":2.573,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"fpvchucky","track":"SimRushWeek3","time":149.462,"delta":7.07,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"Bakarim","track":"SimRushWeek3","time":272.859,"delta":null,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"dimbazus","track":"SimRushWeek3","time":69.192,"delta":0.267,"date":"2026-10-22T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek3","time":71.175,"delta":0.44,"date":"2026-10-20T00:00:00+00:00"},{"pilot":"Agorastos","track":"SimRushWeek3","time":70.034,"delta":1.141,"date":"2026-10-20T00:00:00+00:00"}],"pilot_stats":{"ZOUP":{"pbs":45,"tracks_improved":5,"best_improvement_pct":5.43},"dimbazus":{"pbs":71,"tracks_improved":7,"best_improvement_pct":10.05},"TettixPro":{"pbs":30,"tracks_improved":7,"best_improvement_pct":29.73},"Liapos":{"pbs":24,"tracks_improved":7,"best_improvement_pct":11.06},"Agorastos":{"pbs":72,"tracks_improved":8,"best_improvement_pct":11.76},"tomahok":{"pbs":35,"tracks_improved":6,"best_improvement_pct":33.6},"DedalosFPV":{"pbs":68,"tracks_improved":8,"best_improvement_pct":29.25},"fpvchucky":{"pbs":27,"tracks_improved":5,"best_improvement_pct":16.59},"Exo_FPV":{"pbs":23,"tracks_improved":4,"best_improvement_pct":null},"anthunder":{"pbs":10,"tracks_improved":2,"best_improvement_pct":null},"Cbeikos":{"pbs":45,"tracks_improved":6,"best_improvement_pct":20.38},"Bakarim":{"pbs":9,"tracks_improved":4,"best_improvement_pct":14.19},"Torque72":{"pbs":18,"tracks_improved":4,"best_improvement_pct":null},"Gaston_FPV":{"pbs":5,"tracks_improved":1,"best_improvement_pct":null},"Pontikos":{"pbs":13,"tracks_improved":3,"best_improvement_pct":33.61}},"pilot_of_the_week":{"pilot":"DedalosFPV","track":"SimRushWeek7","first_time":110.979,"best_time":53.735,"improvement_pct":51.58,"position":1,"pb_events":7,"criteria":{"top_n":8,"min_pb_events":3,"rule":"Μεγαλύτερη % βελτίωση μεταξύ πιλότων του top-8 με >= 3 PBs στην πίστα (A5)."}},"hot_battles":[{"leader":"tomahok","chaser":"Cbeikos","gap":1.111,"days":0,"class":"5inch","opened":false},{"leader":"Agorastos","chaser":"dimbazus","gap":0.053,"days":0,"class":"5inch","opened":true,"was_gap":0.053},{"leader":"Cbeikos","chaser":"tomahok","gap":0.46,"days":0,"class":"5inch","opened":true,"was_gap":0.46},{"leader":"dimbazus","chaser":"Agorastos","gap":0.629,"days":0,"class":"5inch","opened":true,"was_gap":0.629},{"leader":"Liapos","chaser":"Agorastos","gap":0.861,"days":0,"class":"5inch","opened":true,"was_gap":0.861}],"track_reveal":null,"race_director_messages":[{"date":"2026-11-14T16:06:02+00:00","text":"🏆 Εβδομάδα ολοκληρώθηκε: «SimRushWeek6» [5inch]\n🥇 **ZOUP**  44.814s  (+25)\n🥈 **DedalosFPV**  47.262s  (+18)\n🥉 **TettixPro**  48.155s  (+15)\n#4 **Cbeikos**  55.989s  (+12)\n#5 **tomahok**  60.880s  (+10)\n#6 **dimbazus**  67.424s  (+8)\n#7 **Agorastos**  68.639s  (+6)\n#8 **Liapos**  76.027s  (+4)\n#9 **Pontikos**  96.044s  (+2)\n#10 **fpvchucky**  104.257s  (+1)\n#11 **Bakarim**  206.230s  (+0)","tag":"announcement","id":"rd-fd4c929d83","event_type":"unknown","category":"general","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T16:06:02+00:00","expires_at":null},{"date":"2026-11-14T16:06:02+00:00","text":"📊 Βαθμολογία σεζόν [5inch]\n**1.** ZOUP — 108 βαθμοί\n**2.** TettixPro — 97 βαθμοί\n**3.** Exo_FPV — 86 βαθμοί\n**4.** DedalosFPV — 79 βαθμοί\n**5.** Cbeikos — 50 βαθμοί\n**6.** tomahok — 48 βαθμοί\n**7.** anthunder — 36 βαθμοί\n**8.** dimbazus — 32 βαθμοί\n**9.** Agorastos — 30 βαθμοί\n**10.** Liapos — 28 βαθμοί","tag":"announcement","id":"rd-cdd4748b0d","event_type":"unknown","category":"championship","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T16:06:02+00:00","expires_at":null},{"date":"2026-11-14T16:06:03+00:00","text":"🌟 Πιλότος της εβδομάδας\n**fpvchucky** — μεγαλύτερη βελτίωμα σεζόν: **+10.2%** (116.136s → 104.257s)\nΣε σχέση με την προηγούμενη εβδομάδα (SimRushWeek-5)","tag":"announcement","id":"rd-df61534c88","event_type":"unknown","category":"community","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T16:06:03+00:00","expires_at":null},{"date":"2026-11-14T17:50:13+00:00","text":"📢 Άνοιξε ο διάδρομος: «SimRushWeek7»! Καλημέρα και καλές προσγειώσεις! 🛬\n(Auto Leaderboard Upload: ON)","tag":"announcement","id":"rd-81cce15877","event_type":"unknown","category":"track_reveal","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T17:50:13+00:00","expires_at":null},{"date":"2026-11-14T18:16:50+00:00","text":"🎖️ Τίτλοι εβδομάδας\n🏆 Week Champion — @ZOUP · νικητής του τεμαχίου — τα λέει το ταμείο! 🎰\n🟢 PB Machine — @DedalosFPV · κουρεύει χρόνο με το κιλό — ζύγισέ τον! ⚖️\n🔵 Rising Star — @TettixPro · από το καλάθι των αχρήστων κατευθείαν στα φώτα! 🔦\n🟢 PB Machine — @Cbeikos · σπάει τον εαυτό του σαν αυγά — 5+ φορές μέσα στην εβδομάδα! 🥚\n🟢 PB Machine — @tomahok · σπάει τον εαυτό του σαν αυγά — 5+ φορές μέσα στην εβδομάδα! 🥚\n🟢 PB Machine — @dimbazus · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — @Agorastos · σπάει τον εαυτό του σαν αυγά — 5+ φορές μέσα στην εβδομάδα! 🥚\n🟢 PB Machine — @Liapos · σπάει τον εαυτό του σαν αυγά — 5+ φορές μέσα στην εβδομάδα! 🥚\n🟢 PB Machine — @pontikos · κουρεύει χρόνο με το κιλό — ζύγισέ τον! ⚖️\n🟢 PB Machine — @fpvchucky · κουρεύει χρόνο με το κιλό — ζύγισέ τον! ⚖️","tag":"announcement","id":"rd-94044f1935","event_type":"unknown","category":"championship","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T18:16:50+00:00","expires_at":null},{"date":"2026-11-14T18:20:33+00:00","text":"🎖️ Τίτλοι εβδομάδας\n🏆 Week Champion — **ZOUP** · πήρε το στέμμα της εβδομάδας — όλοι οι υπόλοιποι να το ζητήσουν σε ρεβάνς! 👑\n🟢 PB Machine — **DedalosFPV** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🔵 Rising Star — **TettixPro** · ανέτειλε σαν πύραυλος — 15%+ βελτίωση και δεν τελείωσε ακόμα! 🚀\n🟢 PB Machine — **Cbeikos** · κουρεύει χρόνο με το κιλό — ζύγισέ τον! ⚖️\n🟢 PB Machine — **tomahok** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — **dimbazus** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — **Agorastos** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — **Liapos** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — **Pontikos** · εργοστάσιο προσωπικών ρεκόρ — δουλεύει και υπερωρίες! 🏭\n🟢 PB Machine — **fpvchucky** · κουρεύει χρόνο με το κιλό — ζύγισέ τον! ⚖️","tag":"announcement","id":"rd-666739c152","event_type":"unknown","category":"championship","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T18:20:33+00:00","expires_at":null},{"date":"2026-11-14T19:10:05+00:00","text":"[5inch] «SimRushWeek7»\n🎰 Ο **Cbeikos** ξαναχτύπησε: 82.126s! Τα λέει το ταμείο, όχι εγώ! 🧾","tag":"announcement","id":"rd-383368ce6d","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T19:10:05+00:00","expires_at":null},{"date":"2026-11-14T20:35:03+00:00","text":"[5inch] «SimRushWeek7»\n🧑‍🚒 Φωτιά στα props, ΟΧΙ στη μπαταρία: **DedalosFPV** με 110.979s!","tag":"announcement","id":"rd-ab56a78bba","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T20:35:03+00:00","expires_at":null},{"date":"2026-11-14T20:40:04+00:00","text":"[5inch] «SimRushWeek7»\n🛝 Τσουλήθρα στον αέρα: **DedalosFPV** - 87.548s στην «SimRushWeek7»!\nΗ σεζόν δεν κερδίζεται στον καναπέ! 🛋️❌","tag":"announcement","id":"rd-75527975bc","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T20:40:04+00:00","expires_at":null},{"date":"2026-11-14T20:45:04+00:00","text":"[5inch] «SimRushWeek7»\nΣας το είπα, σας το ξαναλέω: ο **DedalosFPV** είναι στο κόλπο! 79.582s στην «SimRushWeek7»! 🎤","tag":"announcement","id":"rd-f3a2a101c3","event_type":"unknown","category":"rivalries","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T20:45:04+00:00","expires_at":null},{"date":"2026-11-14T20:50:04+00:00","text":"[5inch] «SimRushWeek7»\n🎭 Plot twist! Ο **DedalosFPV** αφαίρεσε τον τίτλο από τον **tomahok** - 70.774s στην «SimRushWeek7»! Το στέμμα βαραίνει... 👑\nΑυτά. Καλό βράδυ Ελλάδα - κάποιοι έχουν δουλειά να κάνουν! 🌙","tag":"announcement","id":"rd-3eb01ae8e0","event_type":"unknown","category":"rivalries","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T20:50:04+00:00","expires_at":null},{"date":"2026-11-14T20:55:03+00:00","text":"[5inch] «SimRushWeek7»\n🚨 ΣΥΝΑΓΕΡΜΟΣ στην «SimRushWeek7»! Ο **DedalosFPV** με 60.352s ανέβηκε στον θρόνο!","tag":"announcement","id":"rd-aee7e446b3","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T20:55:03+00:00","expires_at":null},{"date":"2026-11-14T21:50:03+00:00","text":"[5inch] «SimRushWeek7»\n🎤 «Και τώρα, ο αγαπημένος σας **Agorastos**!» — το κοινό παραληρεί: 126.207s! 👏\nΑυτά. Καλό βράδυ Ελλάδα - κάποιοι έχουν δουλειά να κάνουν! 🌙","tag":"announcement","id":"rd-ba304af95d","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T21:50:03+00:00","expires_at":null},{"date":"2026-11-14T21:55:03+00:00","text":"[5inch] «SimRushWeek7»\nΤΕΛΟΣ ΠΑΝΤΩΝ... **Agorastos** με 115.277s - προχωράμε, έχουμε δουλειά! 💼","tag":"announcement","id":"rd-68d114c6d1","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T21:55:03+00:00","expires_at":null},{"date":"2026-11-14T22:05:03+00:00","text":"[5inch] «SimRushWeek7»\n🎻 Βιολί δεύτερο: ο **Agorastos** συνοδεύει την ορχήστρα με 101.721s! 🎼\nΠοιος θα τον καθίσει; 👀","tag":"announcement","id":"rd-5c53c397c7","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T22:05:03+00:00","expires_at":null},{"date":"2026-11-14T22:10:04+00:00","text":"[5inch] «SimRushWeek7»\n🎩 Ο μάγος **Agorastos** εξαφάνισε χρόνο — άφησε μόνο 99.853s! Χειροκρότημα! 🐇","tag":"announcement","id":"rd-5a4019fec5","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T22:10:04+00:00","expires_at":null},{"date":"2026-11-14T23:35:06+00:00","text":"[5inch] «SimRushWeek7»\n🎯 ΒΟΥΛΙΑΞΕ! **DedalosFPV** -> 57.218s στην «SimRushWeek7» - κάποιος έχασε το στέμμα!","tag":"announcement","id":"rd-fb12440097","event_type":"unknown","category":"rivalries","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T23:35:06+00:00","expires_at":null},{"date":"2026-11-14T23:45:05+00:00","text":"[5inch] «SimRushWeek7»\n⚡ Ο μετεωρολόγος προειδοποιεί: αστραπές στην «SimRushWeek7»! **DedalosFPV** -> 53.735s! ⛈️","tag":"announcement","id":"rd-87fe25387b","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-14T23:45:05+00:00","expires_at":null},{"date":"2026-11-15T06:15:04+00:00","text":"[5inch] «SimRushWeek7»\n🧂 Έριξε αλάτι στην πίστα για γούρι: **Cbeikos** με 78.991s - πέτυχε!\nΤι να σας πω... το #1 δεν θα πάρει το αυτοκίνητο μόνο του! 🚗","tag":"announcement","id":"rd-a64f64c804","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-15T06:15:04+00:00","expires_at":null},{"date":"2026-11-15T06:20:04+00:00","text":"[5inch] «SimRushWeek7»\n🚿 Ξέπλυνε τα δευτερόλεπτα ο **Cbeikos**: 75.020s στην «SimRushWeek7»!\nΗ πόρτα του #1 είναι ανοιχτή... 🚪","tag":"announcement","id":"rd-1235c75bb7","event_type":"unknown","category":"timing","priority":"normal","pilots":[],"pilot_ids":[],"track":"SimRushWeek7","class":null,"week":7,"season":2026,"related_duel_id":null,"metadata":{},"created_at":"2026-11-15T06:20:04+00:00","expires_at":null}],"avatars":{},"weekly_titles":[{"week":"SimRushWeek6","awarded_at":"2026-11-14T20:14:31+02:00","titles":[{"pilot":"ZOUP","pilot_id":"zoup","title":"Week Champion","desc":"πρωταθλητής εβδομάδας"},{"pilot":"DedalosFPV","pilot_id":"dedalosfpv","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"TettixPro","pilot_id":"tettixpro","title":"Rising Star","desc":"βελτίωση 15%+ στην πίστα"},{"pilot":"Cbeikos","pilot_id":"cbeikos","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"tomahok","pilot_id":"tomahok","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"dimbazus","pilot_id":"dimbazus","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"Agorastos","pilot_id":"agorastos","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"Liapos","pilot_id":"liapos","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"Pontikos","pilot_id":"pontikos","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"},{"pilot":"fpvchucky","pilot_id":"fpvchucky","title":"PB Machine","desc":"5+ βελτιώσεις στην πίστα"}]}],"pilots":{"agorastos":{"pilot_id":"agorastos","callsign":"Agorastos","avatar_url":null,"discord":null,"user_id":128161,"season":{"class":"5inch","points":30,"wins":0,"podiums":0,"best":54.528,"position":9,"previous_position":8,"position_change":-1,"points_change":6,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":{"track":"SimRushWeek7","class":"5inch","current_position":4,"previous_position":null,"position_change":null,"comparison_period":null,"best_time":99.853,"previous_best_time":101.721,"time_improvement":1.868,"first_time":126.207},"stats":{"pbs":72,"tracks_improved":8,"best_improvement_pct":11.76}},"anthunder":{"pilot_id":"anthunder","callsign":"anthunder","avatar_url":null,"discord":null,"user_id":null,"season":{"class":"5inch","points":36,"wins":0,"podiums":2,"best":37.39,"position":7,"previous_position":7,"position_change":0,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":10,"tracks_improved":2,"best_improvement_pct":null}},"bakarim":{"pilot_id":"bakarim","callsign":"Bakarim","avatar_url":null,"discord":null,"user_id":418059,"season":{"class":"5inch","points":0,"wins":0,"podiums":0,"best":120.871,"position":14,"previous_position":14,"position_change":0,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":9,"tracks_improved":4,"best_improvement_pct":14.19}},"cbeikos":{"pilot_id":"cbeikos","callsign":"Cbeikos","avatar_url":null,"discord":null,"user_id":258063,"season":{"class":"5inch","points":50,"wins":0,"podiums":0,"best":50.665,"position":5,"previous_position":6,"position_change":1,"points_change":12,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":{"track":"SimRushWeek7","class":"5inch","current_position":3,"previous_position":null,"position_change":null,"comparison_period":null,"best_time":75.02,"previous_best_time":78.991,"time_improvement":3.971,"first_time":82.126},"stats":{"pbs":45,"tracks_improved":6,"best_improvement_pct":20.38}},"dedalosfpv":{"pilot_id":"dedalosfpv","callsign":"DedalosFPV","avatar_url":null,"discord":null,"user_id":387184,"season":{"class":"5inch","points":79,"wins":0,"podiums":2,"best":38.398,"position":4,"previous_position":4,"position_change":0,"points_change":18,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":{"track":"SimRushWeek7","class":"5inch","current_position":1,"previous_position":null,"position_change":null,"comparison_period":null,"best_time":53.735,"previous_best_time":57.218,"time_improvement":3.483,"first_time":110.979},"stats":{"pbs":68,"tracks_improved":8,"best_improvement_pct":29.25}},"dimbazus":{"pilot_id":"dimbazus","callsign":"dimbazus","avatar_url":null,"discord":null,"user_id":309918,"season":{"class":"5inch","points":32,"wins":0,"podiums":0,"best":61.365,"position":8,"previous_position":10,"position_change":2,"points_change":8,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":71,"tracks_improved":7,"best_improvement_pct":10.05}},"exo-fpv":{"pilot_id":"exo-fpv","callsign":"Exo_FPV","avatar_url":null,"discord":null,"user_id":null,"season":{"class":"5inch","points":86,"wins":2,"podiums":4,"best":38.31,"position":3,"previous_position":1,"position_change":-2,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":23,"tracks_improved":4,"best_improvement_pct":null}},"fpvchucky":{"pilot_id":"fpvchucky","callsign":"fpvchucky","avatar_url":null,"discord":null,"user_id":451407,"season":{"class":"5inch","points":3,"wins":0,"podiums":0,"best":104.257,"position":13,"previous_position":13,"position_change":0,"points_change":1,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":27,"tracks_improved":5,"best_improvement_pct":16.59}},"gaston-fpv":{"pilot_id":"gaston-fpv","callsign":"Gaston_FPV","avatar_url":null,"discord":null,"user_id":null,"season":{"class":"5inch","points":0,"wins":0,"podiums":0,"best":314.214,"position":15,"previous_position":15,"position_change":0,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":5,"tracks_improved":1,"best_improvement_pct":null}},"gkfpv13":{"pilot_id":"gkfpv13","callsign":"gkfpv13","avatar_url":null,"discord":null,"user_id":null,"season":{"class":"5inch","points":0,"wins":0,"podiums":0,"best":null,"position":16,"previous_position":16,"position_change":0,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":null},"liapos":{"pilot_id":"liapos","callsign":"Liapos","avatar_url":null,"discord":null,"user_id":155181,"season":{"class":"5inch","points":28,"wins":0,"podiums":0,"best":56.973,"position":10,"previous_position":9,"position_change":-1,"points_change":4,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":24,"tracks_improved":7,"best_improvement_pct":11.06}},"pontikos":{"pilot_id":"pontikos","callsign":"Pontikos","avatar_url":null,"discord":null,"user_id":150985,"season":{"class":"5inch","points":4,"wins":0,"podiums":0,"best":79.658,"position":12,"previous_position":12,"position_change":0,"points_change":2,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":13,"tracks_improved":3,"best_improvement_pct":33.61}},"tettixpro":{"pilot_id":"tettixpro","callsign":"TettixPro","avatar_url":null,"discord":null,"user_id":372096,"season":{"class":"5inch","points":97,"wins":1,"podiums":5,"best":34.337,"position":2,"previous_position":3,"position_change":1,"points_change":15,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":30,"tracks_improved":7,"best_improvement_pct":29.73}},"tomahok":{"pilot_id":"tomahok","callsign":"tomahok","avatar_url":null,"discord":null,"user_id":17641,"season":{"class":"5inch","points":48,"wins":0,"podiums":0,"best":49.423,"position":6,"previous_position":5,"position_change":-1,"points_change":10,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":{"track":"SimRushWeek7","class":"5inch","current_position":2,"previous_position":null,"position_change":null,"comparison_period":null,"best_time":73.909,"previous_best_time":null,"time_improvement":null,"first_time":73.909},"stats":{"pbs":35,"tracks_improved":6,"best_improvement_pct":33.6}},"torque72":{"pilot_id":"torque72","callsign":"Torque72","avatar_url":null,"discord":null,"user_id":null,"season":{"class":"5inch","points":5,"wins":0,"podiums":0,"best":70.324,"position":11,"previous_position":11,"position_change":0,"points_change":0,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":18,"tracks_improved":4,"best_improvement_pct":null}},"zoup":{"pilot_id":"zoup","callsign":"ZOUP","avatar_url":null,"discord":null,"user_id":35025,"season":{"class":"5inch","points":108,"wins":3,"podiums":5,"best":40.165,"position":1,"previous_position":2,"position_change":1,"points_change":25,"comparison_period":"previous_completed_week","comparison_reference":"SimRushWeek6"},"current_week":null,"stats":{"pbs":45,"tracks_improved":5,"best_improvement_pct":5.43}}},"hall_of_fame":{"period":{"type":"season","season":2026,"weeks_completed":6,"tracks":["SimRush Week1","SimRushWeek-4","SimRushWeek-5","SimRushWeek2","SimRushWeek3","SimRushWeek6"],"note":"Υπολογίζεται από τα season_standings/history/pilot_stats του ίδιου export — όχι χειροκίνητες διακρίσεις."},"classes":{"5inch":[{"key":"most_points","title":"Κορυφή βαθμολογίας","holders":[{"pilot_id":"zoup","callsign":"ZOUP","value":108}]},{"key":"most_wins","title":"Περισσότερες νίκες","holders":[{"pilot_id":"zoup","callsign":"ZOUP","value":3}]},{"key":"most_podiums","title":"Περισσότερα βάθρα","holders":[{"pilot_id":"tettixpro","callsign":"TettixPro","value":5},{"pilot_id":"zoup","callsign":"ZOUP","value":5}]},{"key":"best_time_season","title":"Ταχύτερος χρόνος σεζόν","holders":[{"pilot_id":"tettixpro","callsign":"TettixPro","value":34.337}],"track":"SimRushWeek7"}]},"overall":[{"key":"most_pbs","title":"Περισσότερα προσωπικά ρεκόρ","holders":[{"pilot_id":"agorastos","callsign":"Agorastos","value":72}]},{"key":"biggest_improvement","title":"Μεγαλύτερη % βελτίωση","holders":[{"pilot_id":"pontikos","callsign":"Pontikos","value":33.61}]}]}};
 
 const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data/main/site_data.json";
 // Το GitHub API σερβίρει το ίδιο αρχείο με cache μόνο 60" (το raw.githubusercontent
 // έχει CDN cache 5' και ΑΓΝΟΕΙ τα query params — ο cache-buster εκεί δεν δουλεύει).
 const API_URL = "https://api.github.com/repos/alefas9/velocidrone-bot-data/contents/site_data.json";
+// Optional same-origin/Worker gateway. Leave unset during local development.
+// This does not change the bot or its export format.
+const DRH_DATA_GATEWAY = typeof window !== "undefined" &&
+  typeof window.DRH_SITE_CONFIG?.dataGateway === "string" &&
+  /^https:\/\//i.test(window.DRH_SITE_CONFIG.dataGateway)
+    ? window.DRH_SITE_CONFIG.dataGateway : null;
 const REFRESH_MS = 2 * 60 * 1000;
 const DEFAULT_CLASS = "5inch";
+
+// Release contract: raw bot values are never coerced from null/blank/boolean.
+const numeric = v => typeof v === "number" || (typeof v === "string" && v.trim() !== "") ? Number(v) : NaN;
+const lapNumber = v => { const n = numeric(v); return Number.isFinite(n) && n > 0 ? n : NaN; };
+const exportTimestamp = v => { const s = String(v || ""); return Date.parse(s.includes("T") && !/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s) ? s + "Z" : s); };
+const record = v => !!v && typeof v === "object" && !Array.isArray(v);
 
 // ---- class helpers -----------------------------------------------------------
 
@@ -148,8 +58,8 @@ function discoverClasses(d) {
 
 function computeDerived(d, cls) {
   cls = cls || DEFAULT_CLASS;
-  const standings = (d.season_standings && d.season_standings[cls]) || [];
-  const currentLb = (d.current_leaderboard && d.current_leaderboard[cls]) || [];
+  const standings = ((d.season_standings && d.season_standings[cls]) || []).map(r => ({...r, points: numeric(r.points), best: Number.isFinite(lapNumber(r.best)) ? lapNumber(r.best) : null}));
+  const currentLb = ((d.current_leaderboard && d.current_leaderboard[cls]) || []).map(r => ({...r, time: Number.isFinite(lapNumber(r.time)) ? lapNumber(r.time) : null}));
 
   // history weeks of THIS class only — untagged entries count as the default class
   const weeks = (d.history || [])
@@ -157,30 +67,20 @@ function computeDerived(d, cls) {
     .map((h, i) => ({
       n: i + 1,
       label: "W" + (i + 1),
+      week: h.week != null ? Number(h.week) : null,
+      season: h.season != null ? Number(h.season) : null,
       track: h.track,
       date: h.date,
       winner: h.winner,
       best: h.best_time,
-      records: h.records_broken || 0,
+      // v2.1: records_broken μπορεί να είναι null (άγνωστο σε παλιά exports) — ποτέ fake 0
+      records: h.records_broken != null ? h.records_broken : null,
+      pbs: h.pb_events != null ? h.pb_events : null,
+      trackDisplay: h.track_display || h.track,
       pilots: h.pilots_count || (h.results || []).length,
-      results: (h.results || []).map((r, j) => ({ ...r, rank: j + 1 })),
+      results: (h.results || []).map((r, j) => ({ ...r, time: Number.isFinite(lapNumber(r.time)) ? lapNumber(r.time) : null, points: r.points == null ? null : numeric(r.points), rank: j + 1 })),
       quads: h.quads || {}
     }));
-
-  // cumulative points progression per pilot
-  const progression = {}; // pilot -> [cumPoints after each week]
-  const pilots = new Set();
-  weeks.forEach(w => w.results.forEach(r => pilots.add(r.pilot)));
-  pilots.forEach(p => progression[p] = []);
-  const cum = {};
-  [...pilots].forEach(p => (cum[p] = 0));
-  weeks.forEach(w => {
-    w.results.forEach(r => (cum[r.pilot] = (cum[r.pilot] || 0) + (r.points || 0)));
-    [...pilots].forEach(p => progression[p].push(cum[p] || 0));
-  });
-  // pilots in standings but never in a week's results (new season, no flights yet):
-  // give them a flat zero line so charts/lookups never hit undefined.
-  standings.forEach(s => { if (!progression[s.pilot]) progression[s.pilot] = weeks.map(() => 0); });
 
   // per-pilot profile cards — built from standings AND current leaderboard,
   // so a brand-new pilot with no season points still opens a drawer.
@@ -195,8 +95,16 @@ function computeDerived(d, cls) {
     const quadsUsed = [...new Set(weeks.map(w => w.quads[name]).filter(Boolean))];
     const cur = currentLb.find(r => r.pilot === name);
     if (cur && cur.quad && !quadsUsed.includes(cur.quad)) quadsUsed.push(cur.quad);
+    // Season best is the fastest history lap of this class, even when the bot
+    // leaves standings.best null (e.g. pilots with 0 points — gkfpv13 W3).
+    let best = s.best;
+    if (best == null) {
+      const laps = weekResults.filter(Boolean).map(r => lapNumber(r.time)).filter(Number.isFinite);
+      if (laps.length) best = Math.min(...laps);
+    }
     profiles[name] = {
       ...s,
+      best,
       weeks: weekResults,
       quads: quadsUsed,
       appearances: weekResults.filter(Boolean).length,
@@ -213,25 +121,20 @@ function computeDerived(d, cls) {
   weeks.forEach(w => Object.values(w.quads || {}).forEach(q => { if (q) quadCount[q] = (quadCount[q] || 0) + 1; }));
   currentLb.forEach(r => { if (r.quad) quadCount[r.quad] = (quadCount[r.quad] || 0) + 1; });
 
-  const totalRecords = weeks.reduce((s, w) => s + (w.records || 0), 0);
+  const totalRecords = weeks.every(w => w.records == null) ? null : weeks.reduce((s, w) => s + (w.records || 0), 0);
   const totalPoints = standings.reduce((s, p) => s + (p.points || 0), 0);
-  const seasonBest = weeks.length ? Math.min(...weeks.map(w => (w.best == null ? Infinity : w.best))) : null;
+  const validWeekBests = weeks.map(w => Number(w.best)).filter((v, i) => weeks[i].best != null && Number.isFinite(v) && v > 0);
+  const seasonBest = validWeekBests.length ? Math.min(...validWeekBests) : null;
+  // Publish standings with the recomputed best so tables/HOF never show a
+  // false “no time” for a pilot who actually flew (bot inconsistency).
+  const standingsOut = standings.map(s => ({ ...s, best: profiles[s.pilot]?.best ?? s.best }));
 
-  // next track estimate: weekly drop, Sat ~18:00 local, from last history date (any class)
-  const allWeeks = d.history || [];
-  const lastDate = allWeeks.length ? new Date(allWeeks[allWeeks.length - 1].date) : new Date();
-  let next = new Date(lastDate);
-  next.setDate(next.getDate() + 7);
-  const now = new Date();
-  if (next < now) { // already passed — next Saturday from now
-    next = new Date(now);
-    next.setDate(next.getDate() + ((6 - now.getDay() + 7) % 7 || 7));
-    next.setHours(18, 0, 0, 0);
-  }
+  const trackReveal = d.track_reveal || null;
 
   // title fight: top-2 — tolerate classes with 0 or 1 pilot
   const s1 = standings[0] || null;
   const s2 = standings[1] || null;
+  const s3 = standings[2] || null;
 
   // ---- v2 fields (από το νέο export του bot — όλα optional, με safe defaults)
 
@@ -247,16 +150,37 @@ function computeDerived(d, cls) {
     const st = (d.pilot_stats || {})[p.pilot];
     p.pbs = st ? st.pbs : 0;
     p.tracksImproved = st ? st.tracks_improved : 0;
-    p.bestImprovementPct = st ? st.best_improvement_pct : 0;
+    p.bestImprovementPct = st ? st.best_improvement_pct : null;
   });
+
+  // ---- v2.1 δομημένα RD μηνύματα (feature-detected — v1 payload δουλεύει με fallbacks)
+  const rdTs = (m) => {
+    const s = String(m.created_at || m.date || "");
+    const t = new Date((/[zZ]|[+-]\d{2}:?\d{2}$/.test(s) || !s.includes("T")) ? s : s + "Z");
+    return isNaN(t) ? 0 : t.getTime();
+  };
+  const rdMessages = (Array.isArray(d.race_director_messages) ? d.race_director_messages : [])
+    .filter(m => m && m.text)
+    .map(m => ({ ...m, _ts: rdTs(m) }))
+    .sort((a, b) => b._ts - a._ts);
+  const RD_PRIO = { breaking: 3, high: 2, normal: 1 };
+  const rdByCat = {}; // category -> πιο πρόσφατο μήνυμα (η λίστα είναι ήδη sorted desc)
+  rdMessages.forEach(m => { const c = m.category || "general"; if (!rdByCat[c]) rdByCat[c] = m; });
+  const rdHero = rdMessages.find(m => (RD_PRIO[m.priority] || 1) >= 2) || rdMessages[0] || null;
 
   return {
     cls,
-    weeks, progression, profiles, quadCount, totalRecords, totalPoints, seasonBest,
-    standings, currentLb,
-    nextTrackAt: next.toISOString(),
+    weeks, profiles, quadCount, totalRecords, totalPoints, seasonBest,
+    standings: standingsOut, currentLb,
     currentTrack: d.current_track || null,
-    titleFight: { a: s1, b: s2, gap: s1 && s2 ? s1.points - s2.points : null },
+    trackDisplay: d.track_display || d.current_track || null,
+    weekNo: d.week_no != null ? d.week_no : weeks.length + 1,
+    roundsCompleted: d.rounds_completed != null ? d.rounds_completed : weeks.length,
+    rd: { messages: rdMessages, byCat: rdByCat, hero: rdHero },
+    hallOfFame: d.hall_of_fame || null,
+    pilotsV2: d.pilots || null,
+    trackReveal,
+    titleFight: { a: s1, b: s2, c: s3, gap: s1 && s2 ? s1.points - s2.points : null },
     feed,
     potw: d.pilot_of_the_week || null,
     hotBattles: d.hot_battles || []
@@ -270,37 +194,188 @@ let state = {
   classes: [DEFAULT_CLASS],
   derivedByClass: {},  // cls -> derived
   error: false,
-  updatedAt: null
+  updatedAt: null, feedStatus: "snapshot"
 };
 let initStarted = false;
 
-function buildState(json, error) {
+function buildState(json, error, feedStatus) {
   const classes = discoverClasses(json);
   const derivedByClass = {};
   classes.forEach(c => { derivedByClass[c] = computeDerived(json, c); });
-  state = { data: json, classes, derivedByClass, error, updatedAt: new Date() };
+  state = { data: json, classes, derivedByClass, error, updatedAt: new Date(), feedStatus: feedStatus || (error ? "snapshot" : "verified") };
+}
+
+// A single owner for feed requests, refreshes and published state.
+// The newest successfully accepted export never rolls back to an older export.
+const DATA_TIMEOUT_MS = 6000;
+const DATA_TOTAL_BUDGET_MS = 12000;
+const FEED_FRESH_MS = 15 * 60 * 1000;
+const FUTURE_SKEW_MS = 5 * 60 * 1000;
+let fetchInFlight = null;
+let lastPayloadFingerprint = JSON.stringify(FALLBACK);
+let lastAcceptedGeneration = Number.isFinite(exportTimestamp(FALLBACK.generated_at))
+  ? exportTimestamp(FALLBACK.generated_at) : -Infinity;
+
+function validFeed(candidate) {
+  if (!record(candidate) || !record(candidate.current_leaderboard) || !record(candidate.season_standings) || !Number.isFinite(exportTimestamp(candidate.generated_at))) return false;
+  if (!Number.isInteger(numeric(candidate.season)) || numeric(candidate.season) <= 0 || !Number.isInteger(numeric(candidate.week_no)) || numeric(candidate.week_no) <= 0 || typeof candidate.current_track !== "string" || !candidate.current_track.trim()) return false;
+  const pilot = r => record(r) && typeof r.pilot === "string" && r.pilot.trim().length > 0;
+  const optionalLap = v => v == null || v === "" || Number.isFinite(lapNumber(v));
+  const points = v => Number.isFinite(numeric(v)) && numeric(v) >= 0;
+  const unique = rows => new Set(rows.map(r => r.pilot.trim().toLowerCase())).size === rows.length;
+  const timingRows = rows => Array.isArray(rows) && rows.every(r => pilot(r) && optionalLap(r.time)) && unique(rows);
+  for (const rows of Object.values(candidate.current_leaderboard)) {
+    if (!timingRows(rows)) return false;
+    const times = rows.map(r => lapNumber(r.time)).filter(Number.isFinite);
+    if (times.some((v,i) => i && Math.round(v*1000) < Math.round(times[i-1]*1000))) return false;
+  }
+  for (const rows of Object.values(candidate.season_standings)) {
+    if (!Array.isArray(rows) || !rows.every(r => pilot(r) && points(r.points) && optionalLap(r.best)) || !unique(rows)) return false;
+    if (rows.some((r,i) => i && numeric(r.points) > numeric(rows[i-1].points))) return false;
+  }
+  const optRows = (v, check = record) => v == null || (Array.isArray(v) && v.every(check));
+  if (!optRows(candidate.history, w => record(w) && typeof w.track === "string" && optionalLap(w.best_time) && (w.results == null || (timingRows(w.results) && w.results.every(r => r.points == null || points(r.points)))) && (w.quads == null || record(w.quads)))) return false;
+  if (!optRows(candidate.race_director_messages, m => record(m) && typeof m.text === "string")) return false;
+  if (!optRows(candidate.weekly_titles, w => record(w) && typeof w.week === "string" && Array.isArray(w.titles) && w.titles.every(t => record(t) && typeof t.title === "string"))) return false;
+  if (!optRows(candidate.improvements) || !optRows(candidate.hot_battles)) return false;
+  for (const k of ["insights", "pilots", "pilot_stats", "avatars", "hall_of_fame", "track_reveal", "trackReveal", "pilot_of_the_week"]) if (candidate[k] != null && !record(candidate[k])) return false;
+  if (!optRows(candidate.insights?.pilots, pilot)) return false;
+  const duel = r => record(r) && typeof r.pilot_a === "string" && typeof r.pilot_b === "string" && optionalLap(r.best_time_a) && optionalLap(r.best_time_b);
+  const duels = candidate.duels;
+  if (duels != null && !(Array.isArray(duels) ? duels.every(duel) : record(duels) && optRows(duels.active, duel) && optRows(duels.recent_resolved, duel))) return false;
+  const honors = rows => optRows(rows, r => record(r) && Array.isArray(r.holders) && r.holders.every(record));
+  const hof = candidate.hall_of_fame;
+  if (hof && (!honors(hof.overall) || (hof.classes != null && (!record(hof.classes) || !Object.values(hof.classes).every(honors))))) return false;
+  return true;
+}
+
+async function fetchFeedSource(url, options, timeoutMs = DATA_TIMEOUT_MS) {
+  // Browsers support AbortController; the guard also permits deterministic
+  // offline tests without DOM timers. Always clear the timeout on completion.
+  const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = controller && typeof setTimeout === "function"
+    ? setTimeout(() => controller.abort(), timeoutMs) : null;
+  try {
+    const response = await fetch(url, { ...options, ...(controller ? { signal: controller.signal } : {}) });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const candidate = await response.json();
+    if (!validFeed(candidate)) throw new Error("invalid feed schema");
+    discoverClasses(candidate).forEach(cls => computeDerived(candidate,cls));
+    return candidate;
+  } finally {
+    if (timer !== null) clearTimeout(timer);
+  }
 }
 
 async function fetchNow() {
-  try {
-    // Πρώτα το API (φρέσκο έως 60")· σε rate limit (403/429, όριο 60/h ανά IP)
-    // fallback στο raw URL (CDN cache έως 5').
-    let res = await fetch(API_URL, { headers: { Accept: "application/vnd.github.raw" }, cache: "no-store" });
-    if (res.status === 403 || res.status === 429) {
-      res = await fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" });
+  if (fetchInFlight) return fetchInFlight;
+  fetchInFlight = fetchAndPublish();
+  try { return await fetchInFlight; }
+  finally { fetchInFlight = null; }
+}
+
+async function fetchAndPublish() {
+  const previousStatus = state.feedStatus;
+  const previousError = state.error;
+  let json = null;
+  let online = false;
+  let staleCandidate = null;
+  const sources = [
+    ...(DRH_DATA_GATEWAY ? [[DRH_DATA_GATEWAY, { cache: "no-store" }]] : []),
+    [API_URL, { headers: { Accept: "application/vnd.github.raw" }, cache: "no-store" }],
+    [DATA_URL, { cache: "no-store" }]
+  ];
+
+  const deadline = Date.now() + DATA_TOTAL_BUDGET_MS;
+  for (const [url, options] of sources) {
+    const remainingMs = deadline - Date.now();
+    if (remainingMs <= 0) break;
+    try {
+      const candidate = await fetchFeedSource(url, options, Math.min(DATA_TIMEOUT_MS, remainingMs));
+      const generation = exportTimestamp(candidate.generated_at);
+      // Reject outdated or implausibly future-dated exports. A stale CDN
+      // response must not overwrite a newer API result already on screen.
+      if (generation < lastAcceptedGeneration || generation > Date.now() + FUTURE_SKEW_MS) {
+        throw new Error("out-of-order feed generation");
+      }
+      if (Date.now() - generation >= FEED_FRESH_MS) {
+        if (!staleCandidate || generation > exportTimestamp(staleCandidate.generated_at)) staleCandidate = candidate;
+        continue;
+      }
+      json = candidate;
+      online = true;
+      break;
+    } catch (error) {
+      console.warn("[DRH] data source unavailable:", error.message);
     }
-    if (!res.ok) throw new Error("bad status " + res.status);
-    const json = await res.json();
-    // minimal shape validation — a malformed payload must not kill the UI
-    if (!json || typeof json !== "object" || !json.season_standings || !json.current_leaderboard) {
-      throw new Error("unexpected payload shape");
-    }
-    if (!json.history) json.history = state.data ? state.data.history : FALLBACK.history;
-    if (!json.duels) json.duels = [];
-    buildState(json, false);
-  } catch (e) {
-    console.warn("[DRH] live fetch failed, using fallback:", e.message);
-    buildState(state.data || FALLBACK, true);
+  }
+
+  if (!json && staleCandidate) { json = staleCandidate; online = true; }
+  if (!json) json = state.data || FALLBACK;
+  // Normalize without mutating the previously published payload or fallback.
+  const normalized = {
+    ...json,
+    history: Array.isArray(json.history) ? json.history : [],
+    // Preserve both official bot contracts: legacy list and v2 grouped duels.
+    // Do not erase recent_resolved before the Completed Duels renderer sees it.
+    duels: Array.isArray(json.duels) ? json.duels : (
+      json.duels && typeof json.duels === "object" && !Array.isArray(json.duels)
+        ? { active: Array.isArray(json.duels.active) ? json.duels.active : [],
+            recent_resolved: Array.isArray(json.duels.recent_resolved) ? json.duels.recent_resolved : [] }
+        : []
+    )
+  };
+  const fingerprint = JSON.stringify(normalized);
+  const dataChanged = fingerprint !== lastPayloadFingerprint || !state.updatedAt;
+  const generation = exportTimestamp(normalized.generated_at);
+  const age = Date.now() - generation;
+  const fresh = online && Number.isFinite(age) && age >= -FUTURE_SKEW_MS && age < FEED_FRESH_MS;
+  const feedStatus = online ? (fresh ? "verified" : "stale") :
+    (state.updatedAt && state.feedStatus !== "snapshot" ? "stale" : "snapshot");
+  const error = !fresh;
+
+  if (dataChanged) {
+    buildState(normalized, error, feedStatus);
+    lastPayloadFingerprint = fingerprint;
+  } else {
+    state.error = error;
+    state.feedStatus = feedStatus;
+  }
+  if (online) lastAcceptedGeneration = Math.max(lastAcceptedGeneration, generation);
+
+  const healthChanged = previousStatus !== state.feedStatus || previousError !== state.error;
+  if (dataChanged || healthChanged) {
+    dispatchEvent(new CustomEvent("drh:data", {
+      detail: { state, dataChanged, healthChanged }
+    }));
+  }
+  return state;
+}
+
+// Avoid polling while the tab is hidden. On return, refresh once if the last
+// attempt is old enough; fetchNow() already deduplicates concurrent requests.
+let lastFetchAttemptAt = 0;
+const RESUME_REFRESH_MIN_MS = 15 * 1000;
+function pageIsVisible() {
+  return typeof document === "undefined" || document.visibilityState !== "hidden";
+}
+function refreshIfVisible() {
+  if (!pageIsVisible()) return Promise.resolve(state);
+  lastFetchAttemptAt = Date.now();
+  return fetchNow();
+}
+function refreshOnReturn() {
+  if (pageIsVisible() && Date.now() - lastFetchAttemptAt >= RESUME_REFRESH_MIN_MS) {
+    void refreshIfVisible();
+  }
+}
+// Render a clearly labelled bundled snapshot immediately while the network
+// loads. This never marks the snapshot as live and never advances the accepted
+// feed generation; a fresh export may replace it as soon as it arrives.
+function getInitialSnapshotState() {
+  if (!state.data) {
+    if (!validFeed(FALLBACK)) throw new Error("Bundled snapshot failed data contract");
+    buildState(FALLBACK, true, "snapshot");
   }
   return state;
 }
@@ -308,8 +383,16 @@ async function fetchNow() {
 async function initData() {
   if (!initStarted) {
     initStarted = true;
-    await fetchNow();
-    setInterval(fetchNow, REFRESH_MS);
+    // Register listeners before awaiting the network, avoiding missed returns.
+    if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
+      document.addEventListener("visibilitychange", refreshOnReturn);
+    }
+    if (typeof window !== "undefined" && typeof window.addEventListener === "function") {
+      window.addEventListener("focus", refreshOnReturn);
+    }
+    const initial = refreshIfVisible();
+    setInterval(refreshIfVisible, REFRESH_MS);
+    await initial;
   }
   return state;
 }
