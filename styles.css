@@ -14282,3 +14282,156 @@ main>#event-countdown{margin-top:0!important}
 #onboard-modal #drh-join-status{font:400 var(--fs-body)/var(--lh-body) var(--f-b);color:var(--text);margin:0;}
 #onboard-modal #drh-join-captcha{min-width:0;}
 @media(max-width:480px){#onboard-modal .ob-join-step{display:block;}#onboard-modal .ob-join-main{margin-top:8px;}}
+
+/* ============================================================
+   v11.20 — MOBILE VIEW: κεντραρισμένη στοίχιση + responsiveness
+   ============================================================ */
+@media(max-width:820px){
+
+  /* ---------- Α. ΚΕΝΤΡΑΡΙΣΜΕΝΗ ΣΤΟΙΧΙΣΗ (hero + section heads) ---------- */
+  :root body #hero .hero-center,
+  :root body #hero .hero-main,
+  :root body #hero .hero-title,
+  :root body #hero .hero-sub,
+  :root body #hero .hero-cta,
+  :root body #hero .hero-main::before{
+    text-align:center!important;align-items:center!important;justify-content:center!important;margin-left:auto!important;margin-right:auto!important;
+  }
+  :root body #hero .hero-center{left:0!important;right:0!important;width:100%!important;max-width:none!important;padding:0 var(--rc-gutter)!important}
+
+  /* Τίτλος: έλεγχος μεγέθους ώστε να μη σπρώχνει το CTA κάτω από το fold */
+  :root body #hero h1.hero-title,:root body #hero .hero-title{
+    font-size:clamp(30px,9.2vw,46px)!important;line-height:.92!important;letter-spacing:-.04em!important;
+    text-align:center!important;margin:0 auto!important;max-width:100%!important;
+  }
+
+  /* Section openers: κέντρο */
+  :root body .section-head,
+  :root body #track-reveal .rc-info,
+  :root body #challenges .ch-card .ch-top,
+  :root body #challenges .ch-card .ch-top .sh-left,
+  :root body #championship .tf-opener,
+  :root body #archive .arc-opener,
+  :root body #hall-of-fame .hof-opener{
+    text-align:center!important;align-items:center!important;
+  }
+  :root body #challenges .ch-card .ch-top .sh-left{flex-direction:column!important;gap:8px!important;width:100%!important}
+  :root body #challenges .ch-card .ch-top>.ch-meta{justify-self:center!important;text-align:center!important}
+  :root body #track-reveal .rc-title,
+  :root body #track-reveal .rc-title::after{margin-left:auto!important;margin-right:auto!important}
+  :root body #track-reveal .rc-brand{justify-content:center!important}
+  :root body #track-reveal .rc-copy{text-align:center!important}
+
+  /* ---------- Β. ΟΧΙ orphan λέξεων στους τίτλους ---------- */
+  :root body #challenges .ch-card .ch-top h2,
+  :root body #championship .tf-display,
+  :root body #archive .arc-opener h2,
+  :root body #hall-of-fame .hof-opener h2,
+  :root body #timing .section-head h2{
+    overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;
+    text-wrap:balance!important;
+  }
+  /* Το «CHALLENGES.» να μη σπάει: μικρότερο clamp στο mobile */
+  :root body #challenges .ch-card .ch-top h2{font-size:clamp(30px,10.5vw,46px)!important;line-height:.9!important}
+
+  /* ---------- Γ. ΠΕΡΙΕΧΟΜΕΝΟ: ευθυγράμμιση με το grid, όχι floating ---------- */
+  :root body .drh-inline-radio,
+  :root body .drh-radio-item,
+  :root body .rd-block,
+  :root body .rd-note{text-align:left!important;margin-left:0!important;max-width:100%!important}
+  :root body .drh-weekly-empty{max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important}
+
+  /* ---------- Δ. Dead space σε duels/paddock ---------- */
+  :root body #challenges .dr-empty{padding:24px 12px!important;min-height:0!important}
+  :root body #challenges .dr-empty--duel>b{font-size:clamp(22px,7vw,32px)!important}
+  :root body #challenges .ch-paddock{margin-top:24px!important;padding-top:20px!important}
+  :root body #challenges .ch-paddock .ch-paddock-head{gap:4px!important}
+
+  /* ---------- Ε. HoF honor roll: 2 στήλες, καθαρά ---------- */
+  :root body #hall-of-fame .hof-ledger-row{padding:18px 10px!important}
+  :root body #hall-of-fame .hof-ledger-title{
+    font-size:14px!important;line-height:1.15!important;
+    overflow-wrap:break-word!important;word-break:normal!important;hyphens:auto!important;
+    min-height:0!important;
+  }
+  :root body #hall-of-fame .hof-holder>.pav{width:76px!important;height:76px!important;flex:0 0 76px!important}
+  :root body #hall-of-fame .hof-holder-name{font-size:15px!important}
+  :root body #hall-of-fame .hof-ledger-value b{font-size:24px!important}
+  :root body #hall-of-fame .hof-registry{justify-content:center!important;text-align:center!important;gap:10px 28px!important}
+  :root body #hall-of-fame .hof-honors-head{flex-direction:column!important;gap:4px!important;text-align:center!important}
+
+  /* ---------- ΣΤ. Archive: πίνακας σε mobile ---------- */
+  :root body #archive .arc-index{text-align:center!important;border-right:0!important;border-bottom:1px solid var(--rc-border)!important;padding:0 0 16px!important}
+  :root body #archive .arc-opener{height:auto!important;min-height:0!important;padding:40px 0!important}
+  :root body #archive .arc-row{grid-template-columns:auto minmax(0,1fr) auto!important;gap:8px!important}
+  :root body #archive .arc-row .rmks{display:none!important}
+  :root body #archive .arc-class-h{overflow-wrap:normal!important}
+
+  /* ---------- Ζ. Timing: tabs σε κέντρο ---------- */
+  :root body #timing .lt-tabs{justify-content:center!important}
+  :root body #timing .lc-head{text-align:center!important;align-items:center!important}
+  :root body #timing .lb-head,:root body #timing .lb-row{grid-template-columns:36px minmax(0,1fr) auto!important}
+  :root body #timing .lb-head>span:nth-child(n+4),
+  :root body #timing .lb-row>span:nth-child(n+4){display:none!important}
+
+  /* ---------- Η. Footer ---------- */
+  :root body footer .foot-in{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:12px!important}
+  :root body footer .foot-links{justify-content:center!important;flex-wrap:wrap!important;gap:16px!important}
+}
+@media(max-width:820px){
+  /* championship title: 12px overflow */
+  :root body #championship .tf-display{
+    font-size:clamp(28px,9.6vw,42px)!important;letter-spacing:-.03em!important;
+    overflow-wrap:normal!important;word-break:normal!important;max-width:100%!important;
+  }
+  :root body #championship .tf-opener{overflow:hidden!important;padding:0 var(--rc-gutter)!important}
+}
+@media(max-width:820px){
+  /* tf-display: «CHAMPIONSHIP.» = 12 χαρακτήρες → clamp βάσει μήκους λέξης */
+  :root body #championship .tf-display{font-size:clamp(24px,8.2vw,36px)!important;letter-spacing:-.045em!important}
+  /* rc-registry-brand στο 320 */
+  :root body #track-reveal .rc-registry-brand{flex-wrap:wrap!important;justify-content:center!important;min-width:0!important;max-width:100%!important}
+  :root body #track-reveal .rc-registry-brand .kick{font-size:9px!important;letter-spacing:.06em!important;white-space:normal!important;text-align:center!important}
+}
+@media(max-width:820px){
+  /* Dead space στα duels: το dr-empty είχε μεγάλο min-height/padding */
+  :root body #challenges .dr-empty,
+  :root body #challenges .dr-empty--duel{
+    padding:20px 10px!important;min-height:0!important;height:auto!important;
+  }
+  :root body #challenges .dr-empty>b{margin:6px 0!important}
+  :root body #challenges .dr-empty p{margin:4px 0 0!important}
+  :root body #challenges .dr-empty .dr-empty-note{margin-top:6px!important}
+  :root body #challenges .drh-official-active,
+  :root body #challenges .drh-official-resolved{min-height:0!important;padding-bottom:12px!important}
+  :root body #challenges .drh-duels-list{min-height:0!important}
+
+  /* Hero: nav + κάτω stats σε κέντρο */
+  :root body #hero .hero-bar{text-align:center!important}
+  :root body #hero .hero-bar>span{align-items:center!important;text-align:center!important}
+  :root body #hero-radio,
+  :root body #hero #hero-radio{margin-left:auto!important;margin-right:auto!important;text-align:center!important;max-width:100%!important}
+  :root body #hero #hero-radio .rd-block{text-align:center!important}
+  :root body #hero #hero-radio .rd-head,:root body #hero #hero-radio .rd-top{justify-content:center!important;text-align:center!important}
+  :root body #hero .fl-meta{text-align:center!important;justify-content:center!important}
+  /* fastlap block κέντρο */
+  :root body #hero #fastlap{left:0!important;right:0!important;margin:0 auto!important;text-align:center!important;align-items:center!important;width:100%!important}
+  :root body #hero #fastlap .fl-meta{justify-content:center!important}
+  /* nav: κέντρο για την πλοήγηση σε mobile */
+  :root body .top-nav{justify-content:center!important}
+}
+/* v11.20b: drh-weekly-empty / drh-points-open overflow (desktop) */
+:root body .drh-weekly-empty{max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important;box-sizing:border-box!important}
+:root body .drh-points-open{max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important}
+@media(max-width:820px){
+  /* Το empty-state μήνυμα αριστερά, όπως η ροή */
+  :root body #timing .lb-empty,
+  :root body #timing .lc-empty,
+  :root body #timing .arc-empty,
+  :root body #timing .dr-empty,
+  :root body #timing [class*="empty"]{text-align:left!important;align-items:flex-start!important;margin-left:0!important}
+  :root body #challenges .dr-empty{text-align:left!important;align-items:flex-start!important}
+  :root body #challenges .dr-empty>b,
+  :root body #challenges .dr-empty .dr-empty-kicker,
+  :root body #challenges .dr-empty .dr-empty-note{text-align:left!important}
+}
