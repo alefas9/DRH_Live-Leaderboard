@@ -14721,3 +14721,150 @@ main>#event-countdown{margin-top:0!important}
   :root body footer:not(.hof-foot) .foot-links a{font-size:9px!important;padding:0 6px!important;letter-spacing:.02em!important}
   :root body footer:not(.hof-foot) #back-top{font-size:8px!important;padding:5px 7px!important;margin-left:4px!important}
 }
+
+/* ============================================================
+   v12.7 — footer στα ΑΚΡΑ (όχι κέντρο) · nav=footer ύψος · μεγαλύτερο logo
+   ============================================================ */
+/* --- FOOTER: full-bleed στα άκρα, ίδιο με το nav --- */
+:root body footer:not(.hof-foot){
+  padding:0 var(--rc-gutter)!important;
+  height:72px!important;
+  display:flex!important;align-items:center!important;
+  border-top:1px solid var(--rc-border)!important;
+}
+:root body footer:not(.hof-foot) .foot-in{
+  max-width:none!important;width:100%!important;
+  display:flex!important;flex-direction:row!important;
+  align-items:center!important;justify-content:space-between!important;
+  gap:24px!important;height:100%!important;
+}
+/* αριστερά: copyright */
+:root body footer:not(.hof-foot) .foot-l{order:1!important;flex:0 0 auto!important}
+:root body footer:not(.hof-foot) .foot-copy{
+  font-family:var(--f-m)!important;font-size:11px!important;font-weight:600!important;
+  letter-spacing:.13em!important;text-transform:uppercase!important;
+  color:var(--rc-muted)!important;white-space:nowrap!important;
+}
+/* δεξιά: social + top, στην άκρη */
+:root body footer:not(.hof-foot) .foot-links{
+  order:2!important;flex:0 0 auto!important;
+  display:flex!important;flex-direction:row!important;align-items:center!important;
+  justify-content:flex-end!important;gap:22px!important;
+}
+:root body footer:not(.hof-foot) .foot-links a{
+  font-family:var(--f-m)!important;font-size:11px!important;font-weight:600!important;
+  letter-spacing:.13em!important;text-transform:uppercase!important;
+  color:var(--rc-muted)!important;padding:6px 0!important;
+}
+:root body footer:not(.hof-foot) .foot-links a:hover{color:var(--rc-live)!important}
+:root body footer:not(.hof-foot) #back-top{
+  border:0!important;padding:6px 0!important;min-height:0!important;
+  font-size:11px!important;letter-spacing:.13em!important;color:var(--rc-muted)!important;
+}
+:root body footer:not(.hof-foot) #back-top:hover{color:var(--rc-live)!important}
+
+/* --- NAV: ίδιο ύψος (72px) + μεγαλύτερο logo --- */
+:root body .top-nav{height:72px!important;padding:0 var(--rc-gutter)!important;align-items:center!important}
+:root body .top-nav .drh-header-badge img,
+:root body .top-nav .hud-brand img{width:48px!important;height:48px!important}
+:root body .top-nav .nav-links a{font-size:11px!important;letter-spacing:.12em!important}
+:root body .top-nav .hud-tele span{font-size:10px!important}
+
+/* --- MOBILE: nav & footer στο ίδιο ύψος, άκρα --- */
+@media(max-width:900px){
+  :root body .top-nav{height:64px!important;padding:0 16px!important}
+  :root body .top-nav .drh-header-badge img{width:44px!important;height:44px!important}
+  :root body footer:not(.hof-foot){
+    height:auto!important;min-height:64px!important;
+    padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))!important;
+    align-items:center!important;display:flex!important;
+  }
+  :root body footer:not(.hof-foot) .foot-in{
+    flex-direction:row!important;align-items:center!important;
+    justify-content:space-between!important;gap:12px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-copy{font-size:9px!important;letter-spacing:.06em!important;white-space:nowrap!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:10px!important;flex-wrap:nowrap!important}
+  :root body footer:not(.hof-foot) .foot-links a{font-size:9px!important;letter-spacing:.04em!important;padding:4px 0!important}
+  :root body footer:not(.hof-foot) #back-top{font-size:9px!important}
+}
+@media(max-width:400px){
+  :root body footer:not(.hof-foot) .foot-copy{font-size:8px!important;letter-spacing:.02em!important}
+  :root body footer:not(.hof-foot) .foot-links a{font-size:8px!important;letter-spacing:0!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:8px!important}
+}
+/* v12.7b — mobile footer: μία γραμμή, ίδιο ύψος με nav */
+@media(max-width:900px){
+  :root body footer:not(.hof-foot){min-height:64px!important;height:64px!important;padding:0 14px!important}
+  :root body footer:not(.hof-foot) .foot-in{gap:8px!important;height:100%!important;align-items:center!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:9px!important;flex-wrap:nowrap!important;align-items:center!important}
+  :root body footer:not(.hof-foot) .foot-links a,
+  :root body footer:not(.hof-foot) #back-top{
+    font-size:8.5px!important;letter-spacing:0!important;padding:0!important;white-space:nowrap!important;
+  }
+  :root body footer:not(.hof-foot) .foot-copy{font-size:8.5px!important;letter-spacing:0!important;white-space:nowrap!important}
+}
+@media(max-width:380px){
+  :root body footer:not(.hof-foot){padding:0 10px!important}
+  :root body footer:not(.hof-foot) .foot-copy{font-size:7.5px!important}
+  :root body footer:not(.hof-foot) .foot-links a,
+  :root body footer:not(.hof-foot) #back-top{font-size:7.5px!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:7px!important}
+}
+/* v12.7c — mobile footer: nowrap + ίδιο baseline */
+@media(max-width:900px){
+  :root body footer:not(.hof-foot) .foot-in{
+    flex-wrap:nowrap!important;align-items:center!important;
+    justify-content:space-between!important;gap:10px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-l,
+  :root body footer:not(.hof-foot) .foot-links{flex:0 0 auto!important;min-width:0!important}
+  :root body footer:not(.hof-foot) .foot-copy{font-size:8px!important;line-height:1!important}
+  :root body footer:not(.hof-foot) .foot-links a,
+  :root body footer:not(.hof-foot) #back-top{font-size:8px!important;line-height:1!important;padding:0!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:8px!important}
+}
+/* v12.8 — ΔΙΟΡΘΩΣΗ: mobile footer σε ΜΙΑ σειρά, χωρίς overflow */
+@media(max-width:900px){
+  :root body footer:not(.hof-foot){
+    height:64px!important;min-height:64px!important;max-height:64px!important;
+    padding:0 14px!important;overflow:hidden!important;
+  }
+  /* Το copyright κρύβεται στο κινητό (μένει στο DOM για desktop/SEO) */
+  :root body footer:not(.hof-foot) .foot-l{display:none!important}
+  :root body footer:not(.hof-foot) .foot-in{
+    flex-wrap:nowrap!important;justify-content:space-between!important;
+    align-items:center!important;gap:0!important;width:100%!important;height:100%!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links{
+    flex:1 1 100%!important;display:flex!important;flex-direction:row!important;
+    flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;
+    gap:0!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a,
+  :root body footer:not(.hof-foot) #back-top{
+    font-size:9.5px!important;letter-spacing:.08em!important;padding:0!important;
+    line-height:1!important;white-space:nowrap!important;border:0!important;
+  }
+}
+@media(max-width:340px){
+  :root body footer:not(.hof-foot) .foot-links a,
+  :root body footer:not(.hof-foot) #back-top{font-size:8px!important;letter-spacing:0!important}
+}
+/* v12.8b — HoF 2-col και στα 820-940px (όπου έσπαγε) */
+@media(min-width:821px) and (max-width:940px){
+  :root body #hall-of-fame .hof-ledger,
+  :root body #hall-of-fame #hof-ledger{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:0!important;
+  }
+  :root body #hall-of-fame .hof-ledger-row{padding:20px 10px!important;min-width:0!important}
+  :root body #hall-of-fame .hof-ledger-row:nth-child(2n+1){border-left:0!important}
+  :root body #hall-of-fame .hof-ledger-title{font-size:15px!important;min-height:0!important}
+  :root body #hall-of-fame .hof-holder>.pav{width:72px!important;height:72px!important;flex:0 0 72px!important}
+}
+/* v12.8c — 940px: timing card overflow */
+@media(min-width:901px) and (max-width:1000px){
+  :root body #timing .card,#timing .card{min-width:0!important;max-width:100%!important}
+  :root body #timing .lb-head{grid-template-columns:32px minmax(0,1fr) minmax(0,90px) minmax(0,70px) minmax(0,60px) minmax(0,80px)!important;gap:6px!important}
+  :root body #timing .lb-head>span{font-size:9px!important;letter-spacing:.04em!important;overflow-wrap:anywhere!important}
+}
