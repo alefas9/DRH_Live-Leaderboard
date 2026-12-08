@@ -14435,3 +14435,289 @@ main>#event-countdown{margin-top:0!important}
   :root body #challenges .dr-empty .dr-empty-kicker,
   :root body #challenges .dr-empty .dr-empty-note{text-align:left!important}
 }
+
+/* ============================================================
+   v12.1 — FOOTER redesign + mobile polish
+   ============================================================ */
+
+/* ---------- FOOTER: 3 στήλες, όχι κενό στη μέση ---------- */
+:root body footer:not(.hof-foot){
+  border-top:1px solid var(--rc-border)!important;
+  padding:40px var(--rc-gutter) 32px!important;
+  background:transparent!important;
+}
+:root body footer:not(.hof-foot) .foot-in{
+  display:grid!important;
+  grid-template-columns:auto minmax(0,1fr) auto!important;
+  align-items:center!important;
+  gap:40px!important;
+  max-width:1440px!important;
+  margin:0 auto!important;
+  width:100%!important;
+}
+/* αριστερά: logo + copyright σε ένα group */
+:root body footer:not(.hof-foot) .foot-l{
+  display:flex!important;align-items:center!important;gap:20px!important;
+  min-width:0!important;
+}
+:root body footer:not(.hof-foot) .drh-footer-logo{
+  width:96px!important;height:auto!important;flex:0 0 auto!important;
+  opacity:.95!important;
+}
+:root body footer:not(.hof-foot) .foot-l .t{
+  font-size:10px!important;line-height:1.7!important;letter-spacing:.09em!important;
+  color:var(--rc-muted)!important;
+}
+/* δεξιά: links */
+:root body footer:not(.hof-foot) .foot-links{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  flex-wrap:wrap!important;gap:8px 26px!important;
+}
+:root body footer:not(.hof-foot) .foot-links a{
+  font-size:11px!important;letter-spacing:.1em!important;color:var(--rc-muted)!important;
+  padding:6px 2px!important;transition:none!important;
+}
+:root body footer:not(.hof-foot) .foot-links a:hover{color:var(--rc-live)!important}
+/* «↑ Top» ως διακριτό control */
+:root body footer:not(.hof-foot) #back-top{
+  border:1px solid var(--rc-border-strong)!important;
+  padding:7px 14px!important;color:var(--rc-text)!important;
+  display:inline-flex!important;align-items:center!important;gap:6px!important;
+  min-height:36px!important;box-sizing:border-box!important;
+}
+:root body footer:not(.hof-foot) #back-top:hover{border-color:var(--rc-live)!important}
+/* μεσαία στήλη: κενή από σχεδίαση (grid), αλλά αν δεν υπάρχει μέση, το auto της 2ης γεμίζει */
+
+/* ---------- MOBILE FOOTER ---------- */
+@media(max-width:900px){
+  :root body footer:not(.hof-foot){padding:32px var(--rc-gutter) calc(28px + env(safe-area-inset-bottom,0px))!important}
+  :root body footer:not(.hof-foot) .foot-in{
+    display:flex!important;flex-direction:column!important;align-items:center!important;
+    text-align:center!important;gap:20px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-l{
+    flex-direction:column!important;align-items:center!important;gap:12px!important;
+  }
+  :root body footer:not(.hof-foot) .drh-footer-logo{width:112px!important}
+  :root body footer:not(.hof-foot) .foot-l .t{font-size:10px!important;text-align:center!important}
+  :root body footer:not(.hof-foot) .foot-links{
+    justify-content:center!important;gap:10px 18px!important;width:100%!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a{font-size:10px!important;letter-spacing:.08em!important}
+  :root body footer:not(.hof-foot) #back-top{min-height:40px!important;padding:9px 16px!important;font-size:10px!important}
+}
+@media(max-width:400px){
+  :root body footer:not(.hof-foot) .drh-footer-logo{width:96px!important}
+  :root body footer:not(.hof-foot) .foot-links{gap:8px 14px!important}
+  :root body footer:not(.hof-foot) .foot-links a{font-size:9.5px!important}
+}
+
+/* ---------- MOBILE: 320px spot overflow ---------- */
+@media(max-width:400px){
+  :root body #challenges .spot-item,
+  :root body #challenges .spot-s{min-width:0!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+}
+
+/* ---------- MOBILE: tap targets ---------- */
+@media(max-width:820px){
+  :root body .lt-tab{min-height:40px!important;display:inline-flex!important;align-items:center!important}
+  :root body .dr-close{min-width:40px!important;min-height:40px!important}
+  :root body #hero .hero-cta,
+  :root body .band-cta{min-height:46px!important}
+}
+
+/* v12.2 — footer τελικό γυάλισμα */
+/* Desktop: περιορισμός πλάτους ώστε να μη «απλώνει» σε ultrawide */
+:root body footer:not(.hof-foot) .foot-in{max-width:1240px!important}
+/* Copyright λίγο πιο ευανάγνωστο */
+:root body footer:not(.hof-foot) .foot-l .t{font-size:11px!important;color:var(--rc-muted)!important;line-height:1.6!important}
+/* Top button: πιο καθαρό focus/hover */
+:root body footer:not(.hof-foot) #back-top:hover,
+:root body footer:not(.hof-foot) #back-top:focus-visible{
+  border-color:var(--rc-live)!important;color:var(--rc-live)!important;outline:none!important;
+}
+/* Mobile: links σε κάθετη στοίβα με σωστά tap targets */
+@media(max-width:600px){
+  :root body footer:not(.hof-foot) .foot-in{gap:24px!important}
+  :root body footer:not(.hof-foot) .foot-links{
+    flex-direction:column!important;align-items:center!important;gap:0!important;width:100%!important;
+    border-top:1px solid var(--rc-border)!important;padding-top:14px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a{
+    width:100%!important;min-height:44px!important;display:flex!important;
+    align-items:center!important;justify-content:center!important;
+    font-size:11px!important;letter-spacing:.1em!important;padding:0!important;
+  }
+  :root body footer:not(.hof-foot) #back-top{
+    width:auto!important;min-width:140px!important;margin-top:8px!important;
+    min-height:44px!important;justify-content:center!important;
+  }
+  :root body footer:not(.hof-foot) .foot-l .t{font-size:10.5px!important;line-height:1.65!important}
+}
+
+/* v12.3 — footer: 2 στήλες (όχι 3 με κενή μεσαία) + alignment */
+:root body footer:not(.hof-foot) .foot-in{
+  grid-template-columns:auto auto!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  gap:32px!important;
+  max-width:1240px!important;
+}
+/* Ομοιόμορφο inset: το logo και το Top button στα ίδια άκρα */
+:root body footer:not(.hof-foot){padding-left:var(--rc-gutter)!important;padding-right:var(--rc-gutter)!important}
+/* Λίγο μεγαλύτερα/πιο ευανάγνωστα τα links (desktop) */
+:root body footer:not(.hof-foot) .foot-links a{font-size:10.5px!important;color:var(--rc-muted)!important;letter-spacing:.11em!important}
+:root body footer:not(.hof-foot) .foot-l .t{font-size:10.5px!important;color:var(--rc-muted)!important}
+
+@media(max-width:900px){
+  :root body footer:not(.hof-foot) .foot-in{grid-template-columns:1fr!important;justify-content:center!important}
+}
+
+/* ============================================================
+   v12.4 — FOOTER: χωρίς logo · copyright αριστερά · social δεξιά
+   ============================================================ */
+:root body footer:not(.hof-foot){
+  border-top:1px solid var(--rc-border)!important;
+  padding:32px var(--rc-gutter) 34px!important;
+  background:transparent!important;
+}
+:root body footer:not(.hof-foot) .foot-in{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:32px!important;
+  max-width:1240px!important;
+  margin:0 auto!important;
+  width:100%!important;
+}
+/* ΑΡΙΣΤΕΡΑ: copyright */
+:root body footer:not(.hof-foot) .foot-l{
+  display:block!important;flex:0 0 auto!important;min-width:0!important;order:1!important;
+}
+:root body footer:not(.hof-foot) .foot-copy{
+  font-family:var(--f-d)!important;
+  font-size:13px!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+  letter-spacing:.055em!important;
+  color:var(--rc-text)!important;
+  text-transform:uppercase!important;
+  white-space:nowrap!important;
+}
+/* ΔΕΞΙΑ: social links (σειρά: YouTube, Instagram, Facebook, Top) */
+:root body footer:not(.hof-foot) .foot-links{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;
+  flex-wrap:wrap!important;gap:6px 24px!important;order:2!important;
+}
+:root body footer:not(.hof-foot) .foot-links a{
+  font-family:var(--f-m)!important;
+  font-size:10.5px!important;
+  font-weight:700!important;
+  line-height:1!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+  color:var(--rc-muted)!important;
+  padding:8px 2px!important;
+  text-decoration:none!important;
+  transition:none!important;
+}
+:root body footer:not(.hof-foot) .foot-links a:hover,
+:root body footer:not(.hof-foot) .foot-links a:focus-visible{color:var(--rc-live)!important;outline:none!important}
+/* ↑ Top = διακριτό control, τελευταίο δεξιά */
+:root body footer:not(.hof-foot) #back-top{
+  border:1px solid var(--rc-border-strong)!important;
+  padding:7px 13px!important;
+  min-height:32px!important;box-sizing:border-box!important;
+  display:inline-flex!important;align-items:center!important;
+  color:var(--rc-text)!important;font-size:10px!important;letter-spacing:.1em!important;
+  margin-left:6px!important;
+}
+:root body footer:not(.hof-foot) #back-top:hover{border-color:var(--rc-live)!important;color:var(--rc-live)!important}
+/* το logo δεν χρησιμοποιείται πλέον */
+:root body footer:not(.hof-foot) .drh-footer-logo{display:none!important}
+
+/* ---------- MOBILE ---------- */
+@media(max-width:700px){
+  :root body footer:not(.hof-foot){
+    padding:26px var(--rc-gutter) calc(28px + env(safe-area-inset-bottom,0px))!important;
+  }
+  :root body footer:not(.hof-foot) .foot-in{
+    flex-direction:column-reverse!important;   /* social πάνω, copyright κάτω */
+    align-items:center!important;
+    gap:18px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-copy{
+    font-size:11.5px!important;letter-spacing:.04em!important;white-space:normal!important;text-align:center!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links{
+    justify-content:center!important;gap:0!important;width:100%!important;
+    border-bottom:1px solid var(--rc-border)!important;padding-bottom:12px!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a{
+    min-height:44px!important;display:inline-flex!important;align-items:center!important;
+    font-size:10px!important;letter-spacing:.1em!important;padding:0 10px!important;
+  }
+  :root body footer:not(.hof-foot) #back-top{margin-left:0!important;min-height:36px!important;padding:7px 12px!important}
+}
+@media(max-width:380px){
+  :root body footer:not(.hof-foot) .foot-links a{padding:0 6px!important;font-size:9.5px!important}
+  :root body footer:not(.hof-foot) .foot-copy{font-size:10.5px!important}
+}
+
+/* v12.5 — footer: σωστά μεγέθη + mobile σε μία σειρά */
+:root body footer:not(.hof-foot) .foot-in{max-width:1100px!important}
+:root body footer:not(.hof-foot) .foot-copy{font-size:15px!important;letter-spacing:.045em!important}
+:root body footer:not(.hof-foot) .foot-links a{font-size:12px!important;letter-spacing:.12em!important;padding:9px 3px!important}
+:root body footer:not(.hof-foot) #back-top{font-size:11px!important;padding:8px 15px!important;min-height:34px!important}
+
+@media(max-width:700px){
+  :root body footer:not(.hof-foot) .foot-links{
+    flex-wrap:nowrap!important;justify-content:center!important;
+    gap:0!important;overflow:visible!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a{
+    flex:0 1 auto!important;min-width:0!important;
+    font-size:9.5px!important;letter-spacing:.06em!important;
+    padding:0 7px!important;min-height:44px!important;
+  }
+  :root body footer:not(.hof-foot) #back-top{
+    font-size:9px!important;padding:6px 10px!important;min-height:34px!important;margin-left:4px!important;flex:0 0 auto!important;
+  }
+  :root body footer:not(.hof-foot) .foot-copy{font-size:12px!important}
+}
+@media(max-width:380px){
+  :root body footer:not(.hof-foot) .foot-links a{font-size:9px!important;padding:0 5px!important;letter-spacing:.04em!important}
+  :root body footer:not(.hof-foot) #back-top{font-size:8.5px!important;padding:5px 8px!important}
+}
+@media(max-width:700px){
+  :root body footer:not(.hof-foot) .foot-links{
+    flex-direction:row!important;align-items:center!important;
+    flex-wrap:nowrap!important;
+  }
+}
+
+/* v12.6 — footer τελικό: ισορροπία βαρών + κέντρο στο mobile */
+/* Desktop: social ίδιο βάρος με το copyright */
+:root body footer:not(.hof-foot) .foot-links a{
+  font-size:12.5px!important;letter-spacing:.13em!important;color:var(--rc-muted)!important;
+}
+:root body footer:not(.hof-foot) #back-top{
+  border-color:var(--rc-border)!important;color:var(--rc-muted)!important;
+  font-size:10.5px!important;padding:7px 13px!important;min-height:32px!important;
+}
+:root body footer:not(.hof-foot) #back-top:hover{border-color:var(--rc-live)!important;color:var(--rc-live)!important}
+
+/* Mobile: ενιαίο κεντραρισμένο group */
+@media(max-width:700px){
+  :root body footer:not(.hof-foot) .foot-links{
+    justify-content:center!important;gap:0!important;
+  }
+  :root body footer:not(.hof-foot) .foot-links a{font-size:10px!important;padding:0 9px!important}
+  :root body footer:not(.hof-foot) #back-top{margin-left:6px!important;font-size:9px!important;padding:6px 10px!important}
+  :root body footer:not(.hof-foot) .foot-copy{font-size:12.5px!important;letter-spacing:.05em!important}
+}
+@media(max-width:340px){
+  :root body footer:not(.hof-foot) .foot-links a{font-size:9px!important;padding:0 6px!important;letter-spacing:.02em!important}
+  :root body footer:not(.hof-foot) #back-top{font-size:8px!important;padding:5px 7px!important;margin-left:4px!important}
+}
