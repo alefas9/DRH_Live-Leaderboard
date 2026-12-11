@@ -1,0 +1,27 @@
+{
+  "name": "drh-live-leaderboard",
+  "version": "1.0.0",
+  "description": "DRH — Drone Racing Hellas · Live Leaderboard with real-time race results and championship standings",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "npx http-server -p 8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alefas9/DRH_Live-Leaderboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alefas9/DRH_Live-Leaderboard/issues"
+  },
+  "homepage": "https://github.com/alefas9/DRH_Live-Leaderboard#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
